@@ -1,0 +1,29 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    container:
+      image: kicad/kicad:10.0   # brings the official footprints and Python
+      options: --user root
+    env:
+      KLT_COMMIT: 5d921087f483d1523fe1995bcd16a40d4e426a62   # pinned: verified with KiCad 10.0.8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tests of the checker
+        run: python3 -m unittest discover -s tests
+      - name: kicad-library-tools (KLC checkers)
+        run: |
+          git init -q /tmp/klt
+          git -C /tmp/klt fetch -q --depth 1 https://gitlab.com/kicad/libraries/kicad-library-tools.git "$KLT_COMMIT"
+          git -C /tmp/klt checkout -q FETCH_HEAD
+      - name: Library
+        run: python3 tools/check.py --klc /tmp/klt --official /usr/share/kicad/footprints

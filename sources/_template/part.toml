@@ -1,0 +1,35 @@
+# Part passport: sources/<part>/part.toml. Delete the lines you do not need.
+type = "connector"            # one of TYPES in tools/check.py
+status = "generated"          # generated | checked | proven
+symbol = "x12:NAME"           # no symbol: delete the line
+footprint = "x12:NAME"        # or an official one: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+# copied_from = "Package_SO:NAME"   # footprint copied from the official library: keeps its name and origin
+mpn = ["NAME-1", "NAME-2"]    # part numbers it fits
+
+# Every source used to make the part, one [[source]] each.
+# Required: kind, used_for, and url or note. The rest when known.
+[[source]]
+kind = "datasheet"            # datasheet | drawing | pinout | library | model | photo | sample | other
+url = "https://example.com/ds.pdf"
+used_for = "body and lead dimensions (p. 3), land pattern (p. 5), pins (p. 7)"
+revision = "Rev. A, 2026-01"
+accessed = 2026-01-31
+sha256 = ""                   # of the downloaded file: shows later that the link serves another one
+
+[[source]]
+kind = "model"
+url = "https://example.com/NAME.step"
+used_for = "3D model, turned by 90 degrees"
+
+[[source]]
+kind = "sample"
+note = "measured with a caliper"
+used_for = "lead thickness, missing in the datasheet"
+
+# KLC findings that are not faults for this part. Those common to all parts are in tools/check.py.
+# [[expected]]
+# rule = "S4.3"
+# reason = "stack of GND pins"
+
+# Sums of the library files, written by tools/check.py --seal. Do not edit.
+[files]
