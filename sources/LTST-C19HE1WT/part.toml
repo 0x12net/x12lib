@@ -1,0 +1,38 @@
+# No symbol of its own: Device:LED_RGBA fits (1 red, 2 green, 3 blue, 4 common anode).
+type = "led"
+status = "checked"
+footprint = "x12:LED_LiteOn_LTST-C19HE1WT"
+copied_from = "LED_SMD:LED_LiteOn_LTST-C19HE1WT"
+mpn = ["LTST-C19HE1WT"]
+lcsc = ["C458749"]
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 LED_SMD; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model path"
+accessed = 2026-12-26
+
+[[source]]
+kind = "datasheet"
+url = "https://optoelectronics.liteon.com/upload/download/DS22-2008-0044/LTST-C19HE1WT.pdf"
+used_for = "package and pins (PDF p. 2), land pattern (PDF p. 8), 3D model"
+revision = "DS22-2008-0044 rev. C, 2019-05-08"
+accessed = 2026-12-18
+sha256 = "20ebfbde40938149c89c7dc253d83aea3979453bb54ce30dbad0c9f43f5696ba"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit 137af7a"
+used_for = "3D model"
+
+[[expected]]
+rule = "F5.2"
+reason = "small reference text of the official footprint"
+[[expected]]
+rule = "F6.3"
+reason = "rectangular pads of the official footprint"
+[files]
+"x12.pretty/LED_LiteOn_LTST-C19HE1WT.kicad_mod" = "12fc2fcd8b8bb86fb7f9a693837fc0850814887ace0a997b115073af2d883315"
+"x12.3dshapes/LED_LiteOn_LTST-C19HE1WT.step" = "2383e190e7011c82eadde9bee473f1be2ac3f85f369fc494a1da7171ff7bb666"
