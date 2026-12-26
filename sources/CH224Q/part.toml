@@ -1,0 +1,28 @@
+type = "interface"
+status = "checked"
+symbol = "x12:CH224Q"
+footprint = "Package_DFN_QFN:Texas_DSQ0010A_WSON-10-1EP_2x2mm_P0.4mm_EP0.9x1.5mm"
+mpn = ["CH224Q"]
+lcsc = ["C46061833"]
+
+[[source]]
+kind = "datasheet"
+url = "https://done.land/assets/files/ch224aq_datasheet.pdf"
+used_for = "pins (p. 2 pinout, p. 4 table 4-1), package DFN10 compared with the official footprint (p. 18). The exposed pad is pin 0 in the datasheet, 11 here"
+revision = "CH224DS1-EN V2.0"
+accessed = 2026-12-26
+sha256 = "3961c67d7f277764ad3e095e2e83fc497ec1850bfc3d887e96198db312b1bfb8"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA symbol and footprint of C46061833"
+used_for = "second source for pin numbers and names, pitch and body size"
+accessed = 2026-12-26
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "symbol layout; new footprint, filter, description and keywords"
+[files]
+"x12.kicad_symdir/CH224Q.kicad_sym" = "3713692dc5bb3bcebe538588c3cb6369eff909224514626350e6cb7c69ed549e"

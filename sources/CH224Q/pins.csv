@@ -1,0 +1,22 @@
+name,CH224Q
+reference,U
+footprint,Package_DFN_QFN:Texas_DSQ0010A_WSON-10-1EP_2x2mm_P0.4mm_EP0.9x1.5mm
+footprint_filter,*SON*1EP*2x2mm*P0.4mm*EP0.9x1.5mm*
+datasheet,https://done.land/assets/files/ch224aq_datasheet.pdf
+description,"USB Type-C power sink controller, PD3.2 EPR/AVS/PPS/SPR, BC1.2, up to 140W, I2C, DFN-10"
+keywords,interface USB-C PD sink powered-device WCH
+,,,,
+Pin,Name,Type,Side
+8,VBUS,passive,top
+1,VHV,power_in,top
+7,CC1,bidirectional,left
+6,CC2,bidirectional,left
+,,space,left
+5,DM,bidirectional,left
+4,DP,bidirectional,left
+10,PG,open_collector,right
+,,space,right
+9,CFG1,passive,right
+2,CFG2;SCL,passive,right
+3,CFG3;SDA,passive,right
+11,GND,power_in,bottom
