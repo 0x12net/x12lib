@@ -1,0 +1,28 @@
+type = "connector"
+status = "generated"
+symbol = "x12:AS150UPB-M"
+footprint = "x12:AMASS_AS150UPB-M_Vertical"
+mpn = ["AS150UPB-M.G.Y"]
+lcsc = ["C19268053"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/b1be0ab2ae50d078e76daaab725285de.pdf"
+used_for = "ratings and lead length (p. 1), body, contacts and mounting holes (p. 2). It does not number the contacts: 1 = plus, 2 = minus, 3 to 6 = signals are our choice"
+accessed = 2026-12-16
+sha256 = "4cdc2c7e6190ec7afdd9479bb1df64d5d21e3db2aba2f7e7ee354105fc5e3ba3"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "symbol, footprint and 3D model, taken over with new links"
+
+[[source]]
+kind = "photo"
+note = "product photos in the shops, see the head of model.py"
+used_for = "shape of the 3D model where the drawing gives no dimension"
+[files]
+"x12.kicad_symdir/AS150UPB-M.kicad_sym" = "c2c64398d7dd89fd5c4d7c30dac89829efdca04412518dae80c2eee5ea6fc587"
+"x12.pretty/AMASS_AS150UPB-M_Vertical.kicad_mod" = "b8f048da947166167f60af3dd244823747ba4703f665bb0aa3b4ffd03bb4b2ef"
+"x12.3dshapes/AMASS_AS150UPB-M_Vertical.step" = "20784e848fcd97ec3758ff1ce1f27ea03e59c754b9434a5eef383057f748de4a"

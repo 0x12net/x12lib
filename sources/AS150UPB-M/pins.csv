@@ -1,0 +1,16 @@
+name,AS150UPB-M
+reference,J
+footprint,x12:AMASS_AS150UPB-M_Vertical
+footprint_filter,AMASS*AS150UPB*M*
+datasheet,https://datasheet.lcsc.com/datasheet/pdf/b1be0ab2ae50d078e76daaab725285de.pdf
+description,"Amass AS150U male connector, 2 power pins 80A + 4 signal pins 3A, 500V DC, PCB vertical"
+keywords,connector power AS150 AS150U plug
+,,,,
+Pin,Name,Type,Side
+1,+,passive,right
+2,-,passive,right
+,,space,right
+3,Pin_3,passive,right
+4,Pin_4,passive,right
+5,Pin_5,passive,right
+6,Pin_6,passive,right

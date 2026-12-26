@@ -1,0 +1,16 @@
+AMASS_AS150UPB-M_Vertical:
+  description: "Amass AS150U male connector, 2 power pins (80A) + 4 signal pins (3A), PCB mount, through hole, vertical"
+  datasheet: "https://datasheet.lcsc.com/datasheet/pdf/b1be0ab2ae50d078e76daaab725285de.pdf"
+  tags: "connector Amass AS150 AS150U AS150UPB power signal vertical"
+  smd_tht: tht
+  courtyard: 0.5
+  at: [-16.25, 8.75]
+  size: [32.5, 17.5]
+  pins: [
+    ["thtr", "1", -9.0, 0.0, 8.0, 0, 5.2],
+    ["tht",  "2",  9.0, 0.0, 8.0, 0, 5.2],
+    ["tht",  "3", -1.8, 1.8, 2.6, 0, 1.7],
+    ["tht",  "4",  1.8, 1.8, 2.6, 0, 1.7],
+    ["tht",  "5", -1.8, -1.8, 2.6, 0, 1.7],
+    ["tht",  "6",  1.8, -1.8, 2.6, 0, 1.7]
+  ]
