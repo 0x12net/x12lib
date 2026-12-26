@@ -1,7 +1,7 @@
 # No symbol of its own: Device:LED_RGBA fits (1 red, 2 green, 3 blue, 4 common anode).
 type = "led"
 status = "checked"
-footprint = "x12:LED_LiteOn_LTST-C19HE1WT"
+footprint = "x12lib:LED_LiteOn_LTST-C19HE1WT"
 copied_from = "LED_SMD:LED_LiteOn_LTST-C19HE1WT"
 mpn = ["LTST-C19HE1WT"]
 lcsc = ["C458749"]
@@ -34,5 +34,5 @@ reason = "small reference text of the official footprint"
 rule = "F6.3"
 reason = "rectangular pads of the official footprint"
 [files]
-"x12.pretty/LED_LiteOn_LTST-C19HE1WT.kicad_mod" = "12fc2fcd8b8bb86fb7f9a693837fc0850814887ace0a997b115073af2d883315"
-"x12.3dshapes/LED_LiteOn_LTST-C19HE1WT.step" = "2383e190e7011c82eadde9bee473f1be2ac3f85f369fc494a1da7171ff7bb666"
+"x12lib.pretty/LED_LiteOn_LTST-C19HE1WT.kicad_mod" = "b1b43f31a81d9ea2d183544b9b98ccebc79085928eec91be697c53ac39051308"
+"x12lib.3dshapes/LED_LiteOn_LTST-C19HE1WT.step" = "2383e190e7011c82eadde9bee473f1be2ac3f85f369fc494a1da7171ff7bb666"

@@ -1,8 +1,8 @@
 # Part passport: sources/<part>/part.toml. Delete the lines you do not need.
 type = "connector"            # one of TYPES in tools/check.py
 status = "generated"          # generated | checked | proven
-symbol = "x12:NAME"           # no symbol: delete the line
-footprint = "x12:NAME"        # or an official one: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+symbol = "x12lib:NAME"           # no symbol: delete the line
+footprint = "x12lib:NAME"        # or an official one: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 # copied_from = "Package_SO:NAME"   # footprint copied from the official library: keeps its name and origin
 mpn = ["NAME-1", "NAME-2"]    # part numbers it fits
 

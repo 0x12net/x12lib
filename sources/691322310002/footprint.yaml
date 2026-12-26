@@ -1,0 +1,12 @@
+Wurth_691322310002_1x02_P3.81mm_Horizontal:
+  description: "Wurth WR-TBL Series 322 PCB header, 2 pins, 3.81mm pitch, horizontal (right angle), THT"
+  datasheet: "https://www.we-online.com/catalog/datasheet/691322310002.pdf"
+  tags: "connector terminal block header Wurth WR-TBL 322 691322310002 horizontal right angle 3.81mm"
+  smd_tht: tht
+  courtyard: 0.5
+  at: [-4.405, 4.6]
+  size: [8.81, 9.2]
+  pins: [
+    ["thtr", "1", -1.905, 3.4, 2.0, 3.6, 1.4],
+    ["tht", "2", 1.905, 3.4, 2.0, 3.6, 1.4]
+  ]

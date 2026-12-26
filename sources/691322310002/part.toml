@@ -1,0 +1,27 @@
+# No symbol of its own: a generic two-pin connector fits.
+type = "connector"
+status = "checked"
+footprint = "x12lib:Wurth_691322310002_1x02_P3.81mm_Horizontal"
+mpn = ["691322310002"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.we-online.com/catalog/datasheet/691322310002.pdf"
+used_for = "body, pins, holes and pin 1 (p. 1). It gives no pad size: 2.0 x 3.6 mm is our choice"
+revision = "002.000, 2026-05-05"
+accessed = 2026-12-22
+sha256 = "1c16f7a6d8045a9c0740eef00e8bc102853cee14d484871bd99a3b1cdc05c2d5"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "working copy of 2026-12-26, not committed there"
+used_for = "footprint, its origin moved from pin 1 to the body centre; 3D model"
+
+[[source]]
+kind = "model"
+note = "Wurth Elektronik STEP 691322310002.stp"
+used_for = "3D model, turned and moved to pin 1; the footprint adds the offset to the body centre"
+[files]
+"x12lib.pretty/Wurth_691322310002_1x02_P3.81mm_Horizontal.kicad_mod" = "fe17f5133a3ef5f8b469e034fea38d7c027782b4147c20498c2b1e6e606e36e8"
+"x12lib.3dshapes/Wurth_691322310002_1x02_P3.81mm_Horizontal.step" = "def62daccbadf4dbe2bcc0f53c1926d3ef62f30e9818c0ba0d6f9f2c2cb9140d"

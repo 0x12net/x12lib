@@ -8,18 +8,18 @@ Requires **KiCad 10** or newer: symbols are stored as a folder, one file per sym
 
 1. Clone the repository.
 2. KiCad → Preferences → Configure Paths: add `X12LIB_DIR` = full path to the repository folder.
-3. Preferences → Manage Symbol Libraries, Global tab: new row, Nickname `x12`, Library Path `${X12LIB_DIR}/x12.kicad_symdir`.
-4. Preferences → Manage Footprint Libraries, Global tab: new row, Nickname `x12`, Library Path `${X12LIB_DIR}/x12.pretty`.
+3. Preferences → Manage Symbol Libraries, Global tab: new row, Nickname `x12lib`, Library Path `${X12LIB_DIR}/x12lib.kicad_symdir`.
+4. Preferences → Manage Footprint Libraries, Global tab: new row, Nickname `x12lib`, Library Path `${X12LIB_DIR}/x12lib.pretty`.
 
-Keep the nickname `x12`: schematics and boards find parts by it (`x12:<name>`).
+Keep the nickname `x12lib`: schematics and boards find parts by it (`x12lib:<name>`).
 
 ## Structure
 
 | Path | Content |
 |---|---|
-| `x12.kicad_symdir/` | Symbols, `<name>.kicad_sym` |
-| `x12.pretty/` | Footprints, `<name>.kicad_mod` |
-| `x12.3dshapes/` | 3D models, `<name>.step` |
+| `x12lib.kicad_symdir/` | Symbols, `<name>.kicad_sym` |
+| `x12lib.pretty/` | Footprints, `<name>.kicad_mod` |
+| `x12lib.3dshapes/` | 3D models, `<name>.step` |
 | `sources/<part>/` | Passport `part.toml` and the files the part was made from |
 | `tools/check.py` | Library checker |
 

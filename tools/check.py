@@ -16,7 +16,7 @@ import tomllib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-LIB = "x12"
+LIB = "x12lib"
 VAR = "X12LIB_DIR"
 TYPES = """adc amplifier antenna battery bridge buzzer capacitor codec comparator connector converter crystal dac
 diode display driver esd fiducial filter fpga fuse gate heatsink inductor interface isolator ldo led logic mcu

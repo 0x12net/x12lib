@@ -2,7 +2,7 @@
 	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
-	(symbol "AS150UPB-M"
+	(symbol "AS150UPx-M"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -18,7 +18,7 @@
 				)
 			)
 		)
-		(property "Value" "AS150UPB-M"
+		(property "Value" "AS150UPx-M"
 			(at 0 11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28,7 +28,7 @@
 				)
 			)
 		)
-		(property "Footprint" "x12:AMASS_AS150UPB-M_Vertical"
+		(property "Footprint" ""
 			(at 0 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50,7 +50,7 @@
 				)
 			)
 		)
-		(property "Description" "Amass AS150U male connector, 2 power pins 80A + 4 signal pins 3A, 500V DC, PCB vertical"
+		(property "Description" "Amass AS150U male connector, 2 power + 4 signal pins, 500V DC, PCB mount: vertical AS150UPB-M (80A, signal 3A) or right angle AS150UPW-M (75A, signal 1A)"
 			(at 0 -33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -62,7 +62,7 @@
 				(justify top)
 			)
 		)
-		(property "ki_keywords" "connector power AS150 AS150U plug"
+		(property "ki_keywords" "connector power AS150 AS150U AS150UPB AS150UPW plug"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73,7 +73,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "AMASS*AS150UPB*M*"
+		(property "ki_fp_filters" "AMASS*AS150UPB*M* AMASS*AS150UPW*M*"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -84,7 +84,7 @@
 				)
 			)
 		)
-		(symbol "AS150UPB-M_1_0"
+		(symbol "AS150UPx-M_1_0"
 			(pin passive line
 				(at 7.62 7.62 180)
 				(length 2.54)
@@ -194,7 +194,7 @@
 				)
 			)
 		)
-		(symbol "AS150UPB-M_1_1"
+		(symbol "AS150UPx-M_1_1"
 			(rectangle
 				(start -5.08 10.16)
 				(end 5.08 -10.16)

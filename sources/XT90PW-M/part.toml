@@ -1,0 +1,39 @@
+# No symbol of its own: a generic two-pin connector fits; pads MP are the mounting pegs.
+type = "connector"
+status = "checked"
+footprint = "x12lib:AMASS_XT90PW-M_1x02_P10.90mm_Horizontal"
+copied_from = "Connector_AMASS:AMASS_XT90PW-M_1x02_P10.90mm_Horizontal"
+mpn = ["XT90PW-M.G.Y"]
+lcsc = ["C3040689"]
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Connector_AMASS; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model path and the tags"
+accessed = 2026-12-26
+
+[[source]]
+kind = "datasheet"
+url = "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2207061800_Changzhou-Amass-Elec-XT90PW-M-G-Y_C3040689.pdf"
+used_for = "body (p. 2), holes, peg slots and body outline (p. 3), 3D model"
+accessed = 2026-12-21
+sha256 = "e2b5543a1ceda11465c5a673626639707c8dd9373551abdfae3f7ff669da90d6"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model"
+
+[[source]]
+kind = "photo"
+note = "LCSC product photo of C3040689, see the head of model.py"
+used_for = "shape of the 3D model where the drawing gives no dimension"
+
+[[expected]]
+rule = "F7.3"
+reason = "rectangular mounting pads of the official footprint"
+[files]
+"x12lib.pretty/AMASS_XT90PW-M_1x02_P10.90mm_Horizontal.kicad_mod" = "7874d925e020462955ec10077fc5119cda6fd6e5907a31614d8720e5a37f89fa"
+"x12lib.3dshapes/AMASS_XT90PW-M_1x02_P10.90mm_Horizontal.step" = "d11220bc8755848b73b8b04a7a1f671f14a4d97350339570bfdb5a31f455a073"

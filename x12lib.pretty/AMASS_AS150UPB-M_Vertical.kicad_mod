@@ -401,7 +401,7 @@
 		(remove_unused_layers no)
 	)
 	(embedded_fonts no)
-	(model "${X12LIB_DIR}/x12.3dshapes/AMASS_AS150UPB-M_Vertical.step"
+	(model "${X12LIB_DIR}/x12lib.3dshapes/AMASS_AS150UPB-M_Vertical.step"
 		(offset
 			(xyz 0 0 0)
 		)

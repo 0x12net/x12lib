@@ -1,6 +1,6 @@
 type = "interface"
 status = "checked"
-symbol = "x12:CH224Q"
+symbol = "x12lib:CH224Q"
 footprint = "Package_DFN_QFN:Texas_DSQ0010A_WSON-10-1EP_2x2mm_P0.4mm_EP0.9x1.5mm"
 mpn = ["CH224Q"]
 lcsc = ["C46061833"]
@@ -25,4 +25,4 @@ url = "https://github.com/MuratovAS/KiCadLibrary"
 note = "commit d8f3efe"
 used_for = "symbol layout; new footprint, filter, description and keywords"
 [files]
-"x12.kicad_symdir/CH224Q.kicad_sym" = "3713692dc5bb3bcebe538588c3cb6369eff909224514626350e6cb7c69ed549e"
+"x12lib.kicad_symdir/CH224Q.kicad_sym" = "3713692dc5bb3bcebe538588c3cb6369eff909224514626350e6cb7c69ed549e"

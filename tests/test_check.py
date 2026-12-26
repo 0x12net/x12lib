@@ -8,17 +8,17 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 import check  # noqa: E402
 
 SYM = '''(kicad_symbol_lib (version 20251024)
- (symbol "P1" (property "Reference" "J") (property "Value" "P1") (property "Footprint" "x12:F1")
+ (symbol "P1" (property "Reference" "J") (property "Value" "P1") (property "Footprint" "x12lib:F1")
   (property "ki_keywords" "connector test")
   (symbol "P1_1_1" (pin passive line (name "A") (number "1")) (pin passive line (name "B") (number "2")))))'''
 FP = '''(footprint "F1" (tags "connector test")
  (fp_rect (start -2 -1) (end 2 1) (layer "F.Fab"))
  (pad "1" smd rect (at -1 0)) (pad "2" smd rect (at 1 0)) (pad "MP" smd rect (at 0 1)) (pad "" np_thru_hole circle (at 0 0))
- (model "${X12LIB_DIR}/x12.3dshapes/F1.step"))'''
+ (model "${X12LIB_DIR}/x12lib.3dshapes/F1.step"))'''
 PART = '''type = "connector"
 status = "checked"
-symbol = "x12:P1"
-footprint = "x12:F1"
+symbol = "x12lib:P1"
+footprint = "x12lib:F1"
 [[source]]
 kind = "datasheet"
 url = "https://example.com/ds.pdf"
@@ -36,10 +36,10 @@ class Check(unittest.TestCase):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         self.root = Path(tmp.name)
-        self.sym = self.root / "x12.kicad_symdir/P1.kicad_sym"
-        self.fp = self.root / "x12.pretty/F1.kicad_mod"
+        self.sym = self.root / "x12lib.kicad_symdir/P1.kicad_sym"
+        self.fp = self.root / "x12lib.pretty/F1.kicad_mod"
         self.part = self.root / "sources/P1/part.toml"
-        for p, t in ((self.sym, SYM), (self.fp, FP), (self.root / "x12.3dshapes/F1.step", "STEP"), (self.part, PART)):
+        for p, t in ((self.sym, SYM), (self.fp, FP), (self.root / "x12lib.3dshapes/F1.step", "STEP"), (self.part, PART)):
             p.parent.mkdir(parents=True, exist_ok=True)
             p.write_text(t)
         self.lib().seal("P1")
@@ -87,8 +87,8 @@ class Check(unittest.TestCase):
 
     def test_pins_against_pads(self):
         self.swap(self.sym, '(number "2")', '(number "3")')
-        self.assertError("pins without a pad in x12:F1: 3")
-        self.assertError("pads without a pin in x12:F1: 2")
+        self.assertError("pins without a pad in x12lib:F1: 3")
+        self.assertError("pads without a pin in x12lib:F1: 2")
 
     def test_origin(self):
         self.swap(self.fp, "(start -2 -1) (end 2 1)", "(start 0 -1) (end 4 1)")
@@ -96,15 +96,15 @@ class Check(unittest.TestCase):
 
     def test_copy_keeps_origin(self):
         self.swap(self.fp, "(start -2 -1) (end 2 1)", "(start 0 -1) (end 4 1)")
-        self.swap(self.part, 'footprint = "x12:F1"', 'footprint = "x12:F1"\ncopied_from = "Conn:F1"')
+        self.swap(self.part, 'footprint = "x12lib:F1"', 'footprint = "x12lib:F1"\ncopied_from = "Conn:F1"')
         self.assertEqual(self.run_check().errors, [])
 
     def test_official_footprint_needs_a_model_file(self):
         official, models = self.root / "off", self.root / "models"
         (official / "Conn.pretty").mkdir(parents=True)
         (official / "Conn.pretty/F9.kicad_mod").write_text(
-            FP.replace("${X12LIB_DIR}/x12.3dshapes/F1.step", "${KICAD10_3DMODEL_DIR}/Conn.3dshapes/F9.step"))
-        self.swap(self.sym, "x12:F1", "Conn:F9")
+            FP.replace("${X12LIB_DIR}/x12lib.3dshapes/F1.step", "${KICAD10_3DMODEL_DIR}/Conn.3dshapes/F9.step"))
+        self.swap(self.sym, "x12lib:F1", "Conn:F9")
         lib = check.Library(self.root, official, models)
         lib.load()
         lib.check_symbols()
@@ -116,7 +116,7 @@ class Check(unittest.TestCase):
         self.assertEqual(lib.errors, [])
 
     def test_missing_model(self):
-        (self.root / "x12.3dshapes/F1.step").unlink()
+        (self.root / "x12lib.3dshapes/F1.step").unlink()
         self.assertError("model file missing")
 
     def test_type_first(self):

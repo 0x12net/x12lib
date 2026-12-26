@@ -1,0 +1,16 @@
+AMASS_AS150UPW-M_Horizontal:
+  description: "Amass AS150U male connector, 2 power pins (75A) + 4 signal pins (1A), PCB mount, through hole, horizontal (right angle)"
+  datasheet: "https://datasheet.lcsc.com/datasheet/pdf/4602af3c8e14252c0c36f9e6096112e6.pdf"
+  tags: "connector Amass AS150 AS150U AS150UPW power signal horizontal right angle"
+  smd_tht: tht
+  courtyard: 0.5
+  at: [-16.45, 10.85]
+  size: [32.9, 33.9]
+  pins: [
+    ["thtr", "1", -9.0, -19.05, 8.0, 0, 5.2],
+    ["tht",  "2",  9.0, -19.05, 8.0, 0, 5.2],
+    ["tht",  "3", -1.8, -13.55, 2.6, 0, 1.7],
+    ["tht",  "4",  1.8, -13.55, 2.6, 0, 1.7],
+    ["tht",  "5", -1.8, -17.55, 2.6, 0, 1.7],
+    ["tht",  "6",  1.8, -17.55, 2.6, 0, 1.7]
+  ]

@@ -1,0 +1,29 @@
+type = "connector"
+status = "checked"
+symbol = "x12lib:AS150UPx-M"     # shared with AS150UPB-M: same contacts
+footprint = "x12lib:AMASS_AS150UPW-M_Horizontal"
+mpn = ["AS150UPW-M"]
+lcsc = ["C19268054"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/4602af3c8e14252c0c36f9e6096112e6.pdf"
+used_for = "ratings, body and mounting holes (p. 1). It does not number the contacts: 1 = plus, 2 = minus, 3 to 6 = signals are our choice, as in AS150UPB-M. Not dimensioned: body rear face 8.2 mm from the power holes, measured off the drawing"
+revision = "2021V1"
+accessed = 2026-12-21
+sha256 = "d0a281ac676f2735b3e064363e0e6f330e342aa5145bfc41fb688d88fdc130a6"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit cd88ef6"
+used_for = "footprint and 3D model, taken over with new links"
+
+[[source]]
+kind = "photo"
+note = "LCSC product photos of C19268054, see the head of model.py"
+used_for = "shape of the 3D model where the drawing gives no dimension"
+[files]
+"x12lib.kicad_symdir/AS150UPx-M.kicad_sym" = "2f8211d8ff5a9ef388963149fc16d2a5aa667f82f4b3631ff422e9b6e127a7b9"
+"x12lib.pretty/AMASS_AS150UPW-M_Horizontal.kicad_mod" = "f9b14706cb19a0cb5067d3243843b1085e5a9f5acede932ff587c5137550a537"
+"x12lib.3dshapes/AMASS_AS150UPW-M_Horizontal.step" = "1e57aac6b5bd7260670a96a4c74cbcd3d8555f7cb6d36db355b2dba9d6fad92b"
