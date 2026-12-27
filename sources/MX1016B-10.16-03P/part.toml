@@ -1,0 +1,39 @@
+type = "connector"
+status = "checked"
+symbol = "Connector:Screw_Terminal_01x03"
+footprint = "x12lib:TerminalBlock_MaiXu_MX1016B-10.16-03P_1x03_P10.16mm_Horizontal"
+mpn = ["MX1016B-10.16-03P-GY01-Fe-PS-A"]
+lcsc = ["C5188533"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/1d91566dd1e69c6fde1a5b42db63d373.pdf"
+used_for = "body, pins and holes (p. 1). It gives no pad size: 3 mm is our choice, it leaves 2.08 mm between the poles"
+revision = "2022-09-14"
+accessed = 2026-12-26
+sha256 = "27855438f154c1fae602450659e9aa72f69e9a58502eb31e477bdf3a345b72b0"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C5188533"
+used_for = "3D model; second source for the holes and their numbers"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "first version of the footprint"
+
+[[expected]]
+rule = "F7.3"
+reason = "pad 1 is a rounded rectangle; the four legs of a pole share a number, and the other three are round"
+
+[[doubt]]
+risk = "choice"
+what = "the datasheet gives no pad size: 3 mm is ours"
+check = "check the 2.08 mm between the poles against the voltage of the project"
+[files]
+"x12lib.pretty/TerminalBlock_MaiXu_MX1016B-10.16-03P_1x03_P10.16mm_Horizontal.kicad_mod" = "d3b0fcf666d877a8e1b04e8630c2dd43a6d33691a5bb84060d3965ec22519c9f"
+"x12lib.3dshapes/TerminalBlock_MaiXu_MX1016B-10.16-03P_1x03_P10.16mm_Horizontal.step" = "7fdc543641c1e261ad659f7dcb53ee40e1d9994a7429ef97255ffd4a6abe2bb5"

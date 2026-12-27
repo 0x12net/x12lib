@@ -1,0 +1,30 @@
+type = "mosfet"
+status = "checked"
+symbol = "x12lib:Q_Dual_NMOS_PMOS_S1G1DS2G2"
+footprint = "Package_TO_SOT_SMD:TO-252-4"
+mpn = ["FDD8424H"]
+lcsc = ["C112174"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.onsemi.com/pdf/datasheet/fdd8424h-d.pdf"
+used_for = "pins (p. 2), package DPAK-4L"
+revision = "Rev. 2, 2015-03"
+accessed = 2026-12-26
+sha256 = "d13e0aba88c7a35063f57ba22b95d29990b3c5d24af7b8d327885da1e5613181"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+
+[[expected]]
+rule = "S3.1"
+reason = "warning only: the pins stay on the 100 mil grid and the unit is off the centre along one axis"
+
+[[expected]]
+rule = "S3.3"
+reason = "transistor symbol without a body rectangle, as in the official library"
+[files]
+"x12lib.kicad_symdir/Q_Dual_NMOS_PMOS_S1G1DS2G2.kicad_sym" = "68d847950bee0cca4c98e83071dbb340425f254ee55a8ee0a2083aef7ee0e71e"

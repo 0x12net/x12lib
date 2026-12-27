@@ -1,0 +1,22 @@
+type = "driver"
+status = "checked"
+symbol = "x12lib:1EDIxxx12AF"
+footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+mpn = ["1EDI20N12AFXUMA1"]
+lcsc = ["C148286"]
+
+[[source]]
+kind = "datasheet"
+url = "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8409/1EDIxxy12AF.pdf"
+used_for = "pins (p. 5), package DSO-8 narrow"
+revision = "1.10, 2023-06-23"
+accessed = 2026-12-26
+sha256 = "99199072cd6f30bfbb75cd700a4fc39a0300cddabdc0c619ef43b32a8e919da5"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+[files]
+"x12lib.kicad_symdir/1EDIxxx12AF.kicad_sym" = "378c16190584e4be47d60c4f053ec6429f52291d3c3c2101de0f48b18cced349"

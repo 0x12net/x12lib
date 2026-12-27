@@ -1,0 +1,27 @@
+type = "regulator"
+status = "checked"
+symbol = "x12lib:AP7331-xxSNG"
+footprint = "Package_DFN_QFN:DFN-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
+mpn = ["AP7331-33SNG-7"]
+lcsc = ["C150446"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.diodes.com/assets/Datasheets/AP7331.pdf"
+used_for = "pins (p. 1 and 2), package DFN2020-6 (p. 11): exposed pad 0.86x1.55 mm, joined with pin 2 (GND)"
+revision = "DS31914 Rev. 3-2, 2011-01"
+accessed = 2026-12-26
+sha256 = "9fdedb2b73161d34ae8651dcc18b476af001d0be65d699d387d8bb88bdbf9d0b"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers and names; differences settled by the datasheet"
+accessed = 2026-12-26
+
+[[expected]]
+rule = "S4.3"
+reason = "the hidden pins of a stack are pads of the same net (repeated numbers in the datasheet pin table): pin 2 and the exposed pad"
+[files]
+"x12lib.kicad_symdir/AP7331-xxSNG.kicad_sym" = "c43e1f2723ca978eb8b8b2656e56a7de1b67ef5607c74e59f0dda999e5fcb0a8"

@@ -1,0 +1,26 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "connector"
+status = "generated"
+symbol = "Connector_Generic:Conn_01x02"
+footprint = "x12lib:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal"
+copied_from = "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Connector_AMASS; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, XT60PW-M.stp"
+used_for = "3D model, placed by the pads"
+
+[[expected]]
+rule = "F7.3"
+reason = "as in the official footprint"
+[files]
+"x12lib.pretty/AMASS_XT60PW-M_1x02_P7.20mm_Horizontal.kicad_mod" = "c9b9a797ae09594536c8b9d686764fb6c01f447afec597fa9894cf07e9c2d20c"
+"x12lib.3dshapes/AMASS_XT60PW-M_1x02_P7.20mm_Horizontal.step" = "2bf3d1d27044c2f2052f2d1887b8042381cc50b98b2820a3e0f7b92d40d916a6"

@@ -1,0 +1,22 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "converter"
+status = "generated"
+symbol = "Converter_DCDC_Isolated:MGJ2D051515SC"
+footprint = "x12lib:Converter_DCDC_Murata_MGJ2DxxxxxxSC_THT"
+copied_from = "Converter_DCDC:Converter_DCDC_Murata_MGJ2DxxxxxxSC_THT"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Converter_DCDC; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, Murata_MGJ2_v1.step"
+used_for = "3D model, placed by the pads"
+[files]
+"x12lib.pretty/Converter_DCDC_Murata_MGJ2DxxxxxxSC_THT.kicad_mod" = "4e59c2368c7ef9c983608c2032280806dfbe18ce1d01b53f72aa495ab03cc884"
+"x12lib.3dshapes/Converter_DCDC_Murata_MGJ2DxxxxxxSC_THT.step" = "115325fb672c74aeb74215b4a76eecfb8c54a230c2b3c3e96478af0e9e6e2eb2"

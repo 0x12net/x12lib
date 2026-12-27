@@ -1,0 +1,44 @@
+# The symbol is the 4-pin low-pass filter of the official library (IN 1, GND 2 and 4, OUT 3): set its Value to the part number.
+type = "filter"
+status = "checked"
+symbol = "RF_Filter:LFCN-80"
+footprint = "x12lib:Filter_Johanson_0402_4Pin"
+mpn = ["2450FM07A0029T", "2450FM07A0029S"]
+lcsc = ["C2917726"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/b72804c86074e36ef59d6947c9801bc5.pdf"
+used_for = "body and terminals (p. 1), land pattern (p. 2). The common ground land 0.3 x 1.45 mm is made of pads 2 and 4 with square corners and an overlap of 0.05 mm: one piece of copper, both pins are GND"
+revision = "Ver. 1.4, 2019-05-15"
+accessed = 2026-12-26
+sha256 = "54eef7b1cdf80c914b155bbfd6468f963ce0b8d9bef959159718f267d2da462a"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C2917726"
+used_for = "second source for the pad numbers"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "idea of the part"
+
+[[source]]
+kind = "other"
+note = "model.py"
+used_for = "3D model made with CadQuery"
+
+[[expected]]
+rule = "F5.2"
+reason = "reference on F.Fab smaller than usual: the body is 1.0 x 0.5 mm"
+
+[[expected]]
+rule = "F6.3"
+reason = "pads 2 and 4 are rectangular on purpose: together they form the one ground land of the datasheet"
+[files]
+"x12lib.pretty/Filter_Johanson_0402_4Pin.kicad_mod" = "8979dfcebb8308516a7b5f450db769efd587a6338a4c0e7788166cc76783f93b"
+"x12lib.3dshapes/Filter_Johanson_0402_4Pin.step" = "cb701cb80354241c80caae5da187929466d864aeab128621c9f432f9e4f34192"

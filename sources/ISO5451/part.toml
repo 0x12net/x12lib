@@ -1,0 +1,26 @@
+type = "driver"
+status = "checked"
+symbol = "x12lib:ISO5x51"
+footprint = "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+mpn = ["ISO5451DW", "ISO5851DW"]
+lcsc = ["C2865193", "C2878549"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.ti.com/lit/ds/symlink/iso5451.pdf"
+used_for = "pins (p. 5), package DW0016B"
+revision = "SLLSEO1D, 2023-05"
+accessed = 2026-12-26
+sha256 = "c40351d2161701a4afcf03558ef2a3dd1d11b42aebd22ed209a047875d683c55"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of pins with one name on one net"
+[files]
+"x12lib.kicad_symdir/ISO5x51.kicad_sym" = "b790e5f41c69b825d25fb8ee33d72400acb2945b201309864b4bb98218885ccc"

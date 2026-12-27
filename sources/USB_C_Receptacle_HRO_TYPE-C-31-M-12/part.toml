@@ -1,0 +1,22 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "connector"
+status = "generated"
+symbol = "Connector:USB_C_Receptacle_USB2.0_16P"
+footprint = "x12lib:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+copied_from = "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Connector_USB; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, HRO_TYPE-C-31-M-12.step"
+used_for = "3D model, placed by the pads"
+[files]
+"x12lib.pretty/USB_C_Receptacle_HRO_TYPE-C-31-M-12.kicad_mod" = "b5fd0609acf7fbcf59a7d1c2b4b9e84c166c59f66c3a3bc4ff73d6a76efa34ea"
+"x12lib.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step" = "6b678407ddecad2f4fe905ca97eb5b343b0659126e81bed8fdf93bbe1bae41e9"

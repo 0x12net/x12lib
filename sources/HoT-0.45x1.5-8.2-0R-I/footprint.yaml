@@ -1,0 +1,12 @@
+R_Jumper_Milliohm_HoT-8.2_8.2x1.5mm:
+  description: "Milliohm HoT zero-ohm SMD jumper strip, 8.2x1.5x0.45 mm, 10 A, passes over traces"
+  datasheet: "https://datasheet.lcsc.com/datasheet/pdf/8f30732c0584b876c9e1c9b86fb10737.pdf"
+  tags: "resistor jumper zero ohm 0R Milliohm HoT SMD"
+  smd_tht: smd
+  automatic_pin1_mark: false
+  at: [-4.1, 0.75]
+  size: [8.2, 1.5]
+  pins: [
+    ["smd", "1", -4.05, 0, 1.7, 2.0],
+    ["smd", "2", 4.05, 0, 1.7, 2.0]
+  ]

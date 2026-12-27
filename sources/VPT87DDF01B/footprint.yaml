@@ -1,0 +1,18 @@
+Transformer_VPSC_VPT87D:
+  description: "Isolation transformer, 2W, 3000VDC, VPSC VPT87DDF01B, 12.2x8.3x3.4mm"
+  datasheet: "https://datasheet.lcsc.com/datasheet/pdf/ac79d62b7d4402f4db81cf46f69c57e3.pdf#page=2"
+  tags: "transformer isolation push-pull VPSC VPT87D SMD"
+  smd_tht: smd
+  courtyard: 0.25
+  at: [-5.15, 4.15]
+  size: [10.3, 8.3]
+  pins: [
+    ["smd", "1", -5.375, 3.3, 2.75, 1],
+    ["smd", "2", -5.375, 1.5, 2.75, 1],
+    ["smd", "3", -5.375, -1.5, 2.75, 1],
+    ["smd", "4", -5.375, -3.3, 2.75, 1],
+    ["smd", "5", 5.375, -3.3, 2.75, 1],
+    ["smd", "6", 5.375, -1.5, 2.75, 1],
+    ["smd", "7", 5.375, 1.5, 2.75, 1],
+    ["smd", "8", 5.375, 3.3, 2.75, 1]
+  ]

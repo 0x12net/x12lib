@@ -1,0 +1,22 @@
+type = "switch"
+status = "checked"
+symbol = "Switch:SW_DPDT_x2"
+footprint = "x12lib:SW_Slide_DPDT_CK_AYZ0202"
+mpn = ["AYZ0202AGRLC"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.littelfuse.com/assetdocs/littelfuse-c-k-slide-ayz-series-datasheet?assetguid=3ae7ecb1-94d1-46f5-b721-2e70b47a9e2b"
+used_for = "body, land pattern, peg holes, contact numbers and closed contacts (p. 2)"
+revision = "VL 02/05/25"
+accessed = 2026-12-26
+sha256 = "ebd75a2a6f6a7401d65681ccbb6e39da96bb5149a86fae07dfbbc2f38808d5ed"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model"
+[files]
+"x12lib.pretty/SW_Slide_DPDT_CK_AYZ0202.kicad_mod" = "88b371f076451e31d9df6e5857d45e1e165d20a918b69578b7516afed9b45a56"
+"x12lib.3dshapes/SW_Slide_DPDT_CK_AYZ0202.step" = "a59cb33696c1173e7119e66588d13fdf4897e67ded522df9a9100993ab6fa9c0"

@@ -1,0 +1,43 @@
+# LFE5U-12F and LFE5U-25F have the same pins. LFE5U-45F fits the same board, but 168 of its pads have other names
+# and 8 pins have PLL functions: it needs its own symbol.
+type = "fpga"
+status = "checked"
+symbol = "x12lib:LFE5U-12F_25F-xBG256x"
+footprint = "Package_BGA:BGA-256_14.0x14.0mm_Layout16x16_P0.8mm_Ball0.45mm_Pad0.32mm_NSMD"
+mpn = ["LFE5U-12F-6BG256C", "LFE5U-12F-7BG256C", "LFE5U-12F-8BG256C", "LFE5U-12F-6BG256I", "LFE5U-12F-7BG256I", "LFE5U-12F-8BG256I", "LFE5U-25F-6BG256C", "LFE5U-25F-7BG256C", "LFE5U-25F-8BG256C", "LFE5U-25F-6BG256I", "LFE5U-25F-7BG256I", "LFE5U-25F-8BG256I"]
+lcsc = ["C1552163", "C1552203", "C1552766", "C1521852"]
+
+[[source]]
+kind = "pinout"
+url = "https://www.latticesemi.com/view_document?document_id=52245"
+used_for = "all pins, read by a script"
+revision = "caBGA256 pin migration, Rev. 2.0, 2018-03-19"
+accessed = 2026-12-26
+sha256 = "a3c45869b3920ac4f7042074e515e678bee4d1be6ee3c35875d406fbc3430e3c"
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/5db4f1a8f8687414f5914697beaa7905.pdf"
+used_for = "package 14 x 14 mm, 0.8 mm (p. 11): it matches the official footprint"
+revision = "ECP5 and ECP5-5G family"
+accessed = 2026-12-26
+sha256 = "425e63d115730752f65899351701f1476a54a5071d53e725fcd235037f725b76"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C1552163"
+used_for = "second source for the pins, compared pin by pin with a script"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "grouping of the pins; the symbol is generated again from the datasheet tables"
+
+[[expected]]
+rule = "S4.3"
+reason = "stacks of supply and ground pins: hidden pins, the first one visible"
+[files]
+"x12lib.kicad_symdir/LFE5U-12F_25F-xBG256x.kicad_sym" = "c9397d9f7a2b9a096c7912dc1ce24fe3a637b97475eaf2b62e833be0f8d511c3"

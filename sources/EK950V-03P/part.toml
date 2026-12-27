@@ -1,0 +1,30 @@
+# Not the MetzConnect Type703 of the official library: its 1.3 mm hole is too small for the 0.8 x 1.0 mm pin (the datasheet wants 1.4 to 1.5 mm).
+type = "connector"
+status = "checked"
+symbol = "Connector:Screw_Terminal_01x03"
+footprint = "x12lib:TerminalBlock_Dinkle_EK950V-03P_1x03_P9.52mm_Horizontal"
+mpn = ["EK950V-03P"]
+lcsc = ["C6032665"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/e09c6130ddb336ed0f915d6129743598.pdf"
+used_for = "body, pins and holes (p. 3). It gives no pad size: 3 mm is our choice"
+revision = "V1, 2022-06-09"
+accessed = 2026-12-26
+sha256 = "513306e4e01e02a43369cd431816f5f4837c85305e74527f3e7102cec8997811"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model"
+
+[[doubt]]
+risk = "choice"
+what = "the datasheet gives no pad size: 3 mm is ours"
+check = "compare with a sample before the first order"
+
+[files]
+"x12lib.pretty/TerminalBlock_Dinkle_EK950V-03P_1x03_P9.52mm_Horizontal.kicad_mod" = "9839081f9ae5bd112fa31ff06c44541f7c23a4892f906d76be86815ae0b26308"
+"x12lib.3dshapes/TerminalBlock_Dinkle_EK950V-03P_1x03_P9.52mm_Horizontal.step" = "22d6d69a629e35e0b09588de1823c98bb73d5dfcdfb8558112a2bf92501931aa"

@@ -1,0 +1,31 @@
+type = "driver"
+status = "checked"
+symbol = "x12lib:VPS8701"
+footprint = "Package_TO_SOT_SMD:SOT-23-6"
+mpn = ["VPS8701"]
+lcsc = ["C2846904"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/9a07ab698effad48f8d4b48eed96c8bf.pdf"
+used_for = "pins (p. 2), package (p. 14)"
+revision = "2020-06"
+accessed = 2026-12-26
+sha256 = "d60f9bad6d05327cfa739a69557ecbc464716b7cc83dd87a12d5aaefb3370644"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers and names; differences settled by the datasheet"
+accessed = 2026-12-26
+
+[[expected]]
+rule = "S4.2"
+reason = "supply input at the top of the left side, as in the official symbols of such parts; the exception for regulators does not see this part, because its output is a switch node or a gate, not a power_out pin"
+
+[[expected]]
+rule = "S4.4"
+reason = "CLK takes a resistor to GND that sets the frequency"
+[files]
+"x12lib.kicad_symdir/VPS8701.kicad_sym" = "786a099d87b1fa4bfb710605f6de4edc478c7cd8bf44421444a308781cffa18b"

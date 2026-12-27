@@ -1,0 +1,47 @@
+# WiFi modules with RTL8188CUS, RTL8188EUS or RTL8188FTV in the same outline are made by several vendors: compare the pinout of yours.
+type = "module"
+status = "checked"
+symbol = "x12lib:RTL8188_Module_6Pin"
+footprint = "x12lib:WiFi-Module_RTL8188_6Pin_12.2x13.0mm"
+mpn = ["iTM1188-EU"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.iottech-corp.com/datasheet/iot/ITM1188EU_Datasheet_V1.2_07062018.pdf"
+used_for = "pins (p. 10), outline (p. 9), land pattern (p. 11)"
+revision = "V1.2, 2018-07-06"
+accessed = 2026-12-26
+sha256 = "ac4556ee58af7dce3e269bffc2e3067b4ee10f5a6e67c2a8871d7122616f06d0"
+
+[[source]]
+kind = "datasheet"
+url = "https://www.boardcon.com/download/EM4412_Module/EM4412-WIFI-8188EUS.pdf"
+used_for = "second source, a compatible module: same contacts within 0.2 mm, same signals at them (p. 4)"
+revision = "A1.0, 2012-07-11"
+accessed = 2026-12-26
+sha256 = "ab547af0ef916bf0663b090a9b86a7b4729f4e3f479b944a18a24112ac628819"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "idea of the part; its numbers and order of the four USB side contacts were wrong"
+
+[[source]]
+kind = "other"
+note = "model.py"
+used_for = "3D model made with CadQuery"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of supply and ground pins"
+
+[[doubt]]
+risk = "function"
+what = "several vendors make this outline: the pinout may differ"
+check = "compare with the datasheet of the module you buy"
+
+[files]
+"x12lib.kicad_symdir/RTL8188_Module_6Pin.kicad_sym" = "ffc2f2b1332bf0dc2d0f44b91e2c47803f7340b9c9e66586e7a39e7f44cbeb79"
+"x12lib.pretty/WiFi-Module_RTL8188_6Pin_12.2x13.0mm.kicad_mod" = "4d4a3eb56980ac850e62b641b8224c1537330d596ce10a4cfdfe59a92329a32f"
+"x12lib.3dshapes/WiFi-Module_RTL8188_6Pin_12.2x13.0mm.step" = "bf3c2281a87c95b63246f350865f339f74700da5ec2499d7a439f9545f0a69fb"

@@ -1,0 +1,22 @@
+type = "supervisor"
+status = "checked"
+symbol = "x12lib:LP3470x"
+footprint = "Package_TO_SOT_SMD:SOT-23-5"
+mpn = ["LP3470IM5X-2.93/NOPB", "LP3470A293DBVR"]
+lcsc = ["C701950", "C701947"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.ti.com/lit/ds/symlink/lp3470.pdf"
+used_for = "pins (p. 3), package DBV"
+revision = "SNVS003G, 2016-04"
+accessed = 2026-12-26
+sha256 = "99e6639f3b9e22d8cac28925b6e9b12acaecc76e65c82d8bc32f47e96b0c3106"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+[files]
+"x12lib.kicad_symdir/LP3470x.kicad_sym" = "407fde1c9b4ca9d52998ac1f964bc41b8a62e6506f85e46cf8e1aa1fe92f3b09"

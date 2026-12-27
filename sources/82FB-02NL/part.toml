@@ -1,0 +1,34 @@
+type = "transformer"
+status = "checked"
+symbol = "x12lib:82FB-02NL"
+footprint = "x12lib:Transformer_Ethernet_YDS_82FB-02NL_SO-48_12.2x27.8mm"
+mpn = ["82FB-02NL"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/fad8d1651e3147fc95db9d35547fb77b.pdf"
+used_for = "pins, body, leads, land pattern (p. 1)"
+revision = "Rev. 0, 2011-02-14"
+accessed = 2026-12-26
+sha256 = "9e5527a9c12d648600942c50203b967a6d8825f3c60435a379245bfa2460eb8c"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "symbol drawing; 3D model: Wuerth 749013040, the same package, compared with p. 1"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com/api/products/C115953/components"
+note = "EasyEDA footprint and symbol of LCSC C115953"
+used_for = "cross-check of the pins and pads"
+accessed = 2026-12-26
+
+[[expected]]
+rule = "S6.1"
+reason = "TR, as the Ethernet transformers of the official library"
+[files]
+"x12lib.kicad_symdir/82FB-02NL.kicad_sym" = "afc633c961a5f072762026b497571f73514ef712a0d35a332117fe4a3122b29e"
+"x12lib.pretty/Transformer_Ethernet_YDS_82FB-02NL_SO-48_12.2x27.8mm.kicad_mod" = "5dd1b2f67377f8fad80ab3844682e825ab6de7694dda994d9f3bc9ce50918a1b"
+"x12lib.3dshapes/Transformer_Ethernet_YDS_82FB-02NL_SO-48_12.2x27.8mm.step" = "3cec5a5644188f7e221ac2f5bb9bf9d30481e672dab470561dd9ec0cf6c6b12a"

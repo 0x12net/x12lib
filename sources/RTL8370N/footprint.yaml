@@ -1,0 +1,19 @@
+LQFP-128:
+  size_source: 'https://datasheet.lcsc.com/datasheet/pdf/b59c8dd18a83d2fbe7aaf950670a2750.pdf#page=59'
+  device_type: 'LQFP'
+  body_size_x: 14.00
+  body_size_y: 20.00
+  body_height: 1.35 .. 1.40 .. 1.45
+  overall_height: 1.60
+  body_pcb_gap: 0.05 .. 0.15
+  overall_size_x: 16.00
+  overall_size_y: 22.00
+  lead_width: 0.17 .. 0.20 .. 0.27
+  lead_len: 0.45 .. 0.60 .. 0.75
+  lead_height: 0.09 .. 0.20
+  pitch: 0.50
+  num_pins_x: 26
+  num_pins_y: 38
+  EP_size_x: 5.6 .. 6.6 .. 7.5
+  EP_size_y: 5.6 .. 6.6 .. 7.5
+  EP_num_paste_pads: [4, 4]

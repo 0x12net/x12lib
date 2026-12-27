@@ -1,0 +1,27 @@
+type = "converter"
+status = "checked"
+symbol = "x12lib:DKA30"
+footprint = "x12lib:Converter_DCDC_MeanWell_DKA30_THT"
+mpn = ["DKA30A-05", "DKA30B-05", "DKA30C-05", "DKA30A-12", "DKA30B-12", "DKA30C-12", "DKA30A-15", "DKA30B-15", "DKA30C-15"]
+
+[[source]]
+kind = "datasheet"
+url = "https://static.chipdip.ru/lib/246/DOC004246978.pdf"
+used_for = "body, pin positions (bottom view), pin table (p. 1)"
+revision = "DKA30-SPEC 2016-01-15"
+accessed = 2026-12-26
+sha256 = "8cce092b38e5924a6ae2cae87d47e90dec9f0a0d07c1b2c3f9ad78faba1bdd16"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model; its pins are 5.08 mm long, the drawing gives 5.8 mm"
+
+[[expected]]
+rule = "S4.5"
+reason = "the module has no pin 2"
+[files]
+"x12lib.kicad_symdir/DKA30.kicad_sym" = "b24a7d5ee85ea3d703666c89a06eeb6469f619a93a5ae926f399f58bc106ed0b"
+"x12lib.pretty/Converter_DCDC_MeanWell_DKA30_THT.kicad_mod" = "4a968342e33a17719d60a497669e868230d24d8637648c8937d9db7f749941f5"
+"x12lib.3dshapes/Converter_DCDC_MeanWell_DKA30_THT.step" = "b13407e0524c0bcd95acfb8b904db08378ef84afcf1b8a2a695f5343f302918f"

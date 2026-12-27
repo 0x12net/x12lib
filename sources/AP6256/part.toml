@@ -1,0 +1,38 @@
+type = "module"
+status = "checked"
+symbol = "x12lib:AP6256"
+footprint = "x12lib:AMPAK_AP62xx"
+mpn = ["AP6256"]
+lcsc = ["C5248079"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/49005e83369bc2f544eeb8fb56031654.pdf"
+used_for = "pins (p. 12 to 14), module dimensions (p. 15), recommended footprint (p. 16)"
+accessed = 2026-12-26
+sha256 = "135690e108bb781b4b23aeeb407e4bdeb55ac4bb76a2a9c8246a2428b4815903"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C5248079"
+used_for = "second source for the pad positions and numbers"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "pin names compared; 3D model: 12 x 12 x 1.51 mm, the datasheet gives 1.65 mm maximum"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of supply and ground pins"
+
+[[expected]]
+rule = "S4.2"
+reason = "not a power converter: VIN_LDO_OUT feeds the module itself"
+[files]
+"x12lib.kicad_symdir/AP6256.kicad_sym" = "ad90f59648eaddb194691276e7110bc773d4dada732065bbe0b32d3bab1a4f16"
+"x12lib.pretty/AMPAK_AP62xx.kicad_mod" = "9edd8248ee939dcea7ba22bd3f75123685f15bfc4bfb2252bbcc78bcb4a71996"
+"x12lib.3dshapes/AMPAK_AP62xx.step" = "fb7bb9d5078f59891fd0295f8e0d85b11af353a9eb6919b9e825f7efd1354f9a"

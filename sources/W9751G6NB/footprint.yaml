@@ -1,0 +1,15 @@
+FBGA-84:
+  size_source: 'https://datasheet.lcsc.com/datasheet/pdf/a64249fc9f743c171a3d9bfec2a33cfd.pdf#page=86'
+  device_type: 'FBGA'
+  package_type: 'BGA'
+  body_size_x: 8.0
+  body_size_y: 12.5
+  body_pcb_gap: 0.325
+  overall_height: 0.93
+  pitch: 0.8
+  layout_x: 9
+  layout_y: 15
+  ball_diameter: 0.45
+  pad_diameter: 0.40   # Winbond: "PCB ball land suggested <= 0.4 mm"
+  ball_type: 'collapsible'
+  row_skips: [[4, 5, 6], [4, 5, 6], [4, 5, 6], [4, 5, 6], [4, 5, 6], [4, 5, 6], [4, 5, 6], [4, 5, 6], [4, 5, 6], [1, 4, 5, 6], [4, 5, 6, 9], [1, 4, 5, 6], [4, 5, 6, 9], [1, 4, 5, 6], [4, 5, 6, 9]]

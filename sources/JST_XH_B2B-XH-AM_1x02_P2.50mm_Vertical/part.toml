@@ -1,0 +1,22 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "connector"
+status = "generated"
+symbol = "Connector_Generic:Conn_01x02"
+footprint = "x12lib:JST_XH_B2B-XH-AM_1x02_P2.50mm_Vertical"
+copied_from = "Connector_JST:JST_XH_B2B-XH-AM_1x02_P2.50mm_Vertical"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Connector_JST; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, jst-2-2.54.stp"
+used_for = "3D model, placed by the pads"
+[files]
+"x12lib.pretty/JST_XH_B2B-XH-AM_1x02_P2.50mm_Vertical.kicad_mod" = "17d78662fd4426b24ee7f020dbf72c161c13bcdb42a8f70c52f94bab5d2985d3"
+"x12lib.3dshapes/JST_XH_B2B-XH-AM_1x02_P2.50mm_Vertical.step" = "6e1016ccf109f5d0d0efc10b82ff01a91b6a5fc1aaeef9cf0a4cacaad0d91101"

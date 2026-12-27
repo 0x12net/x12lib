@@ -1,0 +1,90 @@
+Pin,Name,Type,Side,Unit
+6,PD0;LCD_D2;TWI0_SDA;RSB_SDA;EINTD0,bidirectional,left,GPIO
+7,PD1;LCD_D3;UART1_RTS;EINTD1,bidirectional,left,GPIO
+8,PD2;LCD_D4;UART1_CTS;EINTD2,bidirectional,left,GPIO
+9,PD3;LCD_D5;UART1_RX;EINTD3,bidirectional,left,GPIO
+10,PD4;LCD_D6;UART1_TX;EINTD4,bidirectional,left,GPIO
+11,PD5;LCD_D7;TWI1_SCK;EINTD5,bidirectional,left,GPIO
+12,PD6;LCD_D10;TWI1_SDA;EINTD6,bidirectional,left,GPIO
+13,PD7;LCD_D11;DA_MCLK;EINTD7,bidirectional,left,GPIO
+14,PD8;LCD_D12;DA_BCLK;EINTD8,bidirectional,left,GPIO
+15,PD9;LCD_D13;DA_LRCK;EINTD9,bidirectional,left,GPIO
+16,PD10;LCD_D14;DA_IN;EINTD10,bidirectional,left,GPIO
+17,PD11;LCD_D15;DA_OUT;EINTD11,bidirectional,left,GPIO
+18,PD12;LCD_D18;TWI0_SCK;RSB_SCK;EINTD12,bidirectional,left,GPIO
+19,PD13;LCD_D19;UART2_TX;EINTD13,bidirectional,left,GPIO
+21,PD14;LCD_D20;UART2_RX;EINTD14,bidirectional,left,GPIO
+23,PD15;LCD_D21;UART2_RTS;TWI2_SCK;EINTD15,bidirectional,left,GPIO
+24,PD16;LCD_D22;UART2_CTS;TWI2_SDA;EINTD16,bidirectional,left,GPIO
+25,PD17;LCD_D23;OWA_OUT;EINTD17,bidirectional,left,GPIO
+26,PD18;LCD_CLK;SPI0_CS;EINTD18,bidirectional,left,GPIO
+27,PD19;LCD_DE;SPI0_MOSI;EINTD19,bidirectional,left,GPIO
+28,PD20;LCD_HSYNC;SPI0_CLK;EINTD20,bidirectional,left,GPIO
+29,PD21;LCD_VSYNC;SPI0_MISO;EINTD21,bidirectional,left,GPIO
+49,PE0;CSI_HSYNC;LCD_D0;TWI2_SCK;UART0_RX;EINTE0,bidirectional,right,GPIO
+48,PE1;CSI_VSYNC;LCD_D1;TWI2_SDA;UART0_TX;EINTE1,bidirectional,right,GPIO
+47,PE2;CSI_PCLK;LCD_D8;CLK_OUT;EINTE2,bidirectional,right,GPIO
+46,PE3;CSI_D0;LCD_D9;DA_BCLK;RSB_SCK;EINTE3,bidirectional,right,GPIO
+45,PE4;CSI_D1;LCD_D16;DA_LRCK;RSB_SDA;EINTE4,bidirectional,right,GPIO
+44,PE5;CSI_D2;LCD_D17;DA_IN;EINTE5,bidirectional,right,GPIO
+43,PE6;CSI_D3;PWM1;DA_OUT;OWA_OUT;EINTE6,bidirectional,right,GPIO
+42,PE7;CSI_D4;UART2_TX;SPI1_CS;EINTE7,bidirectional,right,GPIO
+41,PE8;CSI_D5;UART2_RX;SPI1_MOSI;EINTE8,bidirectional,right,GPIO
+40,PE9;CSI_D6;UART2_RTS;SPI1_CLK;EINTE9,bidirectional,right,GPIO
+39,PE10;CSI_D7;UART2_CTS;SPI1_MISO;EINTE10,bidirectional,right,GPIO
+38,PE11;CLK_OUT;TWI0_SCK;IR_RX;EINTE11,bidirectional,right,GPIO
+37,PE12;DA_MCLK;TWI0_SDA;PWM0;EINTE12,bidirectional,right,GPIO
+58,PF0;SDC0_D1;DBG_MS;IR_RX;EINTF0,bidirectional,right,GPIO
+57,PF1;SDC0_D0;DBG_DI;EINTF1,bidirectional,right,GPIO
+56,PF2;SDC0_CLK;UART0_RX;EINTF2,bidirectional,right,GPIO
+55,PF3;SDC0_CMD;DBG_DO;EINTF3,bidirectional,right,GPIO
+54,PF4;SDC0_D3;UART0_TX;EINTF4,bidirectional,right,GPIO
+53,PF5;SDC0_D2;DBG_CK;PWM1;EINTF5,bidirectional,right,GPIO
+59,PC0;SPI0_CLK;SDC1_CLK,bidirectional,right,GPIO
+60,PC1;SPI0_CS;SDC1_CMD,bidirectional,right,GPIO
+61,PC2;SPI0_MISO;SDC1_D0,bidirectional,right,GPIO
+62,PC3;SPI0_MOSI;UART0_TX,bidirectional,right,GPIO
+69,USB-DP,bidirectional,left,"Analog, power"
+68,USB-DM,bidirectional,left,"Analog, power"
+51,HOSCI,input,left,"Analog, power"
+52,HOSCO,output,left,"Analog, power"
+70,~{RESET},input,left,"Analog, power"
+66,TPX1;PA0;DA_BCLK;UART1_RTS;SPI1_CS,bidirectional,left,"Analog, power"
+65,TPX2;PA1;DA_LRCK;UART1_CTS;SPI1_MOSI,bidirectional,left,"Analog, power"
+64,TPY1;PA2;PWM0;DA_IN;UART1_RX;SPI1_CLK,bidirectional,left,"Analog, power"
+63,TPY2;PA3;IR_RX;DA_OUT;UART1_TX;SPI1_MISO,bidirectional,left,"Analog, power"
+79,LRADC0,input,left,"Analog, power"
+33,SVREF;PB3;DDR_REF_D;IR_RX,passive,left,"Analog, power"
+76,TV_VRP,passive,left,"Analog, power"
+75,TV_VRN,passive,left,"Analog, power"
+78,TVIN0,input,left,"Analog, power"
+77,TVIN1,input,left,"Analog, power"
+72,TVOUT,output,left,"Analog, power"
+1,HPL,output,right,"Analog, power"
+88,HPR,output,right,"Analog, power"
+3,HPCOM,output,right,"Analog, power"
+2,HPCOMFB,input,right,"Analog, power"
+87,MICIN,input,right,"Analog, power"
+86,LINL,input,right,"Analog, power"
+84,FMINL,input,right,"Analog, power"
+85,FMINR,input,right,"Analog, power"
+81,VRA1,passive,right,"Analog, power"
+83,VRA2,passive,right,"Analog, power"
+22,VDD-CORE,power_in,top,"Analog, power"
+35,VDD-CORE,power_in,top,"Analog, power"
+71,VDD-CORE,power_in,top,"Analog, power"
+5,VCC-IO,power_in,top,"Analog, power"
+20,VCC-IO,power_in,top,"Analog, power"
+50,VCC-IO,power_in,top,"Analog, power"
+30,VCC-DRAM,power_in,top,"Analog, power"
+31,VCC-DRAM,power_in,top,"Analog, power"
+32,VCC-DRAM,power_in,top,"Analog, power"
+34,VCC-DRAM,power_in,top,"Analog, power"
+36,VCC-DRAM,power_in,top,"Analog, power"
+67,UVCC,power_in,top,"Analog, power"
+80,AVCC,power_in,top,"Analog, power"
+4,HPVCC,power_in,top,"Analog, power"
+73,TV_VCC,power_in,top,"Analog, power"
+89,GND,power_in,bottom,"Analog, power"
+82,AGND,power_in,bottom,"Analog, power"
+74,TVGND,power_in,bottom,"Analog, power"

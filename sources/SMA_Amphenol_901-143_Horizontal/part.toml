@@ -1,0 +1,22 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "connector"
+status = "generated"
+symbol = "Connector:Conn_Coaxial_Small"
+footprint = "x12lib:SMA_Amphenol_901-143_Horizontal"
+copied_from = "Connector_Coaxial:SMA_Amphenol_901-143_Horizontal"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Connector_Coaxial; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, sma-901-143-6RFX.step"
+used_for = "3D model, placed by the pads"
+[files]
+"x12lib.pretty/SMA_Amphenol_901-143_Horizontal.kicad_mod" = "1725af13989d30990a8f4b1c182bc4bb1dad44a289fe7fa234d2fa142471c694"
+"x12lib.3dshapes/SMA_Amphenol_901-143_Horizontal.step" = "8c4ac52daf35aadd3b4bde13881d38437e7727e1de3783dd2d9693a3de3f9fe1"

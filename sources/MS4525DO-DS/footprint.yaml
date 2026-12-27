@@ -1,0 +1,18 @@
+TE_MS4525DO-DSxxxxxxP_Horizontal:
+  description: "Pressure sensor, dual side port, DIP-8, TE Connectivity MS4525DO-DSvoixxxyP, 12.4x9.9mm"
+  datasheet: "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=MS4525DO&DocType=DS&DocLang=English#page=11"
+  tags: "sensor pressure differential TE MS4525DO DIP-8 THT"
+  smd_tht: tht
+  courtyard: 0.25
+  at: [-6.2, 4.95]
+  size: [12.4, 9.9]
+  pins: [
+    ["thtr", "1", -6.35, 3.81, 1.6, 0, 0.8],
+    ["tht", "2", -6.35, 1.27, 1.6, 0, 0.8],
+    ["tht", "3", -6.35, -1.27, 1.6, 0, 0.8],
+    ["tht", "4", -6.35, -3.81, 1.6, 0, 0.8],
+    ["tht", "5", 6.35, -3.81, 1.6, 0, 0.8],
+    ["tht", "6", 6.35, -1.27, 1.6, 0, 0.8],
+    ["tht", "7", 6.35, 1.27, 1.6, 0, 0.8],
+    ["tht", "8", 6.35, 3.81, 1.6, 0, 0.8]
+  ]

@@ -1,0 +1,34 @@
+type = "regulator"
+status = "checked"
+symbol = "x12lib:TPS6282xDMQ"
+footprint = "x12lib:Texas_DMQ0006A_VSON-HR-6_1.5x1.5mm_P0.5mm"
+mpn = ["TPS62824DMQR", "TPS62825DMQR", "TPS62826DMQR", "TPS62827DMQR", "TPS62824ADMQR", "TPS62825ADMQR", "TPS62826ADMQR", "TPS62827ADMQR", "TPS6282518DMQR", "TPS6282533DMQR", "TPS6282618DMQR"]
+lcsc = ["C2650334", "C2073319"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.ti.com/lit/ds/symlink/tps62825.pdf"
+used_for = "pins (p. 3, bottom view), package DMQ0006A (p. 32), land pattern (p. 33)"
+revision = "SLVSEF9I, 2024-03"
+accessed = 2026-12-26
+sha256 = "8a309f2a40486a380242d3f178eb4bda3ef4dca3deca647fa82f763d14866f63"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pins and pads"
+accessed = 2026-12-26
+
+[[source]]
+kind = "model"
+note = "model.py (CadQuery), made from the package drawing in the datasheet"
+used_for = "3D model"
+
+[[expected]]
+rule = "S4.2"
+reason = "supply input at the top of the left side, as in the official symbols of such parts; the exception for regulators does not see this part, because its output is a switch node or a gate, not a power_out pin"
+[files]
+"x12lib.kicad_symdir/TPS6282xDMQ.kicad_sym" = "a11c856f3dd1191a99aa642d82308051085488c295e317539de7669f7fb96147"
+"x12lib.pretty/Texas_DMQ0006A_VSON-HR-6_1.5x1.5mm_P0.5mm.kicad_mod" = "8437f44369658021e3100f63f5eeed9742fd723a79028b21f43d9f21f1588349"
+"x12lib.3dshapes/Texas_DMQ0006A_VSON-HR-6_1.5x1.5mm_P0.5mm.step" = "aba6abd5c06f151b5fe6e381bd220edcbbf272299f3bb77ad0ed7c3ecefda0d9"

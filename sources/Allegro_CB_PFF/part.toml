@@ -1,0 +1,26 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "sensor"
+status = "generated"
+symbol = "Sensor_Current:ACS758xCB-050B-PFF"
+footprint = "x12lib:Allegro_CB_PFF"
+copied_from = "Sensor_Current:Allegro_CB_PFF"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Sensor_Current; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, Allegro_CB_PFF.step"
+used_for = "3D model, placed by the pads"
+
+[[expected]]
+rule = "F5.4"
+reason = "as in the official footprint"
+[files]
+"x12lib.pretty/Allegro_CB_PFF.kicad_mod" = "4699ae5f591dc47d82db21edbc3404af3ef7aebc9f87a76f1cf545ef8eb7d1a6"
+"x12lib.3dshapes/Allegro_CB_PFF.step" = "26a6d2083955efe39a29118ea368428dfee89c08721d8591de4391e58e3d1e61"

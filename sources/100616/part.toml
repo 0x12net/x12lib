@@ -1,0 +1,22 @@
+type = "connector"
+status = "checked"
+symbol = "Connector:RJ45_Shielded"
+footprint = "x12lib:RJ45_TE_100616-x_Vertical"
+mpn = ["100616-1", "100616-2"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=100616&DocType=Customer+Drawing&DocLang=English"
+used_for = "body (sheet 1), holes and contact 1 (sheet 2, circuit side view: mirrored)"
+revision = "Rev. P, 2011-10"
+accessed = 2026-12-26
+sha256 = "17399119a75cb8633eeb207fee37a6cb55dc3951c2b2accdb80cad702ae3fb92"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model (C-100616-2 by the manufacturer), compared with the drawing"
+[files]
+"x12lib.pretty/RJ45_TE_100616-x_Vertical.kicad_mod" = "51f4c7c09cf1acd0650e3dfa17d8edc5089375d762ce23bbc1feeedb38e15f36"
+"x12lib.3dshapes/RJ45_TE_100616-x_Vertical.step" = "bda2ca1c378db37ecfff0909c4c8675578a43d4f9a0c9263919b6f3dccf325ef"

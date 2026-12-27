@@ -1,0 +1,31 @@
+type = "interface"
+status = "checked"
+symbol = "x12lib:TPS2378DDA"
+footprint = "Package_SO:TI_SO-PowerPAD-8"
+mpn = ["TPS2378DDA", "TPS2378DDAR"]
+lcsc = ["C337500"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.ti.com/lit/ds/symlink/tps2378.pdf"
+used_for = "pins (p. 3), package DDA0008B (p. 34)"
+revision = "SLVSB99C, 2015-07"
+accessed = 2026-12-26
+sha256 = "17777f924476f1ac197e4ccb02c08468dfac8d3d4504a8786446f23bfcd0c692"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers and names; differences settled by the datasheet"
+accessed = 2026-12-26
+
+[[expected]]
+rule = "S4.2"
+reason = "RTN is the negative rail of the converter behind the internal MOSFET, a ground: it stands at the bottom"
+
+[[expected]]
+rule = "S4.3"
+reason = "the hidden pins of a stack are pads of the same net (repeated numbers in the datasheet pin table): pin 4 and the PowerPAD"
+[files]
+"x12lib.kicad_symdir/TPS2378DDA.kicad_sym" = "73b36914904832ff3837e8d141239f46a63973ab46847c4883d2e80463c0f746"

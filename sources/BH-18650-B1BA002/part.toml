@@ -1,0 +1,29 @@
+type = "battery"
+status = "checked"
+symbol = "Device:Battery_Cell"
+footprint = "x12lib:BatteryHolder_MYOUNG_BH-18650-B1BA002_1x18650"
+mpn = ["BH-18650-B1BA002"]
+# the layout is titled 'Bottom View' but its peg hole and + agree with the top view of the holder: it is used as the view from the component side
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/5f2599547507c2c2cd861970e69d32be.pdf"
+used_for = "body, pads, peg hole, polarity (p. 1)"
+revision = "A/0, 2018-11-14"
+accessed = 2026-12-26
+sha256 = "e95654cfcfad92cbb28bfc236bd7434e85942e68949fa9663b7ad9e6bef738de"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model, reworked by model.py: two pegs removed, one shortened"
+
+[[doubt]]
+risk = "function"
+what = "the layout is titled 'Bottom View', but its peg hole and + agree with the top view: used as the component side view"
+check = "put a sample on a 1:1 print, check the peg and the plus"
+
+[files]
+"x12lib.pretty/BatteryHolder_MYOUNG_BH-18650-B1BA002_1x18650.kicad_mod" = "98c4d5098faea1e6c48b23194cd285eb0d083762a3bd3791b8047558bf6c253a"
+"x12lib.3dshapes/BatteryHolder_MYOUNG_BH-18650-B1BA002_1x18650.step" = "28543b2617e8c3728a42523fc7cc39b3abdf5ce4d6579dff1c8512844b93f063"

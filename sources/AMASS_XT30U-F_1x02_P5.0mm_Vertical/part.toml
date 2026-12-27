@@ -1,0 +1,22 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "connector"
+status = "generated"
+symbol = "Connector_Generic:Conn_01x02"
+footprint = "x12lib:AMASS_XT30U-F_1x02_P5.0mm_Vertical"
+copied_from = "Connector_AMASS:AMASS_XT30U-F_1x02_P5.0mm_Vertical"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Connector_AMASS; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, xt30u-f.step"
+used_for = "3D model, placed by the pads"
+[files]
+"x12lib.pretty/AMASS_XT30U-F_1x02_P5.0mm_Vertical.kicad_mod" = "e5f9a96bd14471aacd3933e188e0dd87e874b9c2ffeb2d51afaf8add3d4558bc"
+"x12lib.3dshapes/AMASS_XT30U-F_1x02_P5.0mm_Vertical.step" = "d5dbe517c4b6246d9dc4f9aa708d4783b143a16c2830f2a4aa517433b408e94c"

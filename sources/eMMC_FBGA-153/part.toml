@@ -1,0 +1,46 @@
+# JEDEC pinout, common to eMMC of all makers in the 153-ball package; the package of the chosen part must be 11.5 x 13 mm.
+type = "memory"
+status = "checked"
+symbol = "x12lib:eMMC_FBGA-153"
+footprint = "x12lib:LFBGA-153_11.5x13mm_Layout14x14_P0.5mm"
+copied_from = "Package_BGA:LFBGA-153_11.5x13mm_Layout14x14_P0.5mm"
+mpn = ["ASFC8G31MB-51BIN"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.alliancememory.com/wp-content/uploads/AllianceMemory_8GB_RevB_eMMC_ASFC8G31MB-51BIN_rev1.0_Dec2025.pdf"
+used_for = "supply and signal balls, package (p. 25): it matches the official footprint"
+revision = "Rev. 1.0, 2025-12"
+accessed = 2026-12-26
+sha256 = "9946d4a48b02b345116aca53b5ddb1af96dcab624e18b5d0b7a3d9366887fe6b"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "grouping of the pins; the symbol is generated again from the datasheet tables"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Package_BGA; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, TFBGA-153(11.5x13).step"
+used_for = "3D model, placed by the pads"
+
+[[expected]]
+rule = "S4.3"
+reason = "stacks of supply and ground pins: hidden pins, the first one visible"
+
+[[expected]]
+rule = "S4.5"
+reason = "ball positions that the package does not have"
+[files]
+"x12lib.kicad_symdir/eMMC_FBGA-153.kicad_sym" = "c749a74b10459cf89880b27cc4627e9b350a8d740b9f21162d3557fd2557836f"
+"x12lib.pretty/LFBGA-153_11.5x13mm_Layout14x14_P0.5mm.kicad_mod" = "3eccd557062519e2b3e7b6dd63e0dae73b28b4a0ea97f2954ff3928e24bb8f6b"
+"x12lib.3dshapes/LFBGA-153_11.5x13mm_Layout14x14_P0.5mm.step" = "41ae3c38e0f3482e25571994c30c04a130db3b565e3ecb38c04039bbb106b84e"

@@ -1,0 +1,20 @@
+QFN-128:
+  size_source: 'https://datasheet.lcsc.com/datasheet/pdf/8dc02a624f68a139ee5d3819a355348e.pdf#page=16'
+  device_type: 'QFN'
+  body_size_x: 12.3
+  body_size_y: 12.3
+  overall_height: 0.80 .. 0.85 .. 0.90
+  lead_height: 0.152
+  lead_width: 0.08 .. 0.13 .. 0.18
+  lead_len: 0.30 .. 0.40 .. 0.50
+  pitch: 0.35
+  num_pins_x: 32
+  num_pins_y: 32
+  EP_size_x: 6.9 .. 7.0 .. 7.1
+  EP_size_y: 6.9 .. 7.0 .. 7.1
+  EP_num_paste_pads: [5, 5]
+  # the datasheet has no land pattern: 0.2 mm beyond the body, inner edge at the longest lead
+  pad_width: 0.18
+  pad_length: 0.70
+  pad_center_to_center_x: 12.0
+  pad_center_to_center_y: 12.0

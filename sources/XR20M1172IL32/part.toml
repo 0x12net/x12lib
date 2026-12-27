@@ -1,0 +1,22 @@
+type = "interface"
+status = "checked"
+symbol = "x12lib:XR20M1172xL32"
+footprint = "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm"
+mpn = ["XR20M1172IL32-F", "XR20M1172IL32TR-F"]
+lcsc = ["C702754"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/8ba63c1cf2f5e8c7d9cd69c2c1a82b46.pdf?productCode=C702754"
+used_for = "pins (p. 2-6), land pattern (p. 55)"
+revision = "REV. 1.2.1"
+accessed = 2026-12-26
+sha256 = "2b3dc37862269637ee21ce35c5e0b37836ec53cf70ee166d6f055cee891c5c75"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+[files]
+"x12lib.kicad_symdir/XR20M1172xL32.kicad_sym" = "e844f5211b263e05d74b237a14f8a8873da23a0b6b5795384ac39d400f44156a"

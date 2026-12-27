@@ -1,0 +1,22 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "fuse"
+status = "generated"
+symbol = "Device:Fuse_Small"
+footprint = "x12lib:Fuse_Schurter_UMZ250"
+copied_from = "Fuse:Fuse_Schurter_UMZ250"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Fuse; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, Fuse_1032.step"
+used_for = "3D model, placed by the pads"
+[files]
+"x12lib.pretty/Fuse_Schurter_UMZ250.kicad_mod" = "f8e78bf726b4576b5cac7e2f7742b75a35f3dbead4c40b2878340a06ebf60873"
+"x12lib.3dshapes/Fuse_Schurter_UMZ250.step" = "e92dfd93ddfe074869521e8df0dd19ac6fd325cb2d56e07c72ae35732a05e5b1"

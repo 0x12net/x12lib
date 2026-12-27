@@ -1,0 +1,32 @@
+type = "connector"
+status = "checked"
+symbol = "Connector:Screw_Terminal_01x01"
+footprint = "x12lib:Wurth_REDCUBE_WP-BUCF_7461086_M4"
+mpn = ["7461086"]
+# centre hole 4.3 mm: free passage of the M4 screw, not in the datasheet
+
+[[source]]
+kind = "datasheet"
+url = "https://www.we-online.com/components/products/datasheet/7461086.pdf"
+used_for = "body, pins, finished hole 1.475 mm for chemical surfaces (p. 1)"
+revision = "001.003, 2025-06-18"
+accessed = 2026-12-26
+sha256 = "61c2292eff417ec833c0db11c7f6a837ef472d0ee10204c6df54810add6fc24c"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model; centre hole"
+
+[[expected]]
+rule = "F7.3"
+reason = "all 12 pins are one terminal, there is no pin 1"
+
+[[doubt]]
+risk = "choice"
+what = "the centre hole of 4.3 mm (free passage of the M4 screw) is not in the datasheet"
+check = "try the screw on the first board"
+[files]
+"x12lib.pretty/Wurth_REDCUBE_WP-BUCF_7461086_M4.kicad_mod" = "a44aad688376a18bd8a2d382c9024085d6948aebed7c31e81b04c58d2bd6851d"
+"x12lib.3dshapes/Wurth_REDCUBE_WP-BUCF_7461086_M4.step" = "519e8264a1db270b5e362186698aa96279a164d39f4af3d18382e529fb01c5c9"

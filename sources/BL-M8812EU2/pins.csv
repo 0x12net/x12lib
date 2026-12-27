@@ -1,0 +1,32 @@
+name,BL-M8812EU2
+reference,U
+footprint,x12lib:LB-LINK_BL-M8812EU2
+footprint_filter,LB?LINK*BL?M8812EU2*
+datasheet,https://www.b-link.net.cn/product_36_321.html
+description,"WiFi 802.11a/n/ac 5GHz 2x2 module, Realtek RTL8812EU, USB 2.0, 5V 1.8A"
+keywords,module WiFi RTL8812EU USB 5GHz
+,,,,
+Pin,Name,Type,Side
+2,USB2.0+DP,bidirectional,left
+3,USB2.0-DM,bidirectional,left
+,,space,left
+,,space,left
+5,~{RESET},input,left
+6,VDD5.0,power_in,right
+7,VDD5.0,power_in,right
+,,space,right
+,,space,right
+,,space,right
+1,GND,power_in,right
+10,GND,power_in,right
+11,GND,power_in,right
+12,GND,power_in,right
+13,GND,power_in,right
+14,GND,power_in,right
+15,GND,power_in,right
+16,GND,power_in,right
+17,GND,power_in,right
+18,GND,power_in,right
+4,GND,power_in,right
+8,GND,power_in,right
+9,GND,power_in,right

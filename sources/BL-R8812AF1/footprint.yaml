@@ -1,0 +1,22 @@
+LB-LINK_BL-R8812AF1:
+  description: "LB-LINK BL-R8812AF1 WiFi module, RTL8812AU, 27x17.8x3.5mm, 12 castellated pads. The module has a bare ground pad on its underside: no vias or bare copper of other nets below it"
+  datasheet: "https://fcc.report/FCC-ID/2AL6K-R8812AF1/4028148.pdf"
+  tags: "module WiFi USB LB-LINK RTL8812AU"
+  smd_tht: "smd"
+  courtyard: 0.25
+  at: [-8.9, 13.5]
+  size: [17.8, 27]
+  pins: [
+    ["smd", "1", 5, -13.5, 0.9, 2],
+    ["smd", "2", 3, -13.5, 0.9, 2],
+    ["smd", "3", 1, -13.5, 0.9, 2],
+    ["smd", "4", -1, -13.5, 0.9, 2],
+    ["smd", "5", -3, -13.5, 0.9, 2],
+    ["smd", "6", -5, -13.5, 0.9, 2],
+    ["smd", "7", -5.65, 13.5, 0.9, 2],
+    ["smd", "8", -4.15, 13.5, 0.9, 2],
+    ["smd", "9", -2.65, 13.5, 0.9, 2],
+    ["smd", "10", 2.65, 13.5, 0.9, 2],
+    ["smd", "11", 4.15, 13.5, 0.9, 2],
+    ["smd", "12", 5.65, 13.5, 0.9, 2]
+  ]

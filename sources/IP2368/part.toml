@@ -1,0 +1,50 @@
+type = "regulator"
+status = "checked"
+symbol = "x12lib:IP2368"
+footprint = "x12lib:QFN-48-1EP_7x7mm_P0.5mm_EP5.45x5.45mm"
+copied_from = "Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.45x5.45mm"
+mpn = ["IP2368", "IP2368_BZ_VGLIP"]
+lcsc = ["C5203723"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/752f0c4a0b5b0a79a7f68752c4eac200.pdf"
+used_for = "pins (p. 6 to 8), package (p. 25): exposed pad 5.4 mm"
+revision = "V1.41, 2023"
+accessed = 2026-12-26
+sha256 = "842fe7e0f9a7c9f6bffd5da377d3d61958282bac8301390af9f736d0285b14fe"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers and names; differences settled by the datasheet"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Package_DFN_QFN; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "other"
+note = "model generator of the official KiCad library"
+used_for = "3D model; body, pitch and exposed pad as in the footprint, lead size and height typical of the package (model.yaml)"
+
+[[expected]]
+rule = "S4.2"
+reason = "outputs of the internal 5V and 3.3V regulators stand at the top as supply pins, the right side holds the power stage"
+
+[[expected]]
+rule = "S4.3"
+reason = "the hidden pins of a stack are pads of the same net (repeated numbers in the datasheet pin table)"
+
+[[expected]]
+rule = "F6.3"
+reason = "as in the official footprint"
+[files]
+"x12lib.kicad_symdir/IP2368.kicad_sym" = "ee3f148fc5943ca390035462c1422940515c5f2b8ee85bdfc1733311dfdf0ae9"
+"x12lib.pretty/QFN-48-1EP_7x7mm_P0.5mm_EP5.45x5.45mm.kicad_mod" = "66c9b5a70ef02402b62b19b335654c37e2aaedae49e12b45fc25f8288d0fb6b4"
+"x12lib.3dshapes/QFN-48-1EP_7x7mm_P0.5mm_EP5.45x5.45mm.step" = "7ae1c447ed611023baccfcea23771a1af66bd7a545e17fd163bfddc18df222ec"

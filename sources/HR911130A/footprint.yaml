@@ -1,0 +1,29 @@
+RJ45_Hanrun_HR911130A_Horizontal:
+  description: "1 Port RJ45 8P8C receptacle, shielded, with 100/1000 Base-T magnetics, through hole, 2 LEDs, tab down"
+  datasheet: "https://datasheet.lcsc.com/datasheet/pdf/d9b1e130e54a44fe9872ced55aa393e4.pdf"
+  tags: "connector RJ45 8P8C magjack ethernet gigabit"
+  smd_tht: tht
+  courtyard: 0.5
+  # p. 2, Mounting Pattern (component side). Pegs line: 10.92 from the front, body 21.30 deep, 16.10 wide.
+  at: [-8.05, 10.65]
+  size: [16.10, 21.30]
+  pins: [
+    ["thtr", "1", 5.72, -9.16, 1.5, 1.5, 0.89],
+    ["tht", "2", 4.45, -6.62, 1.5, 0, 0.89],
+    ["tht", "3", 3.18, -9.16, 1.5, 0, 0.89],
+    ["tht", "4", 1.91, -6.62, 1.5, 0, 0.89],
+    ["tht", "5", 0.64, -9.16, 1.5, 0, 0.89],
+    ["tht", "6", -0.63, -6.62, 1.5, 0, 0.89],
+    ["tht", "7", -1.90, -9.16, 1.5, 0, 0.89],
+    ["tht", "8", -3.17, -6.62, 1.5, 0, 0.89],
+    ["tht", "9", -4.44, -9.16, 1.5, 0, 0.89],
+    ["tht", "10", -5.71, -6.62, 1.5, 0, 0.89],
+    ["tht", "11", 6.625, 4.63, 1.6, 0, 1.02],
+    ["tht", "12", 4.085, 4.63, 1.6, 0, 1.02],
+    ["tht", "13", -4.085, 4.63, 1.6, 0, 1.02],
+    ["tht", "14", -6.625, 4.63, 1.6, 0, 1.02],
+    ["tht", "SH", 7.745, -3.32, 2.5, 0, 1.63],
+    ["tht", "SH", -7.745, -3.32, 2.5, 0, 1.63],
+    ["npth", "", 5.715, -0.27, 3.25, 0, 3.25],
+    ["npth", "", -5.715, -0.27, 3.25, 0, 3.25]
+  ]

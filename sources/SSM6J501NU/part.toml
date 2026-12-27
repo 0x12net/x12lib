@@ -1,0 +1,32 @@
+type = "mosfet"
+status = "checked"
+symbol = "x12lib:Q_PMOS_DDGSDDSD"
+footprint = "Package_SON:Texas_DQK"
+mpn = ["SSM6J501NU,LF"]
+lcsc = ["C146326"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/d49d4507eef04da3ae69ab6c4e6fc8c5.pdf?productCode=C146326"
+used_for = "pins and package UDFN6B (p. 1): leads and both pads lie on the lands of Texas_DQK"
+revision = "2014-03-01"
+accessed = 2026-12-26
+sha256 = "681265c2a7e52365d5fcde3f5fa8a3527e123b911d2fca64a19a57180098206c"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-symbols"
+note = "official symbol PMN48XP"
+used_for = "graphics; pins by the datasheet"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of pins with one name on one net"
+[files]
+"x12lib.kicad_symdir/Q_PMOS_DDGSDDSD.kicad_sym" = "919be9fc83f5f68fafe7b02273cb3aea03f4e744bd7281fa019520077f7b94a1"

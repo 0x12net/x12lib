@@ -1,0 +1,15 @@
+# Changed after generation: tags start with the type.
+QFN-56:
+  size_source: 'https://www.mediatek.com/products/broadband-wifi/mt7603e'
+  device_type: 'QFN'
+  body_size_x: 7.0
+  body_size_y: 7.0
+  overall_height: 0.85
+  lead_width: 0.15 .. 0.2 .. 0.25
+  lead_len: 0.3 .. 0.4 .. 0.5
+  pitch: 0.4
+  num_pins_x: 14
+  num_pins_y: 14
+  EP_size_x: 4.6
+  EP_size_y: 4.6
+  EP_num_paste_pads: [3, 3]

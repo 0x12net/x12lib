@@ -1,0 +1,22 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "resistor"
+status = "generated"
+symbol = "Device:R_Potentiometer_Small"
+footprint = "x12lib:Potentiometer_Bourns_3224W_Vertical"
+copied_from = "Potentiometer_SMD:Potentiometer_Bourns_3224W_Vertical"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Potentiometer_SMD; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, Potentiometer_Bourns_3224W_Vertical.step"
+used_for = "3D model, placed by the pads"
+[files]
+"x12lib.pretty/Potentiometer_Bourns_3224W_Vertical.kicad_mod" = "0cc525f3eacaeda678672f2f6ead9634b64542fed6e47fc1cad575387f102360"
+"x12lib.3dshapes/Potentiometer_Bourns_3224W_Vertical.step" = "2eb407407a1cd056cd0741c6bf140dce24d49e0294826481a46f41ae0b364ddd"

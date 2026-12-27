@@ -1,0 +1,28 @@
+# Turned by 180 degrees against the old library: here as on the component side view of the drawing, circuit 1 bottom left.
+type = "connector"
+status = "checked"
+symbol = "Connector_Generic:Conn_02x02_Top_Bottom"
+footprint = "x12lib:Molex_Micro-Fit_3.0_44769-0401_2x02_P3.00mm_Vertical"
+mpn = ["44769-0401", "44769-0402", "44769-0403"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.molex.com/pdm_docs/sd/447690401_sd.pdf"
+used_for = "body, holes, circuit 1 (p. 1), circuit numbers and variants (p. 2). It gives no pad size: 1.6 mm is our choice"
+revision = "F2, 2025-01-16"
+accessed = 2026-12-26
+sha256 = "e69fbfa3e4daf10f4851b7305451d6cdb5108ea942fe6076127e272c844a8675"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model (Molex STEP 44769-0401)"
+
+[[doubt]]
+risk = "choice"
+what = "the datasheet gives no pad size: 1.6 mm is ours"
+check = "compare with a sample before the first order"
+[files]
+"x12lib.pretty/Molex_Micro-Fit_3.0_44769-0401_2x02_P3.00mm_Vertical.kicad_mod" = "1631231a2566a70e36bdf485071e2a16b465cba840e0688bff84d80e849e0612"
+"x12lib.3dshapes/Molex_Micro-Fit_3.0_44769-0401_2x02_P3.00mm_Vertical.step" = "46a935a28d0816661adb376dd89d51de560a07777c458b155945dd4832f89cf5"

@@ -1,0 +1,22 @@
+type = "transformer"
+status = "checked"
+symbol = "Transformer:TEZ1.5-D-1"
+footprint = "x12lib:Transformer_YHDC_KMB-0231"
+mpn = ["KMB-0231"]
+
+[[source]]
+kind = "datasheet"
+url = "https://cdn.shopify.com/s/files/1/2723/6858/files/KMB-0231.pdf"
+used_for = "body, pins (bottom view), connection diagram (p. 1)"
+revision = "undated"
+accessed = 2026-12-26
+sha256 = "8f459313ca8449f9a6d57fbcde63f18020925838abbd05bc591dda24cbe41623"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model"
+[files]
+"x12lib.pretty/Transformer_YHDC_KMB-0231.kicad_mod" = "bcb0b4bef475e5b7e5cbbcfe3cf7274d1357ceeaddd20a2d466dc668ee327b83"
+"x12lib.3dshapes/Transformer_YHDC_KMB-0231.step" = "8fccf43a29f0bf78e9bb04a76e2dfd2de4ef8d8ebf06835d7732e983d5ce0829"

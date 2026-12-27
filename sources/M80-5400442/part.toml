@@ -1,0 +1,32 @@
+# The heads of the board mount screws (4 mm) are on the other side of the board: keep it free there.
+type = "connector"
+status = "checked"
+symbol = "Connector_Generic:Conn_02x02_Top_Bottom"
+footprint = "x12lib:Harwin_M80-54004xx_2x02_P2.00mm_Horizontal"
+mpn = ["M80-5400442", "M80-5400422", "M80-5400405"]
+
+[[source]]
+kind = "datasheet"
+url = "https://content.harwin.com/m/501f35f2e26b8fc5/original/DRG-01248-Technical-Drawing-Datasheet-M80-540-pdf.pdf"
+used_for = "body, holes, contact 1"
+revision = "7, 2025-12-05"
+accessed = 2026-12-26
+sha256 = "0a535b10cccd410799040ad81e31ab405bdb50754b62661195dc0addf0413ac5"
+
+[[source]]
+kind = "pinout"
+url = "https://content.harwin.com/m/af82fc432c606a31/original/C005-C005XX-Component-Specification-Datamate-M80-and-M83-Series-2-00mm-4-00mm-pitch-High-Reliability.pdf"
+used_for = "contact numbering of the 4-contact connector (p. 6 and 7)"
+revision = "43, 2026-02-12"
+accessed = 2026-12-26
+sha256 = "367cbea446a81015ebad9be4a9ae5f8eced4f4adcf66866f34bba49b46f3c86d"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model and pad diameter"
+accessed = 2026-12-26
+[files]
+"x12lib.pretty/Harwin_M80-54004xx_2x02_P2.00mm_Horizontal.kicad_mod" = "bc4a153e372e5cd15a09353004199783c8ce3dd14ad28fbb029e0d45fd034f64"
+"x12lib.3dshapes/Harwin_M80-54004xx_2x02_P2.00mm_Horizontal.step" = "98e2febac29a9d5db59182312570d005e085ea75993219608599daf42500325e"

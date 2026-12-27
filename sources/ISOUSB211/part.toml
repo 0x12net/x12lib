@@ -1,0 +1,33 @@
+type = "isolator"
+status = "checked"
+symbol = "x12lib:ISOUSB211"
+footprint = "x12lib:SSOP-28_7.5x10.3mm_P0.65mm"
+mpn = ["ISOUSB211DP", "ISOUSB211DPR"]
+lcsc = ["C5772877"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.ti.com/lit/ds/symlink/isousb211.pdf"
+used_for = "pins (p. 3 and 4), body and leads (p. 39), land pattern (p. 40)"
+revision = "SLLSFC5D, 2025-04"
+accessed = 2026-12-26
+sha256 = "68b776ae94deeda85eb121d9acc093b8331dd5e162a4492fa35c6bd8ac03185b"
+
+[[source]]
+kind = "model"
+note = "made by the generator from ssop28.yaml"
+used_for = "3D model"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of pins with one name on one net"
+[files]
+"x12lib.kicad_symdir/ISOUSB211.kicad_sym" = "f7d0a16fb3d123ef1adedf4ed9671aa2521aeaea4068da6267e1125b3b3d795f"
+"x12lib.pretty/SSOP-28_7.5x10.3mm_P0.65mm.kicad_mod" = "3c43c4f771d2f32f7417cf88f3e54c4cd5f1d9f17e6dc331ed300a347984e060"
+"x12lib.3dshapes/SSOP-28_7.5x10.3mm_P0.65mm.step" = "731c9cff1c3a450b2ed98c0d5a4e1dea189b1787b66222e977da5484d6788596"

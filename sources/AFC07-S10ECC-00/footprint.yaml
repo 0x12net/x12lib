@@ -1,0 +1,22 @@
+Jushuo_AFC07-S10Exx-00_1x10-1MP_P0.50mm_Horizontal:
+  description: "Jushuo AFC07 FFC/FPC connector, 10 upper-side contacts, 0.5mm pitch, 2.0mm height, ZIF flip latch, SMD, horizontal"
+  datasheet: "https://datasheet.lcsc.com/datasheet/pdf/e6db9dca17f20fc619a0f13e17b23bd3.pdf"
+  tags: "connector Jushuo AFC07 FFC FPC ZIF 0.5mm upper contacts horizontal"
+  smd_tht: smd
+  courtyard: 0.5
+  at: [-5.3, 2.175]
+  size: [10.6, 4.35]
+  pins: [
+    ["smd", "1", -2.25, 2.825, 0.3, 1.2],
+    ["smd", "2", -1.75, 2.825, 0.3, 1.2],
+    ["smd", "3", -1.25, 2.825, 0.3, 1.2],
+    ["smd", "4", -0.75, 2.825, 0.3, 1.2],
+    ["smd", "5", -0.25, 2.825, 0.3, 1.2],
+    ["smd", "6", 0.25, 2.825, 0.3, 1.2],
+    ["smd", "7", 0.75, 2.825, 0.3, 1.2],
+    ["smd", "8", 1.25, 2.825, 0.3, 1.2],
+    ["smd", "9", 1.75, 2.825, 0.3, 1.2],
+    ["smd", "10", 2.25, 2.825, 0.3, 1.2],
+    ["smd", "MP", -3.85, 0.655, 2.2, 3.3],
+    ["smd", "MP", 3.85, 0.655, 2.2, 3.3]
+  ]

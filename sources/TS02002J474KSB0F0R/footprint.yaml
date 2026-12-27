@@ -1,0 +1,12 @@
+C_Rect_L24.0mm_W11.0mm_P20.00mm_Suntan_TS02:
+  description: "Suntan TS02 dipped metallized polyester film capacitor, 24.0x11.0 mm max, 20.0 mm pitch"
+  datasheet: "https://www.suntan.com.hk/pdf/Plastic-Film-Capacitors/TS02.pdf"
+  tags: "capacitor film polyester radial Suntan TS02 THT"
+  smd_tht: tht
+  automatic_pin1_mark: false
+  at: [-12.0, 5.5]
+  size: [24.0, 11.0]
+  pins: [
+    ["tht", "1", -10, 0, 2.0, 2.0, 1.0],
+    ["tht", "2", 10, 0, 2.0, 2.0, 1.0]
+  ]

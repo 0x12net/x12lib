@@ -1,0 +1,14 @@
+LFBGA-346:
+  size_source: 'https://datasheet.lcsc.com/datasheet/pdf/5460e5aade316def3718f1c06a3067fd.pdf#page=37'
+  device_type: 'LFBGA'
+  package_type: 'BGA'
+  body_size_x: 11.7
+  body_size_y: 13.6
+  body_pcb_gap: 0.21
+  overall_height: 1.17
+  pitch: 0.65
+  layout_x: 18
+  layout_y: 21
+  ball_diameter: 0.30
+  ball_type: 'collapsible'
+  row_skips: [[4, 6, 8, 10, 12, 14], [], [], [18], [1], [18], [1], [18], [], [18], [1], [], [1, 7, 9, 18], [], [18], [1], [18], [1, 14, 15], [], [4, 5], [4, 5, 7, 9, 12, 14, 16]]

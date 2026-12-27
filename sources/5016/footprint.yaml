@@ -1,0 +1,11 @@
+TestPoint_Keystone_5016_Compact:
+  description: "Keystone 5016 compact SMD test point loop"
+  datasheet: "https://www.keyelco.com/product-pdf.cfm?p=1354"
+  tags: "mechanical test point Keystone 5016 SMD"
+  smd_tht: smd
+  automatic_pin1_mark: false
+  at: [-1.905, 1.42]
+  size: [3.81, 2.84]
+  pins: [
+    ["smd", "1", 0, 0, 4.7, 3.43]
+  ]

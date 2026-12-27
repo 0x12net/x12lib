@@ -1,0 +1,46 @@
+type = "module"
+status = "checked"
+symbol = "x12lib:HLK-76x8x"
+footprint = "x12lib:Hi-Link_HLK-7628N"
+mpn = ["HLK-7628N"]
+lcsc = ["C209920"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/d70155bfd46d9fd7c5af7c4e7ef9a320.pdf"
+used_for = "pins (p. 10 to 12), dimensions and recommended footprint (p. 13), height (p. 7)"
+revision = "V1.0"
+accessed = 2026-12-26
+sha256 = "eb5180ef83882250d4d7ebdb566d6a884940fb27503f1e88560964583a574081"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C209920"
+used_for = "second source for the pads"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "pin names compared"
+
+[[source]]
+kind = "other"
+note = "model.py; board thickness 0.8 mm and shield outline are not in the datasheet: assumed, scaled off the picture (p. 10)"
+used_for = "3D model made with CadQuery"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of supply and ground pins"
+
+[[doubt]]
+risk = "model"
+what = "board thickness 0.8 mm and shield outline are scaled off a picture"
+check = "measure a module if the height matters"
+
+[files]
+"x12lib.kicad_symdir/HLK-76x8x.kicad_sym" = "fe27faf50db1e187df9f5455058d7dbfadf87fdc75dc9c69f2be07b52aa8fe4a"
+"x12lib.pretty/Hi-Link_HLK-7628N.kicad_mod" = "8b7bcc7326727e5dd2cbcf4a1259ceda28dc1cf51d83f1134cdd82c63238ffb1"
+"x12lib.3dshapes/Hi-Link_HLK-7628N.step" = "fd2e02790a142010c474e601fbef760512c6f5f2313d9a294752ea7711eba46f"

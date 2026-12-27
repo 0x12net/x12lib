@@ -1,0 +1,21 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "transformer"
+status = "generated"
+footprint = "x12lib:Transformer_Ethernet_Halo_N5_SO-16_7.11x12.7mm"
+copied_from = "Transformer_SMD:Transformer_Ethernet_Halo_N5_SO-16_7.11x12.7mm"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Transformer_SMD; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, Transformer_Ethernet_Halo_N5_SO-16_7.11x12.7mm.step"
+used_for = "3D model, placed by the pads"
+[files]
+"x12lib.pretty/Transformer_Ethernet_Halo_N5_SO-16_7.11x12.7mm.kicad_mod" = "caa9121bda69b625a996ad24579a04f70d5f06ea65cc2a015d097a0c31f2b3c3"
+"x12lib.3dshapes/Transformer_Ethernet_Halo_N5_SO-16_7.11x12.7mm.step" = "de5cefed999f5aad805788bb057f33a573fa8fb49eab30f0f72f48940693b9c1"

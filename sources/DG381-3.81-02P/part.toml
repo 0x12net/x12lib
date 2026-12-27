@@ -1,0 +1,30 @@
+# Not the Phoenix MKDS-1-2-3.81 or MetzConnect Type086 of the official library: their holes are 1.1 mm, the datasheet wants 1.4 mm for the 0.6 x 0.9 mm pin.
+type = "connector"
+status = "checked"
+symbol = "Connector:Screw_Terminal_01x02"
+footprint = "x12lib:TerminalBlock_Degson_DG381-3.81-02P_1x02_P3.81mm_Horizontal"
+mpn = ["DG381-3.81-02P-14-00A(H)"]
+lcsc = ["C5381845"]
+
+[[source]]
+kind = "datasheet"
+url = "https://cdn.promelec.ru/upload/items/2020/04/13/DG381-3.5_3.81-XXP-1Y-00A(H)_.pdf"
+used_for = "body, pins and holes (p. 1). It gives no pad size: 2.4 mm is our choice"
+revision = "D0"
+accessed = 2026-12-26
+sha256 = "36252fe6adccb25548121fd6448ccf860d05dc629bf75a6f4fb933e2a7524e04"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model, pad size"
+
+[[doubt]]
+risk = "choice"
+what = "the datasheet gives no pad size: 2.4 mm is ours"
+check = "compare with a sample before the first order"
+
+[files]
+"x12lib.pretty/TerminalBlock_Degson_DG381-3.81-02P_1x02_P3.81mm_Horizontal.kicad_mod" = "5626408b209310adccc979967ce8f01cbc2b548ebb11e68c53e95694e984c100"
+"x12lib.3dshapes/TerminalBlock_Degson_DG381-3.81-02P_1x02_P3.81mm_Horizontal.step" = "521f0c5c646e9c34949e5dd8ea658eb56a9cebd48ec81dce98e02065651e3263"

@@ -1,0 +1,50 @@
+type = "rf"
+status = "checked"
+symbol = "x12lib:MFRC522"
+footprint = "x12lib:HVQFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
+copied_from = "Package_DFN_QFN:HVQFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
+mpn = ["MFRC52202HN1,151", "MFRC52202HN1,157"]
+lcsc = ["C11322"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.electrokit.com/upload/quick/89/70/07a3_41023834.pdf"
+used_for = "pins (table 3, p. 6 and 7), package SOT617-1 (p. 88)"
+note = "copy of https://www.nxp.com/docs/en/data-sheet/MFRC522.pdf"
+revision = "Rev. 3.9, 2016-04-27"
+accessed = 2026-12-26
+sha256 = "5e2fdff12348a21b0203fed3fc49a252d589c39511324ad29396e1975fe01451"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "pin names compared"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Package_DFN_QFN; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "other"
+note = "model generator of the official KiCad library"
+used_for = "3D model; body, pitch and exposed pad as in the footprint, lead size and height typical of the package (model.yaml)"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of supply and ground pins"
+
+[[expected]]
+rule = "S3.1"
+reason = "warning only: pins kept on the 100 mil grid, columns of different height"
+
+[[expected]]
+rule = "F6.3"
+reason = "as in the official footprint"
+[files]
+"x12lib.kicad_symdir/MFRC522.kicad_sym" = "d5c495bc165f0ff7e404dde84d71e9e52fc19008b27c8611c85236894f09d702"
+"x12lib.pretty/HVQFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm.kicad_mod" = "fc10fbb2e40f5073ba7090cf05dc64ccbe111e0052c9601a8b8f966ed5c91902"
+"x12lib.3dshapes/HVQFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm.step" = "66e673d40b84ca77f12a80dd2b67797592cab09344a2e5c194985fb5bab738df"

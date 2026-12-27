@@ -1,0 +1,22 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "converter"
+status = "generated"
+symbol = "Converter_DCDC_Isolated:TMA-0505D"
+footprint = "x12lib:Converter_DCDC_TRACO_TBA2-xxxx_Dual_THT"
+copied_from = "Converter_DCDC:Converter_DCDC_TRACO_TBA2-xxxx_Dual_THT"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Converter_DCDC; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, TMH_2415D.STEP"
+used_for = "3D model, placed by the pads"
+[files]
+"x12lib.pretty/Converter_DCDC_TRACO_TBA2-xxxx_Dual_THT.kicad_mod" = "b494d25a7b2362daea264371f078fc5fc90a6c69849538cebc83f8b64682f7a9"
+"x12lib.3dshapes/Converter_DCDC_TRACO_TBA2-xxxx_Dual_THT.step" = "d41ea52f71f402ace27c08b22abbd55c3c06b801461a1b27dd6326ac82da7117"

@@ -1,0 +1,16 @@
+type = "resistor"
+status = "checked"
+symbol = "Device:R_Small"
+footprint = "x12lib:R_Jumper_Milliohm_HoT-8.2_8.2x1.5mm"
+mpn = ["HoT(0.45*1.5)-8.2-0R-I"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/8f30732c0584b876c9e1c9b86fb10737.pdf"
+used_for = "body, terminals, land pattern (p. 2)"
+revision = "Ho-A0, 2019-04-15"
+accessed = 2026-12-26
+sha256 = "8f6260834550058fb761592e18d04760efa35c3f6156dee9260afb29044a36f6"
+[files]
+"x12lib.pretty/R_Jumper_Milliohm_HoT-8.2_8.2x1.5mm.kicad_mod" = "c50a98c2d7f37e2dc9ef034886b74a7c58062ddadfb8bf1a27b0ff99780738e6"
+"x12lib.3dshapes/R_Jumper_Milliohm_HoT-8.2_8.2x1.5mm.step" = "eac95d894d767c0dc6dae7243d1f3d6f4023254a68cf2b6bc95aabe043b913fa"

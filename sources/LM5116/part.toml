@@ -1,0 +1,41 @@
+type = "regulator"
+status = "checked"
+symbol = "x12lib:LM5116"
+footprint = "Package_SO:Texas_PWP0020A"
+mpn = ["LM5116MH/NOPB", "LM5116MHX/NOPB"]
+lcsc = ["C13755"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.ti.com/lit/ds/symlink/lm5116.pdf"
+used_for = "pins (p. 3 and 4), package PWP0020A"
+revision = "SNVS499I, 2023-11"
+accessed = 2026-12-26
+sha256 = "d681490326f776660c56c35ce805095890cb4692850e7314790a5f43e4f67f79"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C13755"
+used_for = "second source for pin numbers and names"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "symbol layout; names, types, fields corrected by the datasheet"
+
+[[expected]]
+rule = "S4.2"
+reason = "controller: VCC, the output of its internal regulator, stands with the supply pins on the left"
+
+[[expected]]
+rule = "S4.4"
+reason = "VCC is an output of the internal regulator, VOUT an input that senses the output voltage"
+
+[[expected]]
+rule = "S3.1"
+reason = "warning only: pins kept on the 100 mil grid, half a step off the centre"
+[files]
+"x12lib.kicad_symdir/LM5116.kicad_sym" = "b5d9effd1a69e3b04dfa70d830cae3c1e2a5bff4dfc1112c22eb82ef01772060"

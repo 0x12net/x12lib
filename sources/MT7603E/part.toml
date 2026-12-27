@@ -1,0 +1,54 @@
+# AVDD12_OUT is AVDD12 of the datasheet, pin 17: the output of the internal 1.2 V LDO, kept apart from the supply input AVDD12, pin 24.
+type = "transceiver"
+status = "checked"
+symbol = "x12lib:MT7603E"
+footprint = "x12lib:QFN-56-1EP_7x7mm_P0.4mm_EP4.6x4.6mm"
+mpn = ["MT7603EN"]
+lcsc = ["C2940212"]
+
+[[source]]
+kind = "datasheet"
+url = "https://blog.csdn.net/szx940213/article/details/83583231"
+note = "pages of the MediaTek datasheet as pictures, given by the owner"
+used_for = "pins (pinout and pin description), strapping, package drawing. The table of dimensions is not among the pages: exposed pad 4.6 mm agrees with the drawing by scale"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers and names; package"
+
+[[source]]
+kind = "other"
+url = "https://www.lcsc.com/product-detail/C2940212.html"
+note = "package name QFN-56_L7.0-W7.0-P0.40-BL-EP4.6"
+used_for = "second source for the body, pitch and exposed pad"
+accessed = 2026-12-26
+
+[[source]]
+kind = "other"
+note = "generator of the official library"
+used_for = "lands by IPC and the 3D model; lead size and height are typical values of the package"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of supply and ground pins"
+
+[[expected]]
+rule = "S3.1"
+reason = "warning only: pins kept on the 100 mil grid, columns of different height"
+
+[[expected]]
+rule = "F6.3"
+reason = "exposed pad with segmented paste, as in the official QFN"
+
+[[doubt]]
+risk = "fit"
+what = "the table of package dimensions is missing: body, lands and the 4.6 mm exposed pad are typical values, checked by scale"
+check = "find the page with the dimensions, or measure a chip"
+
+[files]
+"x12lib.kicad_symdir/MT7603E.kicad_sym" = "64c742fe14eb9ab5c7fe0c800fbe53868da809ed5201405dd251ee207a931edc"
+"x12lib.pretty/QFN-56-1EP_7x7mm_P0.4mm_EP4.6x4.6mm.kicad_mod" = "e94a751fd59fc51b5e17d6c8edb8db3e8c50eae62d1168494dc42bff5663a46d"
+"x12lib.3dshapes/QFN-56-1EP_7x7mm_P0.4mm_EP4.6x4.6mm.step" = "1f82c4bbd0dbb8bceebd25aef0858e1c204c62c4ca4acb93b84ed9c245abc868"

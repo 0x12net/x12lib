@@ -1,0 +1,44 @@
+type = "connector"
+status = "checked"
+symbol = "x12lib:KLS12-TL051"
+footprint = "x12lib:RJ45_Hanrun_HR911105A_Horizontal"
+copied_from = "Connector_RJ:RJ45_Hanrun_HR911105A_Horizontal"
+mpn = ["KLS12-TL051-1x1-G/Y-1-03", "L-KLS12-TL051-1x1-G/Y-1-03"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.klsconnector.com/wp-content/uploads/20170531105013KLS12-TL051pdf.pdf"
+used_for = "holes (p. 1: the official footprint is within 0.13 mm), pins and schematic (p. 2; 4 and 5 are the 1000 pF capacitor)"
+accessed = 2026-12-26
+sha256 = "35e4dc0dbfeb6cedc9ebad530434bc7cfa228f2cf740eb8489428136f07cd4d2"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "symbol drawing"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Connector_RJ; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, KLS12-TL051-1x1-GY-1-03.STEP"
+used_for = "3D model, placed by the pads"
+
+[[expected]]
+rule = "S3.1"
+reason = "the outline differs from the centre by 1.27 mm along y only"
+
+[[expected]]
+rule = "S4.1"
+reason = "LED, capacitor and shield pins have no name in the datasheet, the drawing in the symbol shows them"
+[files]
+"x12lib.kicad_symdir/KLS12-TL051.kicad_sym" = "ee57630b0ba0c5baca6e163af42f2be26cec7f70cc2931a8f9e62c4b155ffb75"
+"x12lib.pretty/RJ45_Hanrun_HR911105A_Horizontal.kicad_mod" = "986f443d9c82d9c0fbdfe4b9c5e36bc5ff9cbf734812ffd94e49a7276c9991d4"
+"x12lib.3dshapes/RJ45_Hanrun_HR911105A_Horizontal.step" = "efe7c3dc701e6a57bae7f72898974bc244fd6a4b3dd1a34e8274edaa53751c14"

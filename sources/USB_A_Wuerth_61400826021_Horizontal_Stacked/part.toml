@@ -1,0 +1,22 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "connector"
+status = "generated"
+symbol = "Connector:USB_A_Stacked"
+footprint = "x12lib:USB_A_Wuerth_61400826021_Horizontal_Stacked"
+copied_from = "Connector_USB:USB_A_Wuerth_61400826021_Horizontal_Stacked"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Connector_USB; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, USB_A_XUNPU_Horizontal_Stacked.step"
+used_for = "3D model, placed by the pads"
+[files]
+"x12lib.pretty/USB_A_Wuerth_61400826021_Horizontal_Stacked.kicad_mod" = "6bbec6553bb61ffc7e3ee812083e73bf750cfc4dc87d02739dbb0840879a90ce"
+"x12lib.3dshapes/USB_A_Wuerth_61400826021_Horizontal_Stacked.step" = "658f6bf8d564bafad59f9d02c601ce1e57005161012781ef3fa8c4345712e043"

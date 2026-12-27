@@ -1,0 +1,14 @@
+A:
+  size_source: 'https://www.ti.com/lit/ds/symlink/cc2340r5.pdf'
+  device_type: 'VQFN'
+  body_size_x: 4.0
+  body_size_y: 4.0
+  overall_height: 1.0
+  lead_width: 0.18 .. 0.3
+  lead_len: 0.3 .. 0.5
+  pitch: 0.5
+  num_pins_x: 6
+  num_pins_y: 6
+  EP_size_x: 2.45
+  EP_size_y: 2.45
+  EP_num_paste_pads: [2, 2]

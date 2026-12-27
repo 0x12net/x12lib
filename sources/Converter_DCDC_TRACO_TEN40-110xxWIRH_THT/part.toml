@@ -1,0 +1,22 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "converter"
+status = "generated"
+symbol = "Converter_DCDC_Isolated:TEN20-11011WIRH"
+footprint = "x12lib:Converter_DCDC_TRACO_TEN40-110xxWIRH_THT"
+copied_from = "Converter_DCDC:Converter_DCDC_TRACO_TEN40-110xxWIRH_THT"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Converter_DCDC; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, TEN50WI.stp"
+used_for = "3D model, placed by the pads"
+[files]
+"x12lib.pretty/Converter_DCDC_TRACO_TEN40-110xxWIRH_THT.kicad_mod" = "7e34fca747f9adb15f173a2acad0905cb1aed844ce5e896404624b38415972ba"
+"x12lib.3dshapes/Converter_DCDC_TRACO_TEN40-110xxWIRH_THT.step" = "ec41291d020b138ecb3d3df1a05c30562d0362c5c16219f49860f1bc57d780e9"

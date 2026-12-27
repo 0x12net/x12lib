@@ -1,0 +1,26 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "fuse"
+status = "generated"
+symbol = "Device:Fuse_Small"
+footprint = "x12lib:Fuse_Littelfuse-NANO2-451_453"
+copied_from = "Fuse:Fuse_Littelfuse-NANO2-451_453"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Fuse; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, Fuse_2410.step"
+used_for = "3D model, placed by the pads"
+
+[[expected]]
+rule = "F6.3"
+reason = "as in the official footprint"
+[files]
+"x12lib.pretty/Fuse_Littelfuse-NANO2-451_453.kicad_mod" = "9329eaa305a8c7d33efb6564b476c72d516c6a61ec7d0ded38f5f53a27a74565"
+"x12lib.3dshapes/Fuse_Littelfuse-NANO2-451_453.step" = "1fbc712718061250794bb462538f3d938abede4ccd098394f2fe570c6f90d5f2"

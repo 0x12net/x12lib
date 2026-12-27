@@ -1,0 +1,31 @@
+type = "fuse"
+status = "checked"
+symbol = "Device:Fuse_Small"
+footprint = "x12lib:Fuseholder_Blade_Mini_Littelfuse_FL1_178.6764.0001"
+mpn = ["178.6764.0001"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.mouser.com/datasheet/2/240/Littelfuse-Fuseholder-MINI-FL1-PCB-Mount-1317214.pdf"
+used_for = "body, holes 1.5 and 2.7 mm, their pitch and offset (p. 1)"
+revision = "111616"
+accessed = 2026-12-26
+sha256 = "347ed5e85290238828362e43b24eaf3c2a2027fa7c03c46ce095056a2a791aec"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model; position of the body to the pins (the drawing does not dimension it)"
+
+[[expected]]
+rule = "F7.3"
+reason = "two-terminal part without polarity: no pad is marked as pin 1"
+
+[[doubt]]
+risk = "choice"
+what = "the drawing does not dimension the body against the pins: the position is that of the 3D model"
+check = "measure a sample if parts stand close to it"
+[files]
+"x12lib.pretty/Fuseholder_Blade_Mini_Littelfuse_FL1_178.6764.0001.kicad_mod" = "d028dbf7d927becb5fec03059c722ae0f9ef29f63882f85fe3bfba3291a0e53a"
+"x12lib.3dshapes/Fuseholder_Blade_Mini_Littelfuse_FL1_178.6764.0001.step" = "51c9cf5e980db2a3f56c0f74b22441cb7fe7e3d7ca31caa8fc706278f5b05278"

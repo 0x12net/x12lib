@@ -1,0 +1,26 @@
+type = "transceiver"
+status = "checked"
+symbol = "x12lib:CA-IS3052W"
+footprint = "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+mpn = ["CA-IS3052W"]
+lcsc = ["C970941"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/832346a72be9b41406a7fac96cd44f37.pdf?productCode=C970941"
+used_for = "pins (p. 6), package SOIC16-WB"
+revision = "1.10"
+accessed = 2026-12-26
+sha256 = "202103ff414ec669825e7455f335ec2e9e0355dd02a2cf63a0443454c473c120"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of pins with one name on one net"
+[files]
+"x12lib.kicad_symdir/CA-IS3052W.kicad_sym" = "9b330901188ac626da037dc84592e9d657564ad494c3b583faa450e87a9135be"

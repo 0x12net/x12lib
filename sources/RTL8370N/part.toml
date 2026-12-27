@@ -1,0 +1,56 @@
+# The datasheet is that of RTL8370NI-VB. EasyEDA calls pins 65 and 66 (GPIO8, GPIO9) RESERVED on RTL8370N-VB.
+type = "interface"
+status = "checked"
+symbol = "x12lib:RTL8370Nx"
+footprint = "x12lib:LQFP-128-1EP_14x20mm_P0.5mm_EP6.6x6.6mm"
+mpn = ["RTL8370N-VB-CG", "RTL8370NI-VB-CG"]
+lcsc = ["C2803243", "C5155990"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/b59c8dd18a83d2fbe7aaf950670a2750.pdf"
+used_for = "pins (p. 14 to 24), package (p. 59). No land pattern: IPC pads"
+revision = "RTL8370NI-VB draft, Rev. 0.1"
+accessed = 2026-12-26
+sha256 = "a86001533952f236cb47654414b79d50a301eac885a39351314150553d46d3c1"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C2803243, C5155990"
+used_for = "second source for the pins and the pads, compared pin by pin with a script"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "grouping of the pins; the symbol is generated again from the datasheet tables"
+
+[[source]]
+kind = "model"
+note = "official KiCad generator, dimensions of the drawing"
+used_for = "3D model"
+
+[[expected]]
+rule = "S4.3"
+reason = "stacks of supply and ground pins: hidden pins, the first one visible"
+
+[[expected]]
+rule = "F6.3"
+reason = "the exposed pad has its paste in separate unnumbered pads"
+
+[[doubt]]
+risk = "function"
+what = "the pins are those of RTL8370NI-VB; EasyEDA calls pins 65 and 66 (GPIO8, GPIO9) RESERVED on RTL8370N-VB"
+check = "leave 65 and 66 unused, or find the RTL8370N datasheet"
+
+[[doubt]]
+risk = "choice"
+what = "the datasheet gives no land pattern: the pads are IPC values"
+check = "compare with the vendor's reference board"
+
+[files]
+"x12lib.kicad_symdir/RTL8370Nx.kicad_sym" = "9171a1c76b140384e485b60580f7f4e4cae3d6951834d72a7850d6679ee6aec1"
+"x12lib.pretty/LQFP-128-1EP_14x20mm_P0.5mm_EP6.6x6.6mm.kicad_mod" = "18d624f9227e858c9fd020f7d732705ea31dd408766cf58f62c31eb0b36fcf31"
+"x12lib.3dshapes/LQFP-128-1EP_14x20mm_P0.5mm_EP6.6x6.6mm.step" = "b09da990f8839e62edfc5ca1f7b0011a750fb418ca57a6a1a14b8deb08caf813"

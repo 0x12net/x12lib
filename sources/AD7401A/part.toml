@@ -1,0 +1,26 @@
+type = "adc"
+status = "checked"
+symbol = "x12lib:AD7401A"
+footprint = "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+mpn = ["AD7401AYRWZ", "AD7401YRWZ"]
+lcsc = ["C208145", "C194166", "C209362"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.analog.com/media/en/technical-documentation/data-sheets/AD7401A.pdf"
+used_for = "pins (p. 8), package RW-16 (JEDEC MS-013)"
+revision = "Rev. E"
+accessed = 2026-12-26
+sha256 = "7606e9902424c3e1c7bb12c3dfd9aa9b78e403e02787bd4c1813b837385b5e2e"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of pins with one name on one net"
+[files]
+"x12lib.kicad_symdir/AD7401A.kicad_sym" = "e79ac8f7b3557eb2d4396ffb886728428a1c213ce23643c9b5a434b5d310476c"

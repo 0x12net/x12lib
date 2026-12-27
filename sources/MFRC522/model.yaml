@@ -1,0 +1,14 @@
+D:
+  size_source: 'https://www.nxp.com/docs/en/package-information/SOT617-1.pdf'
+  device_type: 'HVQFN'
+  body_size_x: 5.0
+  body_size_y: 5.0
+  overall_height: 0.85
+  lead_width: 0.18 .. 0.3
+  lead_len: 0.3 .. 0.5
+  pitch: 0.5
+  num_pins_x: 8
+  num_pins_y: 8
+  EP_size_x: 3.1
+  EP_size_y: 3.1
+  EP_num_paste_pads: [2, 2]

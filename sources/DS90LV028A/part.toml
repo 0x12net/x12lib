@@ -1,0 +1,22 @@
+type = "interface"
+status = "checked"
+symbol = "x12lib:DS90LV028A"
+footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+mpn = ["DS90LV028ATM/NOPB", "DS90LV028ATMX/NOPB"]
+lcsc = ["C133847", "C129946"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.ti.com/lit/ds/symlink/ds90lv028a.pdf"
+used_for = "pins (figure on p. 3), package D"
+revision = "SNLS013F, 2016-06"
+accessed = 2026-12-26
+sha256 = "da9d076504dfc0e82444a42ef80ac36895a9c03d7ceb5da602de67e8bad4e935"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+[files]
+"x12lib.kicad_symdir/DS90LV028A.kicad_sym" = "dc5e34a1de46a6a7db79600343a332871e0d9fb99ca29f6a056a8b8a63038db0"

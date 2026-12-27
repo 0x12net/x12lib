@@ -1,0 +1,49 @@
+# Not for KSZ9897S: its port 7 is SGMII.
+type = "interface"
+status = "checked"
+symbol = "x12lib:KSZ9897RTXx"
+footprint = "x12lib:TQFP-128-1EP_14x14mm_P0.4mm_EP10x10mm"
+mpn = ["KSZ9897RTXC", "KSZ9897RTXI"]
+lcsc = ["C638298", "C638299", "C631694"]
+
+[[source]]
+kind = "datasheet"
+url = "https://ww1.microchip.com/downloads/en/DeviceDoc/KSZ9897R-Data-Sheet-DS00002330D.pdf"
+used_for = "pins (p. 9 to 15), package C04-418B (p. 187 and 188), land pattern C04-2418B (p. 189); the pad for the exposed pad is 10.0 mm, 10.5 mm is the allowed maximum"
+revision = "DS00002330D, 2019"
+accessed = 2026-12-26
+sha256 = "72b89179ed6a42a7bafa737de31a21fc28db6f0852bcc7964546bc99b0c7d064"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C638299"
+used_for = "second source for the pins and the pads, compared pin by pin with a script"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "grouping of the pins; the symbol is generated again from the datasheet tables"
+
+[[source]]
+kind = "model"
+note = "official KiCad generator, dimensions of the drawing"
+used_for = "3D model"
+
+[[expected]]
+rule = "S4.3"
+reason = "stacks of supply and ground pins: hidden pins, the first one visible"
+
+[[expected]]
+rule = "F6.3"
+reason = "the exposed pad has its paste in separate unnumbered pads"
+
+[[expected]]
+rule = "S4.4"
+reason = "SDO is released when the chip is not selected"
+[files]
+"x12lib.kicad_symdir/KSZ9897RTXx.kicad_sym" = "330545eb7b92856a191bfb49c5d39f7228efe2563b63eb5443a28e376f1ec01d"
+"x12lib.pretty/TQFP-128-1EP_14x14mm_P0.4mm_EP10x10mm.kicad_mod" = "d42f2bb073eeded9bcae7a4309b8be28a6277a84e9b8c9a0f3dbe4ff1eef1747"
+"x12lib.3dshapes/TQFP-128-1EP_14x14mm_P0.4mm_EP10x10mm.step" = "f7f7eb7a25c78a857936eae7e48aa46c3c8ecb4a15c7fa087cfc9aba46a5b967"

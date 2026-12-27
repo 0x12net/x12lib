@@ -1,0 +1,38 @@
+# MP: the two tabs at the back, "no signal, no GND" in the drawing: leave them unconnected.
+type = "connector"
+status = "checked"
+symbol = "Connector:SIM_Card_Shielded"
+footprint = "x12lib:nanoSIM_Molex_104224-0820"
+mpn = ["1042240820"]
+lcsc = ["C585349"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/104/104224/1042240820_sd.pdf"
+used_for = "land pattern, contact areas (keepout zones), body, contacts S1 to S6 and their C numbers (p. 1)"
+revision = "A, 2014-09-15"
+accessed = 2026-12-26
+sha256 = "2debf4baf7e0154c0ed3f887c65853a850f4e8a35f47c8c93c29453c6e254e2d"
+
+[[source]]
+kind = "model"
+url = "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/3dcadmodels/104/104224/1042240820_stp.zip"
+used_for = "3D model"
+accessed = 2026-12-26
+sha256 = "cf8e2225743b8cd02fd10cd7c6cfc2b91193c20d583e2d0a80f551cc4a26a057"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C585349"
+used_for = "second source for the land pattern"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "pad numbers by the C numbers of the card: S1 = 1, S2 = 2, S3 = 3, S4 = 5, S5 = 6, S6 = 7"
+[files]
+"x12lib.pretty/nanoSIM_Molex_104224-0820.kicad_mod" = "0a8b57dce5af00b27d08258f3a5f7c01ab628aebf71e06bfa4e435d6295b2557"
+"x12lib.3dshapes/nanoSIM_Molex_104224-0820.step" = "6955734e992bbb1e17da74d2657af791d470ab0db5bb7a6012748ae7c29c57b9"

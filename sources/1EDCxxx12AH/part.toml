@@ -1,0 +1,37 @@
+type = "driver"
+status = "checked"
+symbol = "x12lib:1EDCxxx12AH"
+footprint = "x12lib:Infineon_PG-DSO-8-59_7.5x6.3mm"
+copied_from = "Package_SO:Infineon_PG-DSO-8-59_7.5x6.3mm"
+mpn = ["1EDC60H12AH"]
+lcsc = ["C530945"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/0d1e597c4ce434425d64023e1c05e3a7.pdf?productCode=C530945"
+used_for = "pins (p. 5), package PG-DSO-8-59 (p. 16)"
+revision = "2.0, 2017-07-17"
+accessed = 2026-12-26
+sha256 = "b02b03648102aedc9a017c9225234a63f1abac1cb766c255b9fce7a8a98dff55"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Package_SO; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, PG-DSO-8_7.6x6.4mm_P1.27.step"
+used_for = "3D model, placed by the pads"
+[files]
+"x12lib.kicad_symdir/1EDCxxx12AH.kicad_sym" = "a0ed1b8709093878f80522a2e329895c3a65d3675bc204f3aac4e20d9e5af467"
+"x12lib.pretty/Infineon_PG-DSO-8-59_7.5x6.3mm.kicad_mod" = "5b01ed97506ca6505b022e32ebaef32100ffcc9ce3673cd6f8ccce340045b6fb"
+"x12lib.3dshapes/Infineon_PG-DSO-8-59_7.5x6.3mm.step" = "3c6599197d91dc7e234b1cb62ca12d3f2d31d9cce515796553695f61750a7a51"

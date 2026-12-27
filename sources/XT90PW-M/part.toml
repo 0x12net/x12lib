@@ -1,6 +1,6 @@
-# No symbol of its own: a generic two-pin connector fits; pads MP are the mounting pegs.
 type = "connector"
 status = "checked"
+symbol = "Connector_Generic_MountingPin:Conn_01x02_MountingPin"   # MP: mounting pegs
 footprint = "x12lib:AMASS_XT90PW-M_1x02_P10.90mm_Horizontal"
 copied_from = "Connector_AMASS:AMASS_XT90PW-M_1x02_P10.90mm_Horizontal"
 mpn = ["XT90PW-M.G.Y"]

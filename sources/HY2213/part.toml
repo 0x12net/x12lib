@@ -1,0 +1,27 @@
+type = "supervisor"
+status = "checked"
+symbol = "x12lib:HY2213"
+footprint = "Package_TO_SOT_SMD:SOT-23-6"
+mpn = ["HY2213-AB3B", "HY2213-BB3A", "HY2213-CB3A"]
+lcsc = ["C113632"]
+
+[[source]]
+kind = "datasheet"
+url = "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588881241629843456"
+used_for = "pins (p. 6), package (p. 11)"
+revision = "DS-HY2213-V05_EN"
+accessed = 2026-12-26
+sha256 = "c5ea01635c4386de2d0e245e7bca38cceac81cf660ae76c62b6da39f3463fcb1"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers and names; differences settled by the datasheet"
+accessed = 2026-12-26
+
+[[expected]]
+rule = "S4.2"
+reason = "supply input on the left, the only other pin on the right is the output"
+[files]
+"x12lib.kicad_symdir/HY2213.kicad_sym" = "6c9dfc3704a0a6c3e4ae6993a02cc7e3c6507035845cc80ab9f7e818e28a67e2"

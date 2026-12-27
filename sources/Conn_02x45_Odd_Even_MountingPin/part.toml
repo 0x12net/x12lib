@@ -1,0 +1,32 @@
+# Generic symbol. Fits for example Connector_Hirose_DF40:Hirose_DF40C-90DP-0.4V_2x45-1MP_P0.4mm.
+type = "connector"
+status = "checked"
+symbol = "x12lib:Conn_02x45_Odd_Even_MountingPin"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-symbols"
+note = "Connector_Generic_MountingPin:Conn_02x40_Odd_Even_MountingPin"
+used_for = "style and layout of the symbol; the official series ends at 02x40"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "contents of the symbol"
+accessed = 2026-12-26
+
+[[expected]]
+rule = "S3.1"
+reason = "warning only: layout of the official Connector_Generic symbols, pins on the 100 mil grid"
+
+[[expected]]
+rule = "S5.1"
+reason = "generic symbol: no default footprint"
+
+[[expected]]
+rule = "S4.1"
+reason = "mounting pin between the columns, as in the official symbols"
+[files]
+"x12lib.kicad_symdir/Conn_02x45_Odd_Even_MountingPin.kicad_sym" = "f0f79bff9a11a618ee0bef13dd8a4087d2ac2c9bf514ffbef58e138f26fa38d3"

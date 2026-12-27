@@ -1,0 +1,26 @@
+type = "transceiver"
+status = "checked"
+symbol = "x12lib:SP335E"
+footprint = "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm"
+mpn = ["SP335EER1-L", "SP335EER1-L/TR"]
+lcsc = ["C916173", "C2672505"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.maxlinear.com/ds/sp335e.pdf"
+used_for = "pins (p. 8), land pattern (p. 22)"
+revision = "REV. 1.0.2, 2017-08"
+accessed = 2026-12-26
+sha256 = "4ab191ab352ff0d0a67abd8c7c469737b30049e62c7173a730335606a1c83d81"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of pins with one name on one net"
+[files]
+"x12lib.kicad_symdir/SP335E.kicad_sym" = "02b517295f02f84650ed7738516066889042d717be2219d98f10712b3465a421"

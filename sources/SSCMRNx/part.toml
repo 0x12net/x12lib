@@ -1,0 +1,25 @@
+# The symbol is for the I2C and SPI versions. The analog versions (output type A, e.g. SSCMRNN030PAAA5) have
+# another pinout: 1 NC, 2 VSUPPLY, 3 VOUT, 4 GND; only the footprint fits them.
+type = "sensor"
+status = "checked"
+symbol = "x12lib:SSCMRNx_Digital"
+footprint = "x12lib:Honeywell_SSCMRNx_SMD-8_Horizontal"
+mpn = ["SSCMRNN001PGSA3", "SSCMRNN015PASA5"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.tme.eu/Document/b0ef08a6816604a4f2b3724397d390ad/SSC-Trustability-en.pdf"
+used_for = "package SMT RN (p. 22), pinout (table 11) and pad layout (figure 9, p. 30); also the source of the 3D model (model.py)"
+revision = "50099533-A-EN, 2014-08"
+accessed = 2026-12-26
+sha256 = "29d0209acb28be57bdb43681a0e4ec31cc710862d496f093925e2b1ab5bf21ae"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "which part; its 3D model shows a TE MS4525DO and was not used"
+[files]
+"x12lib.kicad_symdir/SSCMRNx_Digital.kicad_sym" = "9257349fc1f133e9a0c56ed7c5a9300d261d7b4d5e8b14003f18c95766891189"
+"x12lib.pretty/Honeywell_SSCMRNx_SMD-8_Horizontal.kicad_mod" = "6026fd1069091b7c1116f41bce5eab60869945f1855ac9f8efac6ac2f97080d1"
+"x12lib.3dshapes/Honeywell_SSCMRNx_SMD-8_Horizontal.step" = "7633c5333a531304be2e878d0d2674a25048897f5f5934f41416eecfe3d1cc3c"

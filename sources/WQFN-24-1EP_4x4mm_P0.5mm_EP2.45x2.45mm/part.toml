@@ -1,0 +1,25 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "interface"
+status = "generated"
+footprint = "x12lib:WQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm"
+copied_from = "Package_DFN_QFN:WQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Package_DFN_QFN; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, WQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm.step"
+used_for = "3D model, placed by the pads"
+
+[[expected]]
+rule = "F6.3"
+reason = "as in the official footprint"
+[files]
+"x12lib.pretty/WQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm.kicad_mod" = "d94c3349ea8b7c83d4c090240c75331aeab683c3b12d1743ef108821d6717c27"
+"x12lib.3dshapes/WQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm.step" = "3a5dd516406423f021379cd87036df175be55d77219aeb23da03c1be9823b8a8"

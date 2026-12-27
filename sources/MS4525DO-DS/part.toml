@@ -1,0 +1,25 @@
+# Dual side port DS with through-hole leads, the last letter of the part number is P. The gull-wing version S needs its own footprint.
+# The symbol fits every port and pin style of MS4525DO.
+type = "sensor"
+status = "checked"
+symbol = "x12lib:MS4525DO"
+footprint = "x12lib:TE_MS4525DO-DSxxxxxxP_Horizontal"
+mpn = ["4525DO-DS5AI030DP", "4525DO-DS3AI001DP"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=MS4525DO&DocType=DS&DocLang=English"
+used_for = "pinout (p. 7), body, ports and leads (p. 11); also the source of the 3D model (model.py)"
+revision = "2023-07"
+accessed = 2026-12-26
+sha256 = "5bee463ceb3073bad40ff0e96c34d0424621b0af21721bd5b0b049aabf9b5124"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "which part; its 3D model shows a Honeywell SSC sensor and was not used"
+[files]
+"x12lib.kicad_symdir/MS4525DO.kicad_sym" = "0b81985d978a7b4de610180cb4e4419ebb365fb7eddeffc2fd1551621f82f77f"
+"x12lib.pretty/TE_MS4525DO-DSxxxxxxP_Horizontal.kicad_mod" = "2b8ae54fd8ed4ef3084d55e1e75a57a4dba0416c05d6926202bf416439bdcd16"
+"x12lib.3dshapes/TE_MS4525DO-DSxxxxxxP_Horizontal.step" = "ab7318cef5512aab599bff490426fae1e47cdacf3df9f50f499b7e35bb797d6b"

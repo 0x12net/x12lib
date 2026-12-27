@@ -1,0 +1,37 @@
+type = "regulator"
+status = "generated"   # pins are compared; the exposed pad of the official footprint has no end tabs, see the first source
+symbol = "x12lib:TPS6302x"
+footprint = "Package_DFN_QFN:DFN-14-1EP_3x4mm_P0.5mm_EP1.7x3.3mm"
+mpn = ["TPS63020DSJR", "TPS63020DSJT", "TPS63021DSJR", "TPS63021DSJT"]
+lcsc = ["C15483"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.ti.com/lit/ds/symlink/tps63020.pdf"
+used_for = "pins (p. 4), package DSJ (p. 31 to 33). Its exposed pad is 1.58x2.85 mm with four 0.2 mm tabs at each end; the official footprint has a plain 1.7x3.3 mm pad"
+revision = "SLVS916I, 2019-10"
+accessed = 2026-12-26
+sha256 = "d117773bb7370fd79377bc70ce987eec3469ea5979547a09df52fca5f95b2e69"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers and names; differences settled by the datasheet"
+accessed = 2026-12-26
+
+[[expected]]
+rule = "S4.3"
+reason = "the hidden pins of a stack are pads of the same net (repeated numbers in the datasheet pin table)"
+
+[[expected]]
+rule = "S4.4"
+reason = "VOUT 5 is the hidden pin of the VOUT stack, passive by KLC S4.3"
+
+[[doubt]]
+risk = "fit"
+what = "the exposed pad of the official footprint is 1.7 x 3.3 mm, TI draws 1.58 x 2.85 mm with tabs at the ends"
+check = "solders, but differs from the TI land: compare paste and gaps before a series"
+
+[files]
+"x12lib.kicad_symdir/TPS6302x.kicad_sym" = "f026e23b576359760bc0ad4189c634b79e276484f5ade72b70167096a35d2846"

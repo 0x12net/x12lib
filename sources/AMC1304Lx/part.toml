@@ -1,0 +1,26 @@
+type = "adc"
+status = "checked"
+symbol = "x12lib:AMC1304Lx"
+footprint = "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+mpn = ["AMC1304L05DW", "AMC1304L25DW"]
+lcsc = ["C1540073", "C701714"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.ti.com/lit/ds/symlink/amc1304l25.pdf"
+used_for = "pins (p. 5), package DW0016B"
+revision = "SBAS655F, 2020-01"
+accessed = 2026-12-26
+sha256 = "56e574302895e9ad31e39e0c3c924bf3d3bb3e34a70915a70e203c1c068ead3c"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of pins with one name on one net"
+[files]
+"x12lib.kicad_symdir/AMC1304Lx.kicad_sym" = "6c59bffbd12d4a623edee60f96b28ac990e9a55f815b6c7d35bc943ab662bba2"

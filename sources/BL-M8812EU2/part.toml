@@ -1,0 +1,32 @@
+type = "module"
+status = "checked"
+symbol = "x12lib:BL-M8812EU2"
+footprint = "x12lib:LB-LINK_BL-M8812EU2"
+mpn = ["BL-M8812EU2"]
+
+[[source]]
+kind = "datasheet"
+url = "https://jkrorwxhkqmllp5m-static.micyjz.com/BL-M8812EU2_datasheet_V1.0.1.0_231113-aidlrBpoKqpljSRnkmnkjqpjm.pdf"
+used_for = "pins (p. 3 and 4), dimensions (p. 8 and 9), PCB footprint (p. 11)"
+note = "copy of the manufacturer's datasheet"
+revision = "V1.0.1.0, 2023-11-13"
+accessed = 2026-12-26
+sha256 = "d183aafdfef7e83b7856ce9dd5591ed6e52c2f6725a245432b9445675cff27b1"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of supply and ground pins"
+
+[[expected]]
+rule = "F6.3"
+reason = "ground areas for heat dissipation: the module must not be reflowed, so no paste"
+[files]
+"x12lib.kicad_symdir/BL-M8812EU2.kicad_sym" = "1b7eb9a2754d0eb1436b40cba91a191d9ae23bde85351d709f86a6d7d19c8dac"
+"x12lib.pretty/LB-LINK_BL-M8812EU2.kicad_mod" = "4d18382865b1a40203510a093ad496fd8f690f20ad99df7d487d42f6e0e8239c"
+"x12lib.3dshapes/LB-LINK_BL-M8812EU2.step" = "10059d93e68bd373dbbdf46a6a63532b3b5d2f0731041c14d641914502caddda"

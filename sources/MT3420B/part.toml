@@ -1,0 +1,26 @@
+type = "regulator"
+status = "checked"
+symbol = "x12lib:MT3420B"
+footprint = "Package_TO_SOT_SMD:SOT-23-6"
+mpn = ["MT3420B"]
+lcsc = ["C88169"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/b6171f35747243958cad17099c635d02.pdf"
+used_for = "pins (p. 2), package (p. 9)"
+accessed = 2026-12-26
+sha256 = "f362e1256d87f568e4f1d360842eda5df16d301248e5c5ad72f4d3a88fbc2d06"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers and names; differences settled by the datasheet"
+accessed = 2026-12-26
+
+[[expected]]
+rule = "S4.2"
+reason = "supply input at the top of the left side, as in the official symbols of such parts; the exception for regulators does not see this part, because its output is a switch node or a gate, not a power_out pin"
+[files]
+"x12lib.kicad_symdir/MT3420B.kicad_sym" = "64895dafe4ccdecd5448ffb9995741094aa7bd061f4ea6f28daa9abf23f590ee"

@@ -1,0 +1,31 @@
+# Pads by the names of the drawing: P1 to P8 = 1 to 8, G5 (DET) = 9, G4 (POL) = 10, G1 to G3 (GND) = SH.
+type = "connector"
+status = "checked"
+symbol = "Connector:Micro_SD_Card_Det2"
+footprint = "x12lib:microSD_HC_Molex_47571-0001"
+mpn = ["47571-0001"]
+lcsc = ["C19807215"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.molex.com/pdm_docs/sd/475710001_sd.pdf"
+used_for = "body (p. 1), land pattern and pin assignment (p. 2)"
+revision = "F, 2023-05-12"
+accessed = 2026-12-26
+sha256 = "a03cea6dd7ae79d2cf546187e2c41a319b0ee24aac1a0b736cea36f2ed4b40c9"
+
+[[source]]
+kind = "model"
+url = "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/3dcadmodels/475/47571/475710001_stp.zip"
+used_for = "3D model"
+accessed = 2026-12-26
+sha256 = "e9c19c831326878f5c0965cbaf1a1341b769cd9129e96767b738b22e4571cacf"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "pad numbers of the switch and the shell"
+[files]
+"x12lib.pretty/microSD_HC_Molex_47571-0001.kicad_mod" = "b6e2b3d89378e1f22de682cebf768bd76659f8fbd3b80f6f1d0ce62f4ed6611d"
+"x12lib.3dshapes/microSD_HC_Molex_47571-0001.step" = "3f45bbe56ee135c116d3d500f3f612be5688725cbe7ebd208559802c2e226aab"

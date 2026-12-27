@@ -1,0 +1,52 @@
+# The datasheet calls the package TFBGA-347, TFBGA-387 and LFBGA; the ball count in its drawing and the ball map is 346.
+# Settled inside the datasheet: K6 is AVDD33_XDRV (ball map, p. 12), not GND (p. 13); T12 is A_POR_BPS_N (ball map).
+type = "mcu"
+status = "checked"
+symbol = "x12lib:MT7621A"
+footprint = "x12lib:LFBGA-346_11.7x13.6mm_Layout18x21_P0.65mm"
+mpn = ["MT7621A", "MT7621AT"]
+lcsc = ["C5296856"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/5460e5aade316def3718f1c06a3067fd.pdf"
+used_for = "ball map (p. 6), pins (p. 7 to 13), GPIO functions (p. 14), package (p. 37 and 38). No land pattern: 0.24 mm pads are the IPC value for the 0.30 mm ball"
+revision = "v0.2 preliminary, 2013-10"
+accessed = 2026-12-26
+sha256 = "5b736f33f40bdeb1dc0be939acbdf6cb90e2cfa4d0b70fb0dc93383284acaf8e"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C5296856, C9900066456"
+used_for = "second source for the pins and the pads, compared pin by pin with a script"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "grouping of the pins; the symbol is generated again from the datasheet tables"
+
+[[source]]
+kind = "model"
+note = "official KiCad generator, dimensions of the drawing"
+used_for = "3D model"
+
+[[expected]]
+rule = "S4.3"
+reason = "stacks of supply and ground pins: hidden pins, the first one visible"
+
+[[expected]]
+rule = "S4.5"
+reason = "ball positions that the package does not have"
+
+[[doubt]]
+risk = "choice"
+what = "the datasheet gives no land pattern: 0.24 mm pads are the IPC value for the 0.30 mm ball"
+check = "compare with the vendor's reference board"
+
+[files]
+"x12lib.kicad_symdir/MT7621A.kicad_sym" = "30180bbcb664eaccdb4e98565aa4f8ccb1c148b896fc347a308127e61f4e9d2a"
+"x12lib.pretty/LFBGA-346_11.7x13.6mm_Layout18x21_P0.65mm.kicad_mod" = "60203984e4c896991595386a399b10d3f0e6ed65194dd770b70a0eea04c9edbe"
+"x12lib.3dshapes/LFBGA-346_11.7x13.6mm_Layout18x21_P0.65mm.step" = "19dc608551b3db55f0de017084c2e4cfb5f9c40bd3b684d217a3895529362f11"

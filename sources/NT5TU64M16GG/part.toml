@@ -1,0 +1,50 @@
+# Symbol and footprint are shared with W9751G6NB. Same grid and body, only the height is larger (1.20 mm at most, the model has 0.93 mm).
+type = "memory"
+status = "checked"
+symbol = "x12lib:DDR2-SDRAM_x16_FBGA-84"
+footprint = "x12lib:FBGA-84_8x12.5mm_Layout9x15_P0.8mm"
+mpn = ["NT5TU64M16GG-AC"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.octopart.com/NT5TU64M16GG-AC-Nanya-datasheet-180870540.pdf"
+used_for = "balls (p. 4), package (p. 91)"
+revision = "REV 2.1, 2013-04"
+accessed = 2026-12-26
+sha256 = "7fac2555cd612f71bd6827cdc04b22172c222b1cdf94b11367928c88e1d68e26"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C2887906"
+used_for = "second source for the pins and the pads, compared pin by pin with a script"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "grouping of the pins; the symbol is generated again from the datasheet tables"
+
+[[source]]
+kind = "model"
+note = "official KiCad generator, dimensions of the drawing"
+used_for = "3D model"
+
+[[expected]]
+rule = "S4.3"
+reason = "stacks of supply and ground pins: hidden pins, the first one visible"
+
+[[expected]]
+rule = "S4.5"
+reason = "ball positions that the package does not have"
+
+[[doubt]]
+risk = "model"
+what = "the model is 0.93 mm high, this part is up to 1.20 mm"
+check = "take 1.2 mm for the clearance"
+
+[files]
+"x12lib.kicad_symdir/DDR2-SDRAM_x16_FBGA-84.kicad_sym" = "e08c73e07be9f6330d4cfd7e9f3eb9222d9292a4849f5bbf7488b5e771ae36c8"
+"x12lib.pretty/FBGA-84_8x12.5mm_Layout9x15_P0.8mm.kicad_mod" = "ec969d50adb2be3bd01a78cefe52824166f78f05f5697bcacac3637a1f1f1a0a"
+"x12lib.3dshapes/FBGA-84_8x12.5mm_Layout9x15_P0.8mm.step" = "9fec9a489c46419a4ee97e7417555daa77fea7dacc9f9713b5ac256fba37c6ad"

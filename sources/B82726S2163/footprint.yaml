@@ -1,0 +1,14 @@
+L_CommonMode_TDK_B82726S2163:
+  description: "Current-compensated ring core double choke, 250VAC, 16A, TDK/EPCOS B82726S2163N0xx, 50x23x49mm, THT"
+  datasheet: "https://static.chipdip.ru/lib/314/DOC005314047.pdf#page=3"
+  tags: "inductor common mode choke TDK EPCOS THT"
+  smd_tht: tht
+  courtyard: 0.25
+  at: [-25, 11.5]
+  size: [50, 23]
+  pins: [
+    ["thtr", "1", -9, 8.25, 3.2, 0, 2],
+    ["tht", "2", 9, 8.25, 3.2, 0, 2],
+    ["tht", "3", 9, -8.25, 3.2, 0, 2],
+    ["tht", "4", -9, -8.25, 3.2, 0, 2]
+  ]

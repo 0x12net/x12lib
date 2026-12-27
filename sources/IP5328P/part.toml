@@ -1,0 +1,31 @@
+type = "regulator"
+status = "checked"
+symbol = "x12lib:IP5328P"
+footprint = "Package_DFN_QFN:QFN-40-1EP_6x6mm_P0.5mm_EP4.6x4.6mm"
+mpn = ["IP5328P"]
+lcsc = ["C188809"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/fde2a583ab82780c57ce3bcb4fb82c81.pdf"
+used_for = "pins (p. 3 and 4), package (p. 25): exposed pad 4.62 mm"
+revision = "V1.0"
+accessed = 2026-12-26
+sha256 = "e947bbc9f5cfc32edfd8969594790e61ad14335e45bf4134a7c5fe7b23eae28d"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers and names; differences settled by the datasheet"
+accessed = 2026-12-26
+
+[[expected]]
+rule = "S4.3"
+reason = "the hidden pins of a stack are pads of the same net (repeated numbers in the datasheet pin table)"
+
+[[expected]]
+rule = "S4.4"
+reason = "VIN, VOUT1 and VOUT2 only detect a supply or a load, VOUT1G and VOUT2G drive MOSFET gates; the power goes through external MOSFETs to VSYS"
+[files]
+"x12lib.kicad_symdir/IP5328P.kicad_sym" = "fbf0c08ebecd5cdba63507b96075fab1c6cb67bbcd834f903bfa1dfe026b2a83"

@@ -1,0 +1,30 @@
+type = "sensor"
+status = "checked"
+symbol = "x12lib:BMP3xx"
+footprint = "Package_LGA:ST_HLGA-10_2x2mm_P0.5mm_LayoutBorder3x2y"
+mpn = ["BMP390"]
+lcsc = ["C5124834"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmp390-ds002.pdf"
+used_for = "pins (p. 46), package and land (p. 49)"
+revision = "1.7, 2021-03"
+accessed = 2026-12-26
+sha256 = "8dcf0f74449cb1627e865c7f24d328b76c204d8b9621091ede8c6869fb393e48"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+
+[[expected]]
+rule = "S4.4"
+reason = "SDI and SDO are bidirectional: SDA in I2C, one data line in 3-wire SPI"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of pins with one name on one net"
+[files]
+"x12lib.kicad_symdir/BMP3xx.kicad_sym" = "ea60018834dfc0ab3740dd48a3f5a68ea94e8a9574857ef810fb917e1dff5495"

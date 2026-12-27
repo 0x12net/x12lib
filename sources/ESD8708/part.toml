@@ -1,0 +1,33 @@
+type = "esd"
+status = "checked"
+symbol = "x12lib:ESD8708"
+footprint = "x12lib:OnSemi_UDFN-14_1.5x5.5mm_P0.5mm"
+mpn = ["ESD8708MUTAG"]
+lcsc = ["C890632"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.onsemi.com/pdf/datasheet/esd8708-d.pdf"
+used_for = "pins (p. 2), body and land pattern (p. 9, case 517CN)"
+revision = "98AON84523E, 2012-10"
+accessed = 2026-12-26
+sha256 = "a558edb4f79ce431ac196ad86314ef80b8ddc3eb9dcdcdf92f3b938b71bec185"
+
+[[source]]
+kind = "model"
+note = "made by model.py from the drawings on p. 9"
+used_for = "3D model"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of pins with one name on one net"
+[files]
+"x12lib.kicad_symdir/ESD8708.kicad_sym" = "e2534212441aed5cf5b6f8b18f55513e6181d51d3f2f2269ab768f2b59de5cc5"
+"x12lib.pretty/OnSemi_UDFN-14_1.5x5.5mm_P0.5mm.kicad_mod" = "adf6d52d3f7731d63d3f942d13dd8485a1dbc9341fa8c895e0b8b8e5862e5c9d"
+"x12lib.3dshapes/OnSemi_UDFN-14_1.5x5.5mm_P0.5mm.step" = "49379b99db0e1c16cb08db4e292b25a693398c6943356f5a258882a8886e1f19"

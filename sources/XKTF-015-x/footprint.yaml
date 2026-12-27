@@ -1,0 +1,26 @@
+microSD_HC_XKB_XKTF-015-x:
+  description: "XKB XKTF-015-x microSD card socket, push-push, card detection contact, height 2.00mm"
+  datasheet: "https://datasheet.lcsc.com/datasheet/pdf/86856c43854706f3a389f5c797822ea4.pdf"
+  tags: "connector microSD card socket push-push XKB SMD"
+  smd_tht: smd
+  courtyard: 0.5
+  arrow_points: SOUTH
+  at: [-7.375, 7.25]
+  size: [14.75, 14.5]
+  pins: [
+    ["smd", "1", 2.25, 7.75, 0.7, 1.6],
+    ["smd", "2", 1.15, 7.75, 0.7, 1.6],
+    ["smd", "3", 0.05, 7.75, 0.7, 1.6],
+    ["smd", "4", -1.05, 7.75, 0.7, 1.6],
+    ["smd", "5", -2.15, 7.75, 0.7, 1.6],
+    ["smd", "6", -3.25, 7.75, 0.7, 1.6],
+    ["smd", "7", -4.35, 7.75, 0.7, 1.6],
+    ["smd", "8", -5.45, 7.75, 0.7, 1.6],
+    ["smd", "9", -6.55, 7.75, 0.7, 1.6],
+    ["smd", "SH", -7.75, 6.75, 1.2, 1.5],
+    ["smd", "SH", 6.85, 6.75, 1.6, 1.5],
+    ["smd", "SH", -7.75, -2.85, 1.2, 2.2],
+    ["smd", "SH", 7.75, -2.85, 1.2, 2.2],
+    ["npth", "", -4.95, -3.25, 1, 0, 1],
+    ["npth", "", 3.05, -3.25, 1, 0, 1]
+  ]

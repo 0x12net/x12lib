@@ -1,0 +1,33 @@
+type = "interface"
+status = "checked"
+symbol = "x12lib:TFP401x"
+footprint = "Package_QFP:TQFP-100-1EP_14x14mm_P0.5mm_EP5x5mm"
+mpn = ["TFP401PZP", "TFP401APZP", "TFP401APZPR"]
+lcsc = ["C38860", "C962083"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.ti.com/lit/ds/symlink/tfp401.pdf"
+used_for = "pins (p. 3 to 5), package PZP (p. 33 and 34): it matches the official footprint"
+revision = "SLDS120H, 2022-03"
+accessed = 2026-12-26
+sha256 = "b4e30688f4be01f01fdb1841944f9522724fb8ec8d63c780c72f94c2ab036d95"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C962083"
+used_for = "second source for the pins, compared pin by pin with a script"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "grouping of the pins; the symbol is generated again from the datasheet tables"
+
+[[expected]]
+rule = "S4.3"
+reason = "stacks of supply and ground pins: hidden pins, the first one visible"
+[files]
+"x12lib.kicad_symdir/TFP401x.kicad_sym" = "41f7679d4d807a3f1ef43bc9d034856d679803b85ed42362e6ef023981dc3274"

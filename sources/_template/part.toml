@@ -1,7 +1,7 @@
 # Part passport: sources/<part>/part.toml. Delete the lines you do not need.
 type = "connector"            # one of TYPES in tools/check.py
 status = "generated"          # generated | checked | proven
-symbol = "x12lib:NAME"           # no symbol: delete the line
+symbol = "x12lib:NAME"        # or a standard one that fits, _Small preferred: "Device:C_Small"
 footprint = "x12lib:NAME"        # or an official one: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 # copied_from = "Package_SO:NAME"   # footprint copied from the official library: keeps its name and origin
 mpn = ["NAME-1", "NAME-2"]    # part numbers it fits
@@ -30,6 +30,12 @@ used_for = "lead thickness, missing in the datasheet"
 # [[expected]]
 # rule = "S4.3"
 # reason = "stack of GND pins"
+
+# What is not confirmed, one [[doubt]] each; delete it when settled. All of them: tools/check.py --doubts
+# [[doubt]]
+# risk = "fit"                # function | fit | choice | model, see RISKS in tools/check.py
+# what = "the drawing gives no hole: 1.8 mm is for the 1.5 x 0.5 mm terminal"
+# check = "measure a sample"
 
 # Sums of the library files, written by tools/check.py --seal. Do not edit.
 [files]

@@ -1,0 +1,34 @@
+# The locking clip holes are needed only by -LC; the parts without it use the same land pattern.
+# The courtyard covers the open latches.
+type = "connector"
+status = "checked"
+symbol = "Connector_Generic:Conn_02x05_Odd_Even"
+footprint = "x12lib:Samtec_EHF-105-01-x-D-SM_2x05_P1.27mm_Vertical"
+mpn = ["EHF-105-01-L-D-SM-LC", "EHF-105-01-L-D-SM", "EHF-105-01-F-D-SM", "EHF-105-01-F-D-SM-LC"]
+lcsc = ["C17567427"]
+
+[[source]]
+kind = "datasheet"
+url = "https://suddendocs.samtec.com/prints/ehf-1xx-01-xx-d-xx-xx-xx-x-xx-mkt.pdf"
+used_for = "body, position 1, locking clip (sheet 1), open latches (sheet 3)"
+revision = "AP"
+accessed = 2026-12-26
+sha256 = "afdc2db890d22478edfecae35000a6089b5d7f57dc1ca16ca4e3fe184337f6b6"
+
+[[source]]
+kind = "drawing"
+url = "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6223/ehf-1xx-01-x-d-xx-xx-xx-footprint.pdf"
+used_for = "land pattern (sheet 1), stencil (sheet 2)"
+revision = "A"
+accessed = 2026-12-26
+sha256 = "3852c44863afab089caec979513369d05547e244d1317e366f71151000345228"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model (Samtec STEP)"
+accessed = 2026-12-26
+[files]
+"x12lib.pretty/Samtec_EHF-105-01-x-D-SM_2x05_P1.27mm_Vertical.kicad_mod" = "83d15f1a47aaa45c759878be06c08717f73174b1eb3b462c0d69cbf219efc06a"
+"x12lib.3dshapes/Samtec_EHF-105-01-x-D-SM_2x05_P1.27mm_Vertical.step" = "cf57a52ffb00d61980128d3a5da45aefbeeee319a9d027277e7febfa41be8281"

@@ -1,0 +1,158 @@
+Pin,Name,Type,Side,Unit
+29,GPIO0,bidirectional,left,GPIO
+31,RXD0,input,left,GPIO
+30,TXD0,output,left,GPIO
+148,RXD1,input,left,GPIO
+147,TXD1,output,left,GPIO
+20,I2C_SCLK,bidirectional,left,GPIO
+21,I2C_SD,bidirectional,left,GPIO
+138,PORST_N,input,left,GPIO
+137,WDT_RST_N,output,left,GPIO
+136,REF_CLKO,output,left,GPIO
+144,WLED_N,output,left,GPIO
+25,SPI_CLK,output,right,GPIO
+27,SPI_MOSI,bidirectional,right,GPIO
+26,SPI_MISO,bidirectional,right,GPIO
+28,SPI_CS0,output,right,GPIO
+24,SPI_CS1,output,right,GPIO
+19,I2S_CLK,bidirectional,right,GPIO
+18,I2S_WS,bidirectional,right,GPIO
+16,I2S_SDI,input,right,GPIO
+17,I2S_SDO,output,right,GPIO
+143,EPHY_LED0_N;JTDO,bidirectional,right,GPIO
+142,EPHY_LED1_N;JTDI,bidirectional,right,GPIO
+141,EPHY_LED2_N;JTMS,bidirectional,right,GPIO
+140,EPHY_LED3_N;JTCLK,bidirectional,right,GPIO
+139,EPHY_LED4_N;JTRST_N,bidirectional,right,GPIO
+71,MD0;DDR1_MD8,bidirectional,left,DDR
+107,MD1;DDR1_MD6,bidirectional,left,DDR
+69,MD2;DDR1_MD10,bidirectional,left,DDR
+105,MD3;DDR1_MDQM0,bidirectional,left,DDR
+106,MD4;DDR1_MD7,bidirectional,left,DDR
+73,MD5;DDR1_MDQM1,bidirectional,left,DDR
+109,MD6;DDR1_MD4,bidirectional,left,DDR
+70,MD7;DDR1_MD9,bidirectional,left,DDR
+66,MD8;DDR1_MD13,bidirectional,left,DDR
+112,MD9;DDR1_MD1,bidirectional,left,DDR
+68,MD10;DDR1_MD11,bidirectional,left,DDR
+110,MD11;DDR1_MD3,bidirectional,left,DDR
+111,MD12;DDR1_MD2,bidirectional,left,DDR
+67,MD13;DDR1_MD12,bidirectional,left,DDR
+114,MD14;DDR1_MD0,bidirectional,left,DDR
+65,MD15;DDR1_MD14,bidirectional,left,DDR
+113,MDQS0,bidirectional,left,DDR
+108,MDQM0;DDR1_MD5,output,left,DDR
+72,MDQS1,bidirectional,left,DDR
+64,MDQM1;DDR1_MD15,output,left,DDR
+90,DDR_IO_VREF,input,left,DDR
+104,DDR_IO_VREF,input,left,DDR
+80,MA0;DDR1_MA5,output,right,DDR
+88,MA1;DDR1_MA13,output,right,DDR
+87,MA2;DDR1_MCKE,output,right,DDR
+97,MA3;DDR1_MBA1,output,right,DDR
+82,MA4;DDR1_MA7,output,right,DDR
+93,MA5;DDR1_MCAS,output,right,DDR
+86,MA6;DDR1_MA12,output,right,DDR
+95,MA7;DDR1_MCS,output,right,DDR
+84,MA8;DDR1_MA9,output,right,DDR
+94,MA9;DDR1_MRAS,output,right,DDR
+92,MA10;DDR1_MWE,output,right,DDR
+85,MA11,output,right,DDR
+96,MA12;DDR1_MBA0,output,right,DDR
+83,MA13;DDR1_MA8,output,right,DDR
+100,MBA0;DDR1_MA0,output,right,DDR
+99,MBA1;DDR1_MA10,output,right,DDR
+101,MBA2;DDR1_MA1,output,right,DDR
+77,MCK_P,output,right,DDR
+76,MCK_N,output,right,DDR
+103,MCKE;DDR1_MA3,output,right,DDR
+74,MODT;DDR1_MA4,output,right,DDR
+81,MRAS;DDR1_MA6,output,right,DDR
+75,MCAS;DDR1_DDR_IO_VSS,output,right,DDR
+102,MWE;DDR1_MA2,output,right,DDR
+78,MCS;DDR1_DDR_IO_VSS,output,right,DDR
+79,DDR_IO_1V8D,power_in,top,DDR
+98,DDR_IO_1V8D,power_in,top,DDR
+116,DDR_IO_1V8D,power_in,top,DDR
+63,DDR_IO_VSS,power_in,bottom,DDR
+115,DDR_IO_VSS,power_in,bottom,DDR
+35,MDI_TP_P0,bidirectional,left,Ethernet
+36,MDI_TN_P0,bidirectional,left,Ethernet
+33,MDI_RP_P0,bidirectional,left,Ethernet
+34,MDI_RN_P0,bidirectional,left,Ethernet
+40,MDI_TP_P1,bidirectional,left,Ethernet
+42,MDI_TN_P1,bidirectional,left,Ethernet
+43,MDI_RP_P1,bidirectional,left,Ethernet
+44,MDI_RN_P1,bidirectional,left,Ethernet
+47,MDI_TP_P2,bidirectional,left,Ethernet
+48,MDI_TN_P2,bidirectional,left,Ethernet
+45,MDI_RP_P2,bidirectional,left,Ethernet
+46,MDI_RN_P2,bidirectional,left,Ethernet
+49,MDI_TP_P3,bidirectional,right,Ethernet
+50,MDI_TN_P3,bidirectional,right,Ethernet
+51,MDI_RP_P3,bidirectional,right,Ethernet
+52,MDI_RN_P3,bidirectional,right,Ethernet
+56,MDI_TP_P4,bidirectional,right,Ethernet
+57,MDI_TN_P4,bidirectional,right,Ethernet
+54,MDI_RP_P4,bidirectional,right,Ethernet
+55,MDI_RN_P4,bidirectional,right,Ethernet
+32,AVDD33_TX_P0,power_in,right,Ethernet
+41,AVDD33_TX_P1234,passive,right,Ethernet
+53,AVDD33_TX_P1234,passive,right,Ethernet
+38,AVDD33_COM,power_in,right,Ethernet
+39,EPHY_VRT,passive,right,Ethernet
+61,USB_DP,bidirectional,left,"USB, PCIe"
+62,USB_DM,bidirectional,left,"USB, PCIe"
+59,USB_VRT,passive,left,"USB, PCIe"
+60,AVDD33_USB,power_in,left,"USB, PCIe"
+135,PERST_N,output,left,"USB, PCIe"
+134,AVDD33_PCIE,power_in,left,"USB, PCIe"
+131,AVDD12_PCIE,power_in,left,"USB, PCIe"
+128,PCIE_IO_VSS,power_in,left,"USB, PCIe"
+133,PCIE_CKP0,output,right,"USB, PCIe"
+132,PCIE_CKN0,output,right,"USB, PCIe"
+127,PCIE_TXP0,output,right,"USB, PCIe"
+126,PCIE_TXN0,output,right,"USB, PCIe"
+129,PCIE_RXP0,input,right,"USB, PCIe"
+130,PCIE_RXN0,input,right,"USB, PCIe"
+149,AVDD33_WF_RFDIG,power_in,left,"RF, clock"
+154,AVDD33_WF_SX,power_in,left,"RF, clock"
+8,AVDD33_WF0_TX,power_in,left,"RF, clock"
+155,AVDD33_WF0_TRX,power_in,left,"RF, clock"
+14,AVDD33_WF1_TX,power_in,left,"RF, clock"
+15,AVDD33_WF1_TRX,power_in,left,"RF, clock"
+150,AVDD33_XTAL,power_in,left,"RF, clock"
+151,XTALIN,input,left,"RF, clock"
+153,CLKOUTP,output,left,"RF, clock"
+152,AVSS33_XTAL,power_in,left,"RF, clock"
+5,WF0_RFIOP_1,bidirectional,right,"RF, clock"
+6,WF0_RFIOP_2,bidirectional,right,"RF, clock"
+3,WF0_RFION_1,bidirectional,right,"RF, clock"
+4,WF0_RFION_2,bidirectional,right,"RF, clock"
+156,WF0_LNA_EXT,input,right,"RF, clock"
+9,NC,no_connect,right,"RF, clock"
+11,NC,no_connect,right,"RF, clock"
+12,NC,no_connect,right,"RF, clock"
+37,NC,no_connect,right,"RF, clock"
+1,AVSS33_RF,power_in,bottom,"RF, clock"
+2,AVSS33_RF,power_in,bottom,"RF, clock"
+7,AVSS33_RF,power_in,bottom,"RF, clock"
+10,AVSS33_RF,power_in,bottom,"RF, clock"
+13,AVSS33_RF,power_in,bottom,"RF, clock"
+23,SOC_IO_V33D,power_in,left,Power
+146,SOC_IO_V33D,power_in,left,Power
+22,SOC_CO_V12D,power_in,left,Power
+58,SOC_CO_V12D,power_in,left,Power
+89,SOC_CO_V12D,power_in,left,Power
+91,SOC_CO_V12D,power_in,left,Power
+145,SOC_CO_V12D,power_in,left,Power
+117,AVDD33_SMPS,power_in,left,Power
+120,AVSS33_SMPS,power_in,left,Power
+121,AVSS33_SMPS,power_in,left,Power
+118,LXBK,power_out,right,Power
+119,LXBK,power_out,right,Power
+122,VOUT_FB,passive,right,Power
+123,AVDD33_DDRLDO,power_in,right,Power
+124,AVDD33_DDRLDO,power_in,right,Power
+125,DDRLDO,power_out,right,Power
+157,GND,power_in,bottom,Power

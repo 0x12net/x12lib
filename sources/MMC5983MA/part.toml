@@ -1,0 +1,33 @@
+type = "sensor"
+status = "checked"
+symbol = "x12lib:MMC5983MA"
+footprint = "Package_LGA:LGA-16_3x3mm_P0.5mm"
+mpn = ["MMC5983MA"]
+lcsc = ["C404329"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.memsic.com/Public/Uploads/uploadfile/files/20220119/MMC5983MADatasheetRevA.pdf"
+used_for = "pins (p. 5 and 11), land pattern compared with the official footprint (p. 20)"
+revision = "Rev. A, 2019-04-03"
+accessed = 2026-12-26
+sha256 = "d82083b922c2421757035ceb064e6f316a8f8c20b4593277c13ef750115731f7"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C404329"
+used_for = "second source for pin numbers and names"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "symbol layout; names, types, fields corrected by the datasheet"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of GND pins"
+[files]
+"x12lib.kicad_symdir/MMC5983MA.kicad_sym" = "a927c38d940dcdc8854fb772a9da4a2553f9b305dcb36ee28537194f4888549c"

@@ -1,0 +1,30 @@
+type = "rf"
+status = "checked"
+symbol = "x12lib:RFX2401C"
+footprint = "Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm"
+mpn = ["RFX2401C"]
+lcsc = ["C19213"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.skyworksinc.com/-/media/0CD3D8B5F6C74BF799F985E48EE2A072.pdf"
+used_for = "pins (table 1, p. 2), layout footprint (p. 8), package (p. 9). N/C pins are open inside, the evaluation board connects them to ground (p. 7)"
+revision = "204359C, 2020-02-21"
+accessed = 2026-12-26
+sha256 = "6513a388d23951253a6771991bd42129155813b80b68527002e5ab5c094e7b19"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "pin names compared"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of supply and ground pins"
+
+[[expected]]
+rule = "S3.1"
+reason = "warning only: pins kept on the 100 mil grid, columns of different height"
+[files]
+"x12lib.kicad_symdir/RFX2401C.kicad_sym" = "b4a3f78d9d58802c9dd0851a3ead212ceebbb4d46bce2e13d76abf393609fdeb"

@@ -1,0 +1,26 @@
+type = "transceiver"
+status = "checked"
+symbol = "x12lib:xx050xW"
+footprint = "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+mpn = ["ISO1050DW", "ISO1050DWR"]
+lcsc = ["C93718", "C1543834"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.ti.com/lit/ds/symlink/iso1050.pdf"
+used_for = "pins (p. 5), package DW0016B"
+revision = "SLLS983L, 2023-10"
+accessed = 2026-12-26
+sha256 = "e91f89be4f979392a4be5f167a60175e32b826da99df9970e5ef93065cf82e3a"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of pins with one name on one net"
+[files]
+"x12lib.kicad_symdir/xx050xW.kicad_sym" = "d4b3fb775ff7d91dc9b40ef4105ad16cb2f996cfb56177047f27063297f4f446"

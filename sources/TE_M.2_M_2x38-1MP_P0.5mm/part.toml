@@ -1,0 +1,26 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "connector"
+status = "generated"
+symbol = "Connector:Bus_M.2_Socket_M"
+footprint = "x12lib:TE_M.2_M_2x38-1MP_P0.5mm"
+copied_from = "Connector_PCBEdge:TE_M.2_M_2x38-1MP_P0.5mm"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Connector_PCBEdge; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, BUS_M2_SocketM_con.step"
+used_for = "3D model, placed by the pads"
+
+[[expected]]
+rule = "F6.3"
+reason = "as in the official footprint"
+[files]
+"x12lib.pretty/TE_M.2_M_2x38-1MP_P0.5mm.kicad_mod" = "d8fc83a71c2bd7c3f04b3fef59b51b1d4312f90119540630d5458b8e54e88726"
+"x12lib.3dshapes/TE_M.2_M_2x38-1MP_P0.5mm.step" = "32967dfdef46dee61be25b302fa3a1bd093a72e0a46a0f103a959e85cbbe50fb"

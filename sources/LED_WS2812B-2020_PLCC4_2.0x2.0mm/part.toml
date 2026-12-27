@@ -1,0 +1,26 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "led"
+status = "generated"
+symbol = "LED:WS2812B-2020"
+footprint = "x12lib:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+copied_from = "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 LED_SMD; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, LED_WS2812B-2020_PLCC4_2.0x2.0mm.step"
+used_for = "3D model, placed by the pads"
+
+[[expected]]
+rule = "F6.3"
+reason = "as in the official footprint"
+[files]
+"x12lib.pretty/LED_WS2812B-2020_PLCC4_2.0x2.0mm.kicad_mod" = "e5ed1283edf375e3d7c1b35809d1298d9019e68fdef48dd18574dff36ae4582a"
+"x12lib.3dshapes/LED_WS2812B-2020_PLCC4_2.0x2.0mm.step" = "611319d4dea1bacf896f7af7eb67272f0a7b092012b9703f3149055b6bf8b861"

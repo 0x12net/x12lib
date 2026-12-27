@@ -1,0 +1,16 @@
+Molex_Mini-Fit_BMI_42385-04xx_2x02_P4.20mm_Vertical:
+  description: "Molex Mini-Fit BMI receptacle, blind mating, 42385-04xx (15-24-7043), snap-in pegs, 2 pins per row, 4.20mm pitch, 5.50mm row spacing"
+  datasheet: "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/423/42385/015247043_sd.pdf"
+  tags: "connector Molex Mini-Fit BMI blind mate receptacle vertical"
+  smd_tht: tht
+  courtyard: 0.5
+  at: [-4.8, 4.8]
+  size: [9.6, 9.6]
+  pins: [
+    ["thtr", "1", -2.1, -3.56, 2.7, 3.3, 1.4],
+    ["tht", "2", 2.1, -3.56, 2.7, 3.3, 1.4],
+    ["tht", "3", -2.1, 1.94, 2.7, 3.3, 1.4],
+    ["tht", "4", 2.1, 1.94, 2.7, 3.3, 1.4],
+    ["npth", "", -6.8, 2.5, 3, 0, 3],
+    ["npth", "", 6.8, 2.5, 3, 0, 3]
+  ]

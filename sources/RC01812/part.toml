@@ -1,0 +1,23 @@
+type = "connector"
+status = "checked"
+symbol = "Connector:RJ45_LED_Shielded"
+footprint = "x12lib:RJ45_RCH_RC01812_Horizontal"
+mpn = ["RC01812", "SP32TP4.2-8YG02001LB16"]
+# footprint.yaml makes the pads; by hand after it: slots 0.7 x 2.2 of SH, board cutout on Dwgs.User, silkscreen only on the board, pin 1 arrow
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/1b2f0430de2f60f0c014ae2123719bdc.pdf"
+used_for = "pads, slots, board cutout, body, LED polarity (p. 1): 9 and 11 cathode, 10 and 12 anode, as in the symbol"
+revision = "A/0, 2022-06-10"
+accessed = 2026-12-26
+sha256 = "cedafe2ca5c5b760f3f5ed2d6494792ea5cd016fa0ee84caa126f6759b4887d5"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model, compared with the drawing"
+[files]
+"x12lib.pretty/RJ45_RCH_RC01812_Horizontal.kicad_mod" = "9182448708104479fc55b59da85921ff99d9eb36fc25586ccf4bfc3846cf0527"
+"x12lib.3dshapes/RJ45_RCH_RC01812_Horizontal.step" = "7c7e0667a529731e7e2af01f12fbaccf015566f45607aad802c19f6aa7207b03"

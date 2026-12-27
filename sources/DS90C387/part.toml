@@ -1,0 +1,42 @@
+# The parts differ in pin 24 only: BAL on DS90C387, GND on DS90C387A (alternate of the pin).
+type = "interface"
+status = "checked"
+symbol = "x12lib:DS90C387x"
+footprint = "Package_QFP:TQFP-100_14x14mm_P0.5mm"
+mpn = ["DS90C387VJD/NOPB", "DS90C387AVJD/NOPB"]
+lcsc = ["C3235914", "C192856"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.ti.com/lit/ds/symlink/ds90c387.pdf"
+used_for = "pin functions (p. 13), pin diagram (p. 25), package NEZ0100A (p. 33): it matches the official footprint"
+revision = "DS90C387, SNLS012H, 2013-04"
+accessed = 2026-12-26
+sha256 = "78363f3939d3bf25a512acfcbecc02bac8ebff20158667e34b3b65745929d677"
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/8d40f203073c90ea354b001cde6ecc9a.pdf"
+used_for = "pin diagram (p. 18)"
+revision = "DS90C387A, Rev. D"
+accessed = 2026-12-26
+sha256 = "8b28a4b528c440f3ff9cbb38f26185b48e4ab9961e8d2e0c63eec624c1fdb5a8"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C192856"
+used_for = "second source for the pins, compared pin by pin with a script"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "grouping of the pins; the symbol is generated again from the datasheet tables"
+
+[[expected]]
+rule = "S4.3"
+reason = "stacks of supply and ground pins: hidden pins, the first one visible"
+[files]
+"x12lib.kicad_symdir/DS90C387x.kicad_sym" = "aa698681740b541dfc019265c345bccaab9e0da32b48c7aeb7d5250aa8face77"

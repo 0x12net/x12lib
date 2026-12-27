@@ -1,0 +1,13 @@
+TFBGA-64:
+  size_source: 'https://toshiba.semicon-storage.com/info/TC358743XBG_datasheet_en_20171026.pdf#page=13'
+  device_type: 'TFBGA'
+  package_type: 'BGA'
+  body_size_x: 6.0
+  body_size_y: 6.0
+  body_pcb_gap: 0.33
+  overall_height: 1.2
+  pitch: 0.65
+  layout_x: 8
+  layout_y: 8
+  ball_diameter: 0.4
+  ball_type: 'collapsible'

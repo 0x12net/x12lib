@@ -1,0 +1,26 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "memory"
+status = "generated"
+symbol = "Memory_Flash:W25Q128JVE"
+footprint = "x12lib:WSON-8-1EP_8x6mm_P1.27mm_EP3.4x4.3mm"
+copied_from = "Package_SON:WSON-8-1EP_8x6mm_P1.27mm_EP3.4x4.3mm"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Package_SON; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, 8-wson 8x6_v1.step"
+used_for = "3D model, placed by the pads"
+
+[[expected]]
+rule = "F6.3"
+reason = "as in the official footprint"
+[files]
+"x12lib.pretty/WSON-8-1EP_8x6mm_P1.27mm_EP3.4x4.3mm.kicad_mod" = "cfb53c4ea9cc3b199f627b94e0be0a1be0199bea20a857ef4dfd58ec8c2daf4f"
+"x12lib.3dshapes/WSON-8-1EP_8x6mm_P1.27mm_EP3.4x4.3mm.step" = "2f439380a86d2fd3d4397566681128d7cc42eb2b0f29d3a5985db9fecf9a2c32"

@@ -1,0 +1,13 @@
+SW_Toggle_SPDT_MTS-1xx-A2_P4.70mm_Vertical:
+  description: "MTS-1xx-A2 miniature toggle switch, SPDT, PC terminals 0.8 x 1.2 mm, M6 bushing"
+  datasheet: "https://www.bomin.com.tw/pdf/ES102.pdf"
+  tags: "switch toggle SPDT MTS-101 MTS-102 MTS-103 THT"
+  smd_tht: tht
+  courtyard: 0.5
+  at: [-6.6, 3.95]
+  size: [13.2, 7.9]
+  pins: [
+    ["thtr", "1", -4.7, 0, 3.0, 3.0, 1.7],
+    ["tht", "2", 0, 0, 3.0, 3.0, 1.7],
+    ["tht", "3", 4.7, 0, 3.0, 3.0, 1.7]
+  ]

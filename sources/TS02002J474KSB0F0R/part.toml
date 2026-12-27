@@ -1,0 +1,20 @@
+type = "capacitor"
+status = "checked"
+symbol = "Device:C_Small"
+footprint = "x12lib:C_Rect_L24.0mm_W11.0mm_P20.00mm_Suntan_TS02"
+mpn = ["TS02002J474KSB0F0R"]
+# official C_Rect footprints have no 20 mm pitch
+
+[[source]]
+kind = "datasheet"
+url = "https://www.suntan.com.hk/pdf/Plastic-Film-Capacitors/TS02.pdf"
+used_for = "maximum body 24 x 11 x 17 mm, pitch, lead 0.8 mm: row 0.47 uF, 630 V (p. 1)"
+accessed = 2026-12-26
+sha256 = "6593e123944dfbe55a73214b1662b9b6caabf1ae84a3c0b066e6cca878a33a49"
+
+[[expected]]
+rule = "F7.3"
+reason = "two-terminal part without polarity: no pad is marked as pin 1"
+[files]
+"x12lib.pretty/C_Rect_L24.0mm_W11.0mm_P20.00mm_Suntan_TS02.kicad_mod" = "2e1f2fc66c60a3dd67cb329c2c8421fa13c041c3fc3c1161e6db5b3588015234"
+"x12lib.3dshapes/C_Rect_L24.0mm_W11.0mm_P20.00mm_Suntan_TS02.step" = "b74cd89a914f3f8f0eece1f7f2d84310bb34372deca3acba858be21c031b9d30"

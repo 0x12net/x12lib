@@ -1,0 +1,24 @@
+# The datasheet names the pins, it does not number them: 1 AC/L, 2 AC/N, 3 -V, 4 +V, as the symbol Converter_ACDC:IRM-20-x.
+# PCB mounting style only, not IRM-30-xxST.
+type = "converter"
+status = "checked"
+symbol = "Converter_ACDC:IRM-20-5"
+footprint = "x12lib:Converter_ACDC_MeanWell_IRM-30-xx_THT"
+mpn = ["IRM-30-5", "IRM-30-12", "IRM-30-15", "IRM-30-24", "IRM-30-48"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.meanwell.com/Upload/PDF/IRM-30/IRM-30-SPEC.PDF"
+used_for = "body, pin positions and names (p. 4, bottom view)"
+revision = "2026-04-03"
+accessed = 2026-12-26
+sha256 = "0cdbb934f37d350e245a0be2d8e160b9308ac607c47a6dda1289ab91ca7128e6"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model, hole and pad size"
+[files]
+"x12lib.pretty/Converter_ACDC_MeanWell_IRM-30-xx_THT.kicad_mod" = "1c2093cce9edc9e191aad4f88003c4fa082a4baadb4e46baa3b99a87d80ba646"
+"x12lib.3dshapes/Converter_ACDC_MeanWell_IRM-30-xx_THT.step" = "e52eb3bfcaf07056f53b0184a3ddfbe5178af3dae0479a2d434bd2f616b73234"

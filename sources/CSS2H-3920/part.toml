@@ -1,0 +1,15 @@
+type = "resistor"
+status = "checked"
+symbol = "Device:R_Small"
+footprint = "x12lib:R_Shunt_Bourns_CSS2H-3920_10052Metric"
+mpn = ["CSS2H-3920x-xxxxx"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.bourns.com/docs/product-datasheets/css2h-3920.pdf"
+used_for = "body, terminals, land pattern (p. 2)"
+accessed = 2026-12-26
+sha256 = "4e36b3476cc8242e3f8266160085f76721ed3d1ca957917758c96eefa366e8fc"
+[files]
+"x12lib.pretty/R_Shunt_Bourns_CSS2H-3920_10052Metric.kicad_mod" = "6a8c59059c63275254752326aaa1fd0a6f2e9f2eb956fc98c912061d2323e3de"
+"x12lib.3dshapes/R_Shunt_Bourns_CSS2H-3920_10052Metric.step" = "130a340832b2005920402b766863bebb352e0cdbba9248848515e0ee6bcccae9"

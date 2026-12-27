@@ -1,0 +1,276 @@
+(footprint "PNI_Sen-Z-f_PN13101"
+	(version 20260206)
+	(generator "kicad-footprint-generator")
+	(layer "F.Cu")
+	(descr "PNI Sen-Z-f magneto-inductive sensor coil of the RM3100 geomagnetic sensor suite, part number 13101, pad 1 at the polarity mark, https://pnicorp.com/wp-content/uploads/RM3100-Sensor-Suite-User-Manual-R07-1.pdf")
+	(tags "inductor sensor coil PNI RM3100 magnetometer 13101")
+	(property "Reference" "REF**"
+		(at 0 -2.44 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "PNI_Sen-Z-f_PN13101"
+		(at 0 2.44 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "KiLib_Generator" "converter_ACDC_DCDC"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.05 -1.6)
+		(end 2.05 -1.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.05 -1.235)
+		(end -2.05 -1.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.05 1.6)
+		(end -2.05 1.235)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.05 -1.6)
+		(end 2.05 -1.235)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.05 1.235)
+		(end 2.05 1.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.05 1.6)
+		(end -2.05 1.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_poly
+		(pts
+			(xy -2.86 0)
+			(xy -3.33 0.34)
+			(xy -3.33 -0.34)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.85 -1.23)
+		(end -2.19 -1.23)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start -2.85 1.23)
+		(end -2.85 -1.23)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start -2.19 -1.74)
+		(end 2.19 -1.74)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start -2.19 -1.23)
+		(end -2.19 -1.74)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start -2.19 1.23)
+		(end -2.85 1.23)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start -2.19 1.74)
+		(end -2.19 1.23)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 2.19 -1.74)
+		(end 2.19 -1.23)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 2.19 -1.23)
+		(end 2.85 -1.23)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 2.19 1.23)
+		(end 2.19 1.74)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 2.19 1.74)
+		(end -2.19 1.74)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 2.85 -1.23)
+		(end 2.85 1.23)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 2.85 1.23)
+		(end 2.19 1.23)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_poly
+		(pts
+			(xy -1.195 -1.49)
+			(xy 1.94 -1.49)
+			(xy 1.94 1.49)
+			(xy -1.94 1.49)
+			(xy -1.94 -0.745)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.97 0.97)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -1.4 0)
+		(size 2.4 1.95)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.125)
+		(roundrect_rratio 0.128205)
+	)
+	(pad "2" smd roundrect
+		(at 1.4 0)
+		(size 2.4 1.95)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.125)
+		(roundrect_rratio 0.128205)
+	)
+	(embedded_fonts no)
+	(pad "" smd rect
+		(at -1.03 0)
+		(size 1.66 1.35)
+		(layers "F.Paste")
+	)
+	(pad "" smd rect
+		(at 1.03 0)
+		(size 1.66 1.35)
+		(layers "F.Paste")
+	)
+	(model "${X12LIB_DIR}/x12lib.3dshapes/PNI_Sen-Z-f_PN13101.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

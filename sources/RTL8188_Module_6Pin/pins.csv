@@ -1,0 +1,16 @@
+name,RTL8188_Module_6Pin
+reference,U
+footprint,x12lib:WiFi-Module_RTL8188_6Pin_12.2x13.0mm
+footprint_filter,WiFi?Module*RTL8188*6Pin*
+datasheet,https://www.iottech-corp.com/datasheet/iot/ITM1188EU_Datasheet_V1.2_07062018.pdf
+description,"WiFi 802.11b/g/n 1x1 module with an RTL8188 USB chip, USB 2.0, 3.3V, 6 pads, iTM1188-EU and compatible"
+keywords,module WiFi RTL8188EUS RTL8188FTV RTL8188CUS USB iTM1188-EU
+,,,,
+Pin,Name,Type,Side
+5,USB_D+,bidirectional,left
+,,space,left
+4,USB_D-,bidirectional,left
+3,VIN,power_in,right
+2,RF0,passive,right
+1,GND,power_in,right
+6,GND,power_in,right

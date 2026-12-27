@@ -1,0 +1,14 @@
+L_Coilcraft_150_7.6x7.6mm_Shielded:
+  description: "Tunable RF coil, 7mm, with shield can, Coilcraft 146 and 150 series, 7.6x7.6x12.1mm, THT"
+  datasheet: "https://www.coilcraft.com/getmedia/aaa9fcd2-5ef1-4ee2-b9b8-0ec1aa8c8db0/uni7.pdf"
+  tags: "inductor tunable RF coil shielded Coilcraft 146 150 THT"
+  smd_tht: tht
+  courtyard: 0.25
+  at: [-3.8, 3.8]
+  size: [7.6, 7.6]
+  pins: [
+    ["thtr", "1", 2.25, 2.25, 1.7, 0, 1.02],
+    ["tht", "2", -2.25, -2.25, 1.7, 0, 1.02],
+    ["tht", "3", -3.55, 0, 2.2, 0, 1.52],
+    ["tht", "3", 3.55, 0, 2.2, 0, 1.52]
+  ]

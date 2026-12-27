@@ -1,0 +1,33 @@
+type = "transceiver"
+status = "checked"
+symbol = "x12lib:RTL8211Fx"
+footprint = "Package_DFN_QFN:VQFN-40-1EP_5x5mm_P0.4mm_EP3.7x3.7mm"
+mpn = ["RTL8211F-CG", "RTL8211FI-CG", "RTL8211FD-CG", "RTL8211FDI-CG"]
+lcsc = ["C187932"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/7023c5bb6713a670a415e3c449e0d974.pdf"
+used_for = "pins (p. 14 to 18), package (p. 68): exposed pad 3.70 mm nominal, it matches the official footprint"
+revision = "Rev. 1.4"
+accessed = 2026-12-26
+sha256 = "107ed3bf788468be666cc4320f7e92ba587a91ba585758b2b5fa510b810dc07e"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C187932"
+used_for = "second source for the pins, compared pin by pin with a script"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "grouping of the pins; the symbol is generated again from the datasheet tables"
+
+[[expected]]
+rule = "S4.3"
+reason = "stacks of supply and ground pins: hidden pins, the first one visible"
+[files]
+"x12lib.kicad_symdir/RTL8211Fx.kicad_sym" = "7dc3f7646a204fef646435ff825e4232b7e4320742a3e09a781614dc1cad17df"

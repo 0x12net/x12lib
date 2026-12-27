@@ -1,0 +1,12 @@
+MagneticBuzzer_FUET-9650B_9.6x9.6mm:
+  description: "FUET-9650B magnetic buzzer with driver, SMD, 9.6x9.6x5.0 mm"
+  datasheet: "https://datasheet.lcsc.com/datasheet/pdf/b4b020cc8e37a95468ca1c2d28a45c1b.pdf"
+  tags: "buzzer magnetic active FUET-9650B FST-9650B SMD"
+  smd_tht: smd
+  automatic_pin1_mark: false
+  at: [-4.8, 4.8]
+  size: [9.6, 9.6]
+  pins: [
+    ["smd", "1", -4.2, 0, 2.4, 2.4],
+    ["smd", "2", 4.2, 0, 2.4, 2.4]
+  ]

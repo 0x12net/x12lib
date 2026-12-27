@@ -23,6 +23,17 @@ used_for = "footprint and 3D model, taken over with new links"
 kind = "photo"
 note = "LCSC product photos of C19268054, see the head of model.py"
 used_for = "shape of the 3D model where the drawing gives no dimension"
+
+[[doubt]]
+risk = "function"
+what = "the datasheet does not number the contacts: 1 = plus, 2 = minus, 3 to 6 = signals is our choice"
+check = "compare plus and minus with the marks on the housing of a sample"
+
+[[doubt]]
+risk = "choice"
+what = "rear face of the body, 8.2 mm from the power holes, is measured off the drawing"
+check = "measure a sample if parts stand close behind it"
+
 [files]
 "x12lib.kicad_symdir/AS150UPx-M.kicad_sym" = "2f8211d8ff5a9ef388963149fc16d2a5aa667f82f4b3631ff422e9b6e127a7b9"
 "x12lib.pretty/AMASS_AS150UPW-M_Horizontal.kicad_mod" = "f9b14706cb19a0cb5067d3243843b1085e5a9f5acede932ff587c5137550a537"

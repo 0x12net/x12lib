@@ -1,0 +1,32 @@
+# The datasheet covers more output voltages of the series with the same package and pins.
+type = "converter"
+status = "checked"
+symbol = "x12lib:TSRN1-xxxxSM"
+footprint = "x12lib:Converter_DCDC_TRACO_TSRN1-xxxxSM_SMD"
+mpn = ["TSRN 1-2433SM", "TSRN 1-2450SM"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.tracopower.com/sites/default/files/products/datasheets/tsrn1sm_datasheet.pdf"
+used_for = "body, leads, land pattern, pin table (p. 4); also the source of the 3D model (model.py)"
+revision = "2026-10-08"
+accessed = 2026-12-26
+sha256 = "fae126d6c93934aa64c7daa9c3189f6278b19dcb1d2367716340014fed91b7eb"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "which part; its 3D model file is missing"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of supply pins, hidden pins by choice"
+
+[[expected]]
+rule = "S4.5"
+reason = "the module has no pins 2, 3, 4, 8"
+[files]
+"x12lib.kicad_symdir/TSRN1-xxxxSM.kicad_sym" = "3770979d557194e60fa2b3651946e6f417d994fc1eb38cf8b0d3a45f4f2563bd"
+"x12lib.pretty/Converter_DCDC_TRACO_TSRN1-xxxxSM_SMD.kicad_mod" = "3a41252d4264e37789ad52cfb49fb25699aba220a033ff1bdb4e62179201d346"
+"x12lib.3dshapes/Converter_DCDC_TRACO_TSRN1-xxxxSM_SMD.step" = "9bfe9c743bc55d70d5c222dad807fd8fece519bfe1a67b66cbbfb65f377b1ff8"

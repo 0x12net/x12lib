@@ -1,0 +1,33 @@
+type = "transformer"
+status = "checked"
+symbol = "x12lib:G5002CG"
+footprint = "x12lib:Transformer_Ethernet_Mentech_G5002CG_SO-50_7.3x27.8mm"
+mpn = ["G5002CG"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/525351d79941161eeb6dc41cf3b34011.pdf"
+used_for = "pins, body, leads, land pattern (p. 1); the pins have no names there, only the schematic, pins 13 and 38 are not in it"
+accessed = 2026-12-26
+sha256 = "b23b7e518e8a9246344a724116b7f3fcfa59773d6e04facd99ca0b4bf137dcb0"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "symbol drawing"
+
+[[source]]
+kind = "model"
+url = "https://easyeda.com/api/products/C2904718/components"
+note = "EasyEDA footprint and symbol of LCSC C2904718"
+used_for = "3D model; cross-check of the pins and pads"
+accessed = 2026-12-26
+
+[[expected]]
+rule = "S6.1"
+reason = "TR, as the Ethernet transformers of the official library"
+[files]
+"x12lib.kicad_symdir/G5002CG.kicad_sym" = "14908d9686f9e9a3df8c8f259542a4b0aa8e3c7b8072d8156512f8c062b7c26b"
+"x12lib.pretty/Transformer_Ethernet_Mentech_G5002CG_SO-50_7.3x27.8mm.kicad_mod" = "9aba36f91c1f98298a12bd9847e466809c6e46296663486256b5d6dd606cbf33"
+"x12lib.3dshapes/Transformer_Ethernet_Mentech_G5002CG_SO-50_7.3x27.8mm.step" = "39e927c1a982b04fa42ae9e55c7f380cc110751d6f13a8dc8411cee16002aa7c"

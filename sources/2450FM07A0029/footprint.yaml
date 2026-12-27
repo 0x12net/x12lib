@@ -1,0 +1,15 @@
+# Changed after generation: F.Fab reference text enlarged to 0.5 mm; pads 2 and 4 rect instead of roundrect.
+Filter_Johanson_0402_4Pin:
+  description: "Johanson 2450FM series RF filter, 1.0x0.5mm, 4 terminals"
+  datasheet: "https://datasheet.lcsc.com/datasheet/pdf/b72804c86074e36ef59d6947c9801bc5.pdf"
+  tags: "filter RF low-pass 2.4GHz Johanson 0402"
+  smd_tht: "smd"
+  courtyard: 0.15
+  at: [-0.5, 0.25]
+  size: [1.0, 0.5]
+  pins: [
+    ["smd", "1", -0.6125, 0, 0.6, 0.6],
+    ["smd", "2", 0, -0.35, 0.3, 0.75],
+    ["smd", "3", 0.6125, 0, 0.6, 0.6],
+    ["smd", "4", 0, 0.35, 0.3, 0.75]
+  ]

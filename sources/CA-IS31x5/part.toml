@@ -1,0 +1,35 @@
+type = "converter"
+status = "checked"
+symbol = "x12lib:CA-IS31x5"
+footprint = "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+mpn = ["CA-IS3115AW", "CA-IS3105W"]
+lcsc = ["C20598894", "C5125994"]
+
+[[source]]
+kind = "datasheet"
+url = "https://e.chipanalog.com/Public/Uploads/uploadfile/files/20240702/CAIS3115AWdatasheetVersion1.04.pdf"
+used_for = "pins of CA-IS3115AW (p. 4), package (p. 17)"
+revision = "Version 1.03, 2023"
+accessed = 2026-12-26
+sha256 = "6c76e525648248ed15c8dce00a0a5a8cfc4a81796f8dee0af5354b36444fca0d"
+
+[[source]]
+kind = "datasheet"
+url = "https://e.chipanalog.com/Public/Uploads/uploadfile/files/20240702/CAIS3105WdatasheetVersion1.02.pdf"
+used_for = "pins of CA-IS3105W (p. 4): 4-8 and 10-12 are not connected inside, the datasheet says to tie them to GNDP and GNDS, as in this symbol"
+revision = "Version 1.02, 2023-09-18"
+accessed = 2026-12-26
+sha256 = "0d8c93091faa9386150c68700792955b4e8b782bafa6d391ed4c4a8d9c144d70"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers and names; differences settled by the datasheet"
+accessed = 2026-12-26
+
+[[expected]]
+rule = "S4.3"
+reason = "the hidden pins of a stack are pads of the same net (repeated numbers in the datasheet pin table)"
+[files]
+"x12lib.kicad_symdir/CA-IS31x5.kicad_sym" = "aeea23c5862e8a9eb3331d1ac17316be2bc555e820cea023ad77233a5b13f71c"

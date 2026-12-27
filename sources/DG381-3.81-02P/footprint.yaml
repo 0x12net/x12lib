@@ -1,0 +1,12 @@
+TerminalBlock_Degson_DG381-3.81-02P_1x02_P3.81mm_Horizontal:
+  description: "Terminal block Degson DG381-3.81-02P, 2 pins, pitch 3.81mm, size 7.62x7.4mm, drill diameter 1.4mm, pad diameter 2.4mm"
+  datasheet: "https://cdn.promelec.ru/upload/items/2020/04/13/DG381-3.5_3.81-XXP-1Y-00A(H)_.pdf"
+  tags: "connector terminal block Degson DG381-3.81-02P pitch 3.81mm THT"
+  smd_tht: tht
+  courtyard: 0.5
+  at: [-3.81, 3.7]
+  size: [7.62, 7.4]
+  pins: [
+    ["thtr", "1", -1.905, -0.2, 2.4, 0, 1.4],
+    ["tht", "2", 1.905, -0.2, 2.4, 0, 1.4]
+  ]

@@ -1,0 +1,38 @@
+# The 3D model has the 3.1 mm tails (2EG0822x); 2EG0821x has 2.3 mm.
+type = "connector"
+status = "checked"
+symbol = "Connector:Bus_PCI_Express_x16"
+footprint = "x12lib:Foxconn_2EG082xx-D2D_PCIexpress_x16_2x82_P1.00mm_Vertical"
+mpn = ["2EG08217-D2D-DF", "2EG08211-D2D-DF", "2EG08213-D2D-DF", "2EG08221-D2D-DF", "2EG08227-D2D-DF"]
+lcsc = ["C426228"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/97862ed456a9c9a6a6332c314e78d14c.pdf"
+used_for = "body, holes, contact numbers (sheet 1)"
+revision = "303-0000-1368 rev. D, 2010-08-03"
+accessed = 2026-12-26
+sha256 = "eb3e18ba4aa00f78cf56f80a0618458f6ce09fa040a299d75b807b169058d5b9"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C426228"
+used_for = "second source for the holes"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model and pad diameter"
+accessed = 2026-12-26
+
+[[doubt]]
+risk = "model"
+what = "the tails are 3.1 mm long (2EG0822x), 2EG0821x has 2.3 mm"
+check = "none needed above the board"
+
+[files]
+"x12lib.pretty/Foxconn_2EG082xx-D2D_PCIexpress_x16_2x82_P1.00mm_Vertical.kicad_mod" = "221c72d537d02ad32fcf6fe952a02057186b48014ead902747403d4360e5ecea"
+"x12lib.3dshapes/Foxconn_2EG082xx-D2D_PCIexpress_x16_2x82_P1.00mm_Vertical.step" = "96ddc6d35fdf3e307d8026f8361785e2a4b7b3700062a65176cac1d72631fd62"

@@ -1,0 +1,33 @@
+# Not the Phoenix MSTBA 2,5 of the official library: its hole is 1.4 mm, the datasheet wants 1.7 mm for the 1.0 x 1.0 mm pin.
+type = "connector"
+status = "checked"
+symbol = "Connector_Generic:Conn_01x03"
+footprint = "x12lib:KLS_KLS2-EDR-5.08-03P_1x03_P5.08mm_Horizontal"
+mpn = ["KLS2-EDR-5.08-03P-4"]
+
+[[source]]
+kind = "datasheet"
+url = "https://static.chipdip.ru/lib/507/DOC001507222.pdf"
+used_for = "body, pins and holes (p. 1). It gives no pad size and no pin numbers: pad 3.0 mm and the place of pin 1 are those of the old library"
+accessed = 2026-12-26
+sha256 = "3670011ccf18f3de98032b61b76467781d3696c769d58de3b39ad3227ce00d68"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "pad size, place of pin 1, 3D model"
+
+[[doubt]]
+risk = "function"
+what = "the datasheet gives no pin numbers: the place of pin 1 is that of the old library"
+check = "compare with the numbers on the plug"
+
+[[doubt]]
+risk = "choice"
+what = "the datasheet gives no pad size: 3.0 mm is that of the old library"
+check = "compare with a sample before the first order"
+
+[files]
+"x12lib.pretty/KLS_KLS2-EDR-5.08-03P_1x03_P5.08mm_Horizontal.kicad_mod" = "630396f27661dc21cc8d4c289e81e4ab6b52ba7bf8e793030cf4149416037b40"
+"x12lib.3dshapes/KLS_KLS2-EDR-5.08-03P_1x03_P5.08mm_Horizontal.step" = "aa6da799db3be7a9f6d35b65947b845999ffb3c79f0984e5f86b9f2aceaf186c"

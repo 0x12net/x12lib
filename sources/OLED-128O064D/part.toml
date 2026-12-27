@@ -1,0 +1,34 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "display"
+status = "generated"
+symbol = "Display_Graphic:OLED-128O064D"
+footprint = "x12lib:OLED-128O064D"
+copied_from = "Display:OLED-128O064D"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Display; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, SSD1306-oled-0.96.stp"
+used_for = "3D model, placed by the pads"
+
+[[expected]]
+rule = "F5.1"
+reason = "as in the official footprint"
+
+[[expected]]
+rule = "F6.3"
+reason = "as in the official footprint"
+
+[[expected]]
+rule = "F9.1"
+reason = "as in the official footprint"
+[files]
+"x12lib.pretty/OLED-128O064D.kicad_mod" = "620113c34242dbc9febd28d074cb79ec506d7ce67cdb259c9bc88e1d6805f6f4"
+"x12lib.3dshapes/OLED-128O064D.step" = "32aaf977f5361f59b9652fe22b4599f724ccd19395283e6de59cbb390e2c6198"

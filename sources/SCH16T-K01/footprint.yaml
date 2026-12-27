@@ -1,0 +1,14 @@
+SOIC-24:
+  size_source: 'https://www.murata.com/-/media/webrenewal/products/sensor/pdf/datasheet/datasheet-sch16t-k01-short.ashx?la=en-us#page=19'
+  device_type: 'SOIC'
+  body_size_x: 9.8
+  body_size_y: {nominal: 11.8, tolerance: 0.4}
+  overall_size_x: {nominal: 13.4, tolerance: 0.4}
+  lead_width: {nominal: 0.4, tolerance: 0.1}
+  lead_len: 1.0
+  pitch: 0.8
+  num_pins_x: 0
+  num_pins_y: 12
+  pad_to_pad_min_x_overwrite: 10.46
+  pad_to_pad_max_x_overwrite: 14.20
+  pad_size_y_overwrite: 0.5

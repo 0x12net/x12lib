@@ -1,0 +1,30 @@
+type = "amplifier"
+status = "checked"
+symbol = "x12lib:ADuM3190"
+footprint = "Package_SO:QSOP-16_3.9x4.9mm_P0.635mm"
+mpn = ["ADUM3190ARQZ", "ADUM3190BRQZ", "ADUM3190TRQZ"]
+lcsc = ["C207394", "C208247"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.analog.com/media/en/technical-documentation/data-sheets/ADuM3190.pdf"
+used_for = "pins (p. 8), package QSOP-16"
+revision = "Rev. B"
+accessed = 2026-12-26
+sha256 = "c80918fda5d84ea4233b8dfb91567082328c6ef42182ed55dcf8dfc490e1aad9"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+
+[[expected]]
+rule = "S4.6"
+reason = "pin 5 is named NC in the datasheet but must be connected to GND1"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of pins with one name on one net"
+[files]
+"x12lib.kicad_symdir/ADuM3190.kicad_sym" = "f231d101a4204f8efb456fbeaf2d50340791253c76383c59b99bf7e65630a4a0"

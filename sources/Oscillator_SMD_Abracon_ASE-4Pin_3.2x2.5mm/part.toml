@@ -1,0 +1,22 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "oscillator"
+status = "generated"
+symbol = "Oscillator:ASE-xxxMHz"
+footprint = "x12lib:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm"
+copied_from = "Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Oscillator; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, SMD3225-4P.step"
+used_for = "3D model, placed by the pads"
+[files]
+"x12lib.pretty/Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm.kicad_mod" = "e30f134b2aeb95a6e515c0628d3aa712ad8f8f73e919a140a60b6c982dd199b6"
+"x12lib.3dshapes/Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm.step" = "9a3c5ff18a5bcdfdfcc63e878b66d4259bbe2b3793a76e86b32d65f685dd9082"

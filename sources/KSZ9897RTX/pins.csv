@@ -1,0 +1,130 @@
+Pin,Name,Type,Side,Unit
+1,TXRX1P_A,bidirectional,left,PHY ports
+2,TXRX1M_A,bidirectional,left,PHY ports
+4,TXRX1P_B,bidirectional,left,PHY ports
+5,TXRX1M_B,bidirectional,left,PHY ports
+6,TXRX1P_C,bidirectional,left,PHY ports
+7,TXRX1M_C,bidirectional,left,PHY ports
+8,TXRX1P_D,bidirectional,left,PHY ports
+9,TXRX1M_D,bidirectional,left,PHY ports
+12,TXRX2P_A,bidirectional,left,PHY ports
+13,TXRX2M_A,bidirectional,left,PHY ports
+15,TXRX2P_B,bidirectional,left,PHY ports
+16,TXRX2M_B,bidirectional,left,PHY ports
+17,TXRX2P_C,bidirectional,left,PHY ports
+18,TXRX2M_C,bidirectional,left,PHY ports
+20,TXRX2P_D,bidirectional,left,PHY ports
+21,TXRX2M_D,bidirectional,left,PHY ports
+24,TXRX3P_A,bidirectional,left,PHY ports
+25,TXRX3M_A,bidirectional,left,PHY ports
+26,TXRX3P_B,bidirectional,left,PHY ports
+27,TXRX3M_B,bidirectional,left,PHY ports
+28,TXRX3P_C,bidirectional,left,PHY ports
+29,TXRX3M_C,bidirectional,left,PHY ports
+31,TXRX3P_D,bidirectional,left,PHY ports
+32,TXRX3M_D,bidirectional,left,PHY ports
+34,TXRX4P_A,bidirectional,right,PHY ports
+35,TXRX4M_A,bidirectional,right,PHY ports
+37,TXRX4P_B,bidirectional,right,PHY ports
+38,TXRX4M_B,bidirectional,right,PHY ports
+39,TXRX4P_C,bidirectional,right,PHY ports
+40,TXRX4M_C,bidirectional,right,PHY ports
+42,TXRX4P_D,bidirectional,right,PHY ports
+43,TXRX4M_D,bidirectional,right,PHY ports
+112,TXRX5P_A,bidirectional,right,PHY ports
+113,TXRX5M_A,bidirectional,right,PHY ports
+115,TXRX5P_B,bidirectional,right,PHY ports
+116,TXRX5M_B,bidirectional,right,PHY ports
+117,TXRX5P_C,bidirectional,right,PHY ports
+118,TXRX5M_C,bidirectional,right,PHY ports
+120,TXRX5P_D,bidirectional,right,PHY ports
+121,TXRX5M_D,bidirectional,right,PHY ports
+105,LED1_0,output,right,PHY ports
+106,LED1_1,output,right,PHY ports
+91,LED2_0,output,right,PHY ports
+92,LED2_1,output,right,PHY ports
+88,LED3_0,output,right,PHY ports
+89,LED3_1,output,right,PHY ports
+85,LED4_0,output,right,PHY ports
+86,LED4_1,output,right,PHY ports
+102,LED5_0,output,right,PHY ports
+103,LED5_1,output,right,PHY ports
+48,TX_CLK6;REFCLKI6,bidirectional,left,"MII, control"
+49,TX_EN6;TX_CTL6,input,left,"MII, control"
+50,TX_ER6,input,left,"MII, control"
+55,TXD6_0,input,left,"MII, control"
+54,TXD6_1,input,left,"MII, control"
+53,TXD6_2,input,left,"MII, control"
+52,TXD6_3,input,left,"MII, control"
+57,RX_CLK6;REFCLKO6,bidirectional,left,"MII, control"
+58,RX_DV6;CRS_DV6;RX_CTL6,output,left,"MII, control"
+59,RX_ER6,output,left,"MII, control"
+65,RXD6_0,output,left,"MII, control"
+64,RXD6_1,output,left,"MII, control"
+63,RXD6_2,output,left,"MII, control"
+62,RXD6_3,output,left,"MII, control"
+60,CRS6,bidirectional,left,"MII, control"
+51,COL6,bidirectional,left,"MII, control"
+96,RESET_N,input,left,"MII, control"
+94,INTRP_N,open_collector,left,"MII, control"
+93,PME_N,output,left,"MII, control"
+126,XI,input,left,"MII, control"
+125,XO,output,left,"MII, control"
+95,CLKO_25_125,output,left,"MII, control"
+66,TX_CLK7;REFCLKI7,bidirectional,right,"MII, control"
+67,TX_EN7;TX_CTL7,input,right,"MII, control"
+68,TX_ER7,input,right,"MII, control"
+73,TXD7_0,input,right,"MII, control"
+72,TXD7_1,input,right,"MII, control"
+71,TXD7_2,input,right,"MII, control"
+70,TXD7_3,input,right,"MII, control"
+75,RX_CLK7;REFCLKO7,bidirectional,right,"MII, control"
+76,RX_DV7;CRS_DV7;RX_CTL7,output,right,"MII, control"
+78,RX_ER7,output,right,"MII, control"
+83,RXD7_0,output,right,"MII, control"
+82,RXD7_1,output,right,"MII, control"
+81,RXD7_2,output,right,"MII, control"
+80,RXD7_3,output,right,"MII, control"
+79,CRS7,bidirectional,right,"MII, control"
+69,COL7,bidirectional,right,"MII, control"
+101,SCL/MDC,input,right,"MII, control"
+98,SDI/SDA/MDIO,bidirectional,right,"MII, control"
+97,SDO,tri_state,right,"MII, control"
+100,SCS_N,input,right,"MII, control"
+127,ISET,passive,right,"MII, control"
+90,NC,no_connect,right,"MII, control"
+108,NC,no_connect,right,"MII, control"
+61,VDDIO,power_in,top,Power
+77,VDDIO,power_in,top,Power
+99,VDDIO,power_in,top,Power
+11,DVDDL,power_in,top,Power
+23,DVDDL,power_in,top,Power
+45,DVDDL,power_in,top,Power
+56,DVDDL,power_in,top,Power
+74,DVDDL,power_in,top,Power
+87,DVDDL,power_in,top,Power
+104,DVDDL,power_in,top,Power
+110,DVDDL,power_in,top,Power
+3,AVDDL,power_in,top,Power
+14,AVDDL,power_in,top,Power
+19,AVDDL,power_in,top,Power
+30,AVDDL,power_in,top,Power
+36,AVDDL,power_in,top,Power
+41,AVDDL,power_in,top,Power
+114,AVDDL,power_in,top,Power
+119,AVDDL,power_in,top,Power
+124,AVDDL,power_in,top,Power
+10,AVDDH,power_in,top,Power
+22,AVDDH,power_in,top,Power
+33,AVDDH,power_in,top,Power
+44,AVDDH,power_in,top,Power
+111,AVDDH,power_in,top,Power
+122,AVDDH,power_in,top,Power
+128,AVDDH,power_in,top,Power
+46,GND,power_in,bottom,Power
+47,GND,power_in,bottom,Power
+84,GND,power_in,bottom,Power
+107,GND,power_in,bottom,Power
+109,GND,power_in,bottom,Power
+123,GND,power_in,bottom,Power
+129,GND,power_in,bottom,Power

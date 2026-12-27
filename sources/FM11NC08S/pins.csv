@@ -1,0 +1,23 @@
+name,FM11NC08S
+reference,U
+footprint,Package_DFN_QFN:DFN-10-1EP_3x3mm_P0.5mm_EP1.65x2.38mm
+footprint_filter,DFN*1EP*3x3mm*P0.5mm*
+datasheet,https://datasheet.lcsc.com/datasheet/pdf/263e9041cf9d4c98ac0da526be753719.pdf
+description,"NFC channel chip, ISO/IEC 14443 A tag with SPI interface, 8kbit EEPROM, energy harvesting, DFN-10"
+keywords,rf NFC tag ISO14443 SPI EEPROM 13.56MHz
+,,,,
+Pin,Name,Type,Side
+1,VCC,power_in,left
+2,VOUT,power_out,left
+,,space,left
+3,IN1,passive,left
+4,IN2,passive,left
+,,space,left
+5,GND,power_in,left
+10,IRQ_N,open_collector,right
+9,MISO,output,right
+8,MOSI,input,right
+7,SCLK,input,right
+6,SSN,input,right
+,,space,right
+11,EP,passive,right

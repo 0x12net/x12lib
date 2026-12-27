@@ -1,0 +1,36 @@
+type = "connector"
+status = "checked"
+symbol = "Connector:Screw_Terminal_01x06"
+footprint = "x12lib:TerminalBlock_Ningbo-Kangnex_WJ25C-B-7.62-06P_1x06_P7.62mm"
+mpn = ["WJ25C-B-7.62-06P-13-00A"]
+lcsc = ["C14864"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/3fb56a8816c38edc3a3d590eb0430ee8.pdf"
+used_for = "body, pins and holes (p. 1). It gives no pad size: 3 mm is our choice"
+revision = "A, 2024-03-10"
+accessed = 2026-12-26
+sha256 = "919f7de02ebe9e7001a3e681f7a2773105aabf5eaba0e4c3ad4842d3a4f589b1"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C14864"
+used_for = "3D model, three broken screws replaced by model.py; second source for the holes"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "first version of the footprint"
+
+[[doubt]]
+risk = "choice"
+what = "the datasheet gives no pad size: 3 mm is ours"
+check = "compare with a sample before the first order"
+
+[files]
+"x12lib.pretty/TerminalBlock_Ningbo-Kangnex_WJ25C-B-7.62-06P_1x06_P7.62mm.kicad_mod" = "92e22e9fe1668d47655b33804091ad796f4daada9609f981c5a7c4bd7529626f"
+"x12lib.3dshapes/TerminalBlock_Ningbo-Kangnex_WJ25C-B-7.62-06P_1x06_P7.62mm.step" = "1b17dae19656c4a1fdb2aa64947f650eb32723d9591ce575a605bd4572c02d5b"

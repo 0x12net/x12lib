@@ -1,0 +1,41 @@
+type = "interface"
+status = "checked"
+symbol = "x12lib:SNxxLVDSx3x"
+footprint = "Package_SO:TSSOP-56_6.1x14mm_P0.5mm"
+mpn = ["SN75LVDS83BDGGR", "SN65LVDS93ADGGR"]
+lcsc = ["C35164", "C131728"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.ti.com/lit/ds/symlink/sn75lvds83b.pdf"
+used_for = "description, package DGG0056A (p. 38): it matches the official footprint"
+revision = "SN75LVDS83B, SLLS846C, 2014-08"
+accessed = 2026-12-26
+sha256 = "09ed76de19a6dfb7eaef57ca8e6b8c3ae4cbd96f2a9fc838f4f37b4934a7c6c0"
+
+[[source]]
+kind = "datasheet"
+url = "https://www.ti.com/lit/ds/symlink/sn65lvds93a.pdf"
+used_for = "pins (p. 4 and 5)"
+revision = "SN65LVDS93A, SLLS992B, 2015-03"
+accessed = 2026-12-26
+sha256 = "e0ac10d1b4acebc1f4d850e38bd2f4cd07bcede4437121a35594584e108555a8"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C131728, C35164"
+used_for = "second source for the pins, compared pin by pin with a script"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "grouping of the pins; the symbol is generated again from the datasheet tables"
+
+[[expected]]
+rule = "S4.3"
+reason = "stacks of supply and ground pins: hidden pins, the first one visible"
+[files]
+"x12lib.kicad_symdir/SNxxLVDSx3x.kicad_sym" = "f733dea1cac8f0f0c6b3bf876b1c3117510c290e5b6343c852c979f4221a71ec"

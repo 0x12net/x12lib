@@ -1,0 +1,32 @@
+type = "transceiver"
+status = "checked"
+symbol = "x12lib:CA-IS3086WX"
+footprint = "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+mpn = ["CA-IS3086WX", "CA-IS3080WX"]
+lcsc = ["C5456739"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/5e2e11d2b81c52703002095e97f938b6.pdf?productCode=C5456739"
+used_for = "pins (p. 4), package SOIC16-WB"
+revision = "1.10"
+accessed = 2026-12-26
+sha256 = "68f4dc7f373d7f75b017cd1303e4633f91facd520f12d5da58d4789e629266b6"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-symbols"
+note = "official symbol ADM2484E"
+used_for = "graphics; pins by the datasheet"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of pins with one name on one net"
+[files]
+"x12lib.kicad_symdir/CA-IS3086WX.kicad_sym" = "aa760c483f6ab2824bc85c9440785dd05173b22930d6edd6fb548e65c28d9a34"

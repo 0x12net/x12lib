@@ -1,0 +1,16 @@
+Converter_DCDC_TRACO_TSRN1-xxxxSM_SMD:
+  description: "DCDC-Converter, TRACO, TSRN 1-xxxxSM, 1A, non-isolated, 15.2x9.3x7.6mm, SMD"
+  datasheet: "https://www.tracopower.com/sites/default/files/products/datasheets/tsrn1sm_datasheet.pdf#page=4"
+  tags: "converter DCDC TRACO TSRN non-isolated step-down POL SMD"
+  smd_tht: smd
+  courtyard: 0.25
+  at: [-4.65, 7.6]
+  size: [9.3, 15.2]
+  pins: [
+    ["smd", "1", -5.95, 5.08, 1.5, 1.5],
+    ["smd", "5", -5.95, -5.08, 1.5, 1.5],
+    ["smd", "6", 5.95, -5.08, 1.5, 1.5],
+    ["smd", "7", 5.95, -2.54, 1.5, 1.5],
+    ["smd", "9", 5.95, 2.54, 1.5, 1.5],
+    ["smd", "10", 5.95, 5.08, 1.5, 1.5]
+  ]

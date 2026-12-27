@@ -1,0 +1,29 @@
+# The 3D model is an envelope: core, winding and holder are drawn freely inside the maximum dimensions.
+type = "inductor"
+status = "checked"
+symbol = "Device:L_Coupled_Small_1423"
+footprint = "x12lib:L_CommonMode_TDK_B82726S2163"
+mpn = ["B82726S2163N030", "B82726S2163N002"]
+
+[[source]]
+kind = "datasheet"
+url = "https://static.chipdip.ru/lib/314/DOC005314047.pdf"
+used_for = "body, pins, winding connections (p. 3); also the source of the 3D model (model.py)"
+revision = "2012-07"
+accessed = 2026-12-26
+sha256 = "f9f0cc8cbf36f9a7afca22901b853209ee382c27f254b1e808fd941e7c561e5f"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "which part; its 3D model is 15 MB and was replaced"
+
+[[doubt]]
+risk = "model"
+what = "an envelope: core, winding and holder are drawn freely inside the maximum dimensions"
+check = "none needed for the clearance"
+
+[files]
+"x12lib.pretty/L_CommonMode_TDK_B82726S2163.kicad_mod" = "7dd39626d1b462a92810cc6b51ad78705f1cd78388f92f6d159a2b1485b92325"
+"x12lib.3dshapes/L_CommonMode_TDK_B82726S2163.step" = "35f9e525ab410126935a4d5f5eea3181f94167c9abc3d2ffe4019f866a8bc365"

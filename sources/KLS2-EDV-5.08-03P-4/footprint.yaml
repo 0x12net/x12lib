@@ -1,0 +1,13 @@
+KLS_KLS2-EDV-5.08-03P_1x03_P5.08mm_Vertical:
+  description: "KLS KLS2-EDV-5.08 PCB header for pluggable terminal blocks, 3 pins, 5.08mm pitch, vertical, THT, hole 1.7mm"
+  datasheet: "https://static.chipdip.ru/lib/507/DOC001507240.pdf"
+  tags: "connector terminal block header pluggable KLS KLS2-EDV 5.08mm vertical"
+  smd_tht: tht
+  courtyard: 0.5
+  at: [-7.620, 4.000]
+  size: [15.24, 8.00]
+  pins: [
+    ["thtr", "1", -5.080, -0.250, 3.0, 0, 1.7],
+    ["tht", "2", 0.000, -0.250, 3.0, 0, 1.7],
+    ["tht", "3", 5.080, -0.250, 3.0, 0, 1.7]
+  ]

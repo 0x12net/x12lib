@@ -1,6 +1,6 @@
-# No symbol of its own: a generic two-pin connector fits.
 type = "connector"
 status = "checked"
+symbol = "Connector_Generic:Conn_01x02"
 footprint = "x12lib:Wurth_691322310002_1x02_P3.81mm_Horizontal"
 mpn = ["691322310002"]
 
@@ -22,6 +22,12 @@ used_for = "footprint, its origin moved from pin 1 to the body centre; 3D model"
 kind = "model"
 note = "Wurth Elektronik STEP 691322310002.stp"
 used_for = "3D model, turned and moved to pin 1; the footprint adds the offset to the body centre"
+
+[[doubt]]
+risk = "choice"
+what = "the datasheet gives no pad size: 2.0 x 3.6 mm is ours"
+check = "compare with a sample before the first order"
+
 [files]
-"x12lib.pretty/Wurth_691322310002_1x02_P3.81mm_Horizontal.kicad_mod" = "fe17f5133a3ef5f8b469e034fea38d7c027782b4147c20498c2b1e6e606e36e8"
+"x12lib.pretty/Wurth_691322310002_1x02_P3.81mm_Horizontal.kicad_mod" = "5e0ae764c33bef4c14863008af8986353bf65586cd76170b065f6b2f8966fb9c"
 "x12lib.3dshapes/Wurth_691322310002_1x02_P3.81mm_Horizontal.step" = "def62daccbadf4dbe2bcc0f53c1926d3ef62f30e9818c0ba0d6f9f2c2cb9140d"

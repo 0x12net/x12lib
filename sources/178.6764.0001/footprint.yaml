@@ -1,0 +1,14 @@
+Fuseholder_Blade_Mini_Littelfuse_FL1_178.6764.0001:
+  description: "Littelfuse FL1 PCB fuse holder for MINI blade fuses, 178.6764.0001, 30 A"
+  datasheet: "https://www.mouser.com/datasheet/2/240/Littelfuse-Fuseholder-MINI-FL1-PCB-Mount-1317214.pdf"
+  tags: "fuse holder blade MINI ATM Littelfuse FL1 THT"
+  smd_tht: tht
+  courtyard: 0.5
+  automatic_pin1_mark: false
+  at: [-7.1, 3.725]
+  size: [14.2, 7.45]
+  pins: [
+    ["tht", "1", -4, 0.925, 2.5, 2.5, 1.5],
+    ["tht", "2", 4, 0.925, 2.5, 2.5, 1.5],
+    ["npth", "", 0, 0.125, 2.7, 0, 2.7]
+  ]

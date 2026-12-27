@@ -1,0 +1,27 @@
+name,OLED_0.91in_128x32
+reference,DS
+footprint,x12lib:OLED_0.91in_128x32_FPC-14_P0.62mm
+footprint_filter,OLED*0.91in*128x32*FPC?14*
+datasheet,https://www.winstar.com.tw/uploads/files/c594deb7d7746375c14ca187463091d6.pdf
+description,"OLED panel 0.91in 128x32, SSD1306, I2C, 14 pin FPC, WEO012832F, UG-2832HSWEG02 and compatible"
+keywords,display OLED SSD1306 I2C 128x32 0.91 WEO012832F UG-2832HSWEG02
+,,,,
+Pin,Name,Type,Side
+10,SCL,input,left
+11,SDA,bidirectional,left
+9,~{RES},input,left
+,,space,left
+3,C1P,passive,left
+4,C1N,passive,left
+,,space,left
+1,C2P,passive,left
+2,C2N,passive,left
+8,VDD,power_in,right
+5,VBAT,power_in,right
+14,VCC,power_in,right
+,,space,right
+13,VCOMH,passive,right
+12,IREF,passive,right
+6,VBREF,passive,right
+,,space,right
+7,VSS,power_in,right

@@ -1,0 +1,22 @@
+type = "filter"
+status = "checked"
+symbol = "x12lib:NUF20xxXV6"
+footprint = "Package_TO_SOT_SMD:SOT-563"
+mpn = ["NUF2042XV6T1G", "NUF2030XV6T1G"]
+lcsc = ["C90707"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.onsemi.com/pdf/datasheet/nuf2030xv6-d.pdf"
+used_for = "pins (p. 1), package SOT-563"
+revision = "Rev. 2, 2005-07"
+accessed = 2026-12-26
+sha256 = "37c245f40d6219bc95ae3e03279591599c6677e98dbd60aee84ee418342e354a"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+[files]
+"x12lib.kicad_symdir/NUF20xxXV6.kicad_sym" = "099a9aabbbbad12430677c451cd39c9286cf141b94012e07349d00d2a7a5a123"

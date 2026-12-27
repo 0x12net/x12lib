@@ -1,0 +1,40 @@
+# The metal standoffs of the terminals touch the board beside the holes (note 6 of the drawing): no exposed copper of other nets there.
+type = "connector"
+status = "generated"
+symbol = "Connector_Generic:Conn_02x02_Top_Bottom"
+footprint = "x12lib:Molex_Mini-Fit_BMI_42385-04xx_2x02_P4.20mm_Vertical"
+mpn = ["15-24-7043", "42385-04B2"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/423/42385/015247043_sd.pdf"
+used_for = "body, holes, circuit 1 (p. 1). It gives no pad size: 2.7 x 3.3 mm as on the official Mini-Fit Jr footprints"
+revision = "X5, 2016-07-19"
+accessed = 2026-12-26
+sha256 = "09b3f3468e591a8d63bcd363d5ab5f8b9de10e7257fc1be315e38cda6b0ed056"
+
+[[source]]
+kind = "model"
+url = "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/3dcadmodels/152/1524/015247043_stp.zip"
+used_for = "3D model, raised by 2.43 mm to the board surface"
+accessed = 2026-12-26
+sha256 = "ecf86e14a33007226b6d3b35d34f824a5fbdbcca2ab9768138f652afca71cfbf"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "numbers of circuits 2 to 4"
+
+[[doubt]]
+risk = "function"
+what = "numbers of circuits 2 to 4: the drawing marks only circuit 1; they follow the other Mini-Fit parts (1, 2 in one row, 3, 4 in the other)"
+check = "read the numbers on a sample or on the mating receptacle"
+
+[[doubt]]
+risk = "choice"
+what = "the drawing gives no pad size: 2.7 x 3.3 mm as on the official Mini-Fit Jr footprints"
+check = "compare with a sample before the first order"
+[files]
+"x12lib.pretty/Molex_Mini-Fit_BMI_42385-04xx_2x02_P4.20mm_Vertical.kicad_mod" = "fd39c4b5070057d57fb59b8e8041219fd6676afe9fae524be53284f4d07f9922"
+"x12lib.3dshapes/Molex_Mini-Fit_BMI_42385-04xx_2x02_P4.20mm_Vertical.step" = "1be059af33151fe61df2da2a41c5b845767d2a6f5b4014f922b2872f9b8127a0"

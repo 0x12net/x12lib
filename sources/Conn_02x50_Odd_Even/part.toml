@@ -1,0 +1,28 @@
+# Generic symbol. Fits for example Connector_Hirose_DF40:Hirose_DF40C-100DS-0.4V_2x50_P0.4mm.
+type = "connector"
+status = "checked"
+symbol = "x12lib:Conn_02x50_Odd_Even"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-symbols"
+note = "Connector_Generic:Conn_02x40_Odd_Even"
+used_for = "style and layout of the symbol; the official series ends at 02x40"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "contents of the symbol"
+accessed = 2026-12-26
+
+[[expected]]
+rule = "S3.1"
+reason = "warning only: layout of the official Connector_Generic symbols, pins on the 100 mil grid"
+
+[[expected]]
+rule = "S5.1"
+reason = "generic symbol: no default footprint"
+[files]
+"x12lib.kicad_symdir/Conn_02x50_Odd_Even.kicad_sym" = "fd4af490a3eb15a65d8f0ecb845cda81774def3d8be10ef28fe6e2bade63d02f"

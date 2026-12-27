@@ -1,0 +1,30 @@
+type = "connector"
+status = "checked"
+symbol = "Connector:Micro_SD_Card_Det1"
+footprint = "x12lib:microSD_HC_XKB_XKTF-015-x"
+mpn = ["XKTF-015-N", "XKTF-015-G"]
+lcsc = ["C381082", "C1121874"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/86856c43854706f3a389f5c797822ea4.pdf"
+used_for = "land pattern, body, pins (p. 1). Cd = pad 9, G = SH"
+revision = "A0"
+accessed = 2026-12-26
+sha256 = "6683439c8bc4807d5bfc0beddb0eae8d0f0366fef0f27fecc10f6193d15c5712"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C381082"
+used_for = "3D model; second source for the land pattern (it has 1.2 mm holes, the drawing 1.0 mm)"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "first version of the footprint"
+[files]
+"x12lib.pretty/microSD_HC_XKB_XKTF-015-x.kicad_mod" = "3d07a5c6fefaceeb32ada7e5f61f3ffd80db0fd8d4c90f7008590ae7849bb5d9"
+"x12lib.3dshapes/microSD_HC_XKB_XKTF-015-x.step" = "95cf44294da8b509f15fa9df9711891a869dd2e136b612d4c419d29f0447476d"

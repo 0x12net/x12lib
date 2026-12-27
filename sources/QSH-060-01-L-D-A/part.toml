@@ -1,0 +1,39 @@
+# Mates with QTH-060-01-L-D-A. No symbol: the pinout belongs to the connector standard of the board; pads 121 to 128 are the ground plane,
+# numbered as in QTH-060.
+type = "connector"
+status = "checked"
+footprint = "x12lib:Samtec_QSH-060-01-x-D-A_2x60_P0.5mm_Vertical"
+mpn = ["QSH-060-01-L-D-A", "QSH-060-01-L-D-A-K-TR", "QSH-060-01-F-D-A"]
+lcsc = ["C5199901", "C3640830"]
+
+[[source]]
+kind = "drawing"
+url = "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6129/qsh-xxx-01-x-d-xx-footprint.pdf"
+used_for = "land pattern and body (sheet 1)"
+revision = "M, 2020-06-02"
+accessed = 2026-12-26
+sha256 = "a2527b2574184254dd059d63c053980949e60a910b87eca43bb506edb794eea2"
+
+[[source]]
+kind = "datasheet"
+url = "https://suddendocs.samtec.com/prints/qsh-xxx-01-x-d-xxx-mkt.pdf"
+used_for = "height of the body"
+accessed = 2026-12-26
+sha256 = "4cd1cdbc98d288be91482a6041a74601bdad1349c53076376a7701dae0f543d7"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C5199901"
+used_for = "second source for the land pattern and for the numbers of the ground pads"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model (Samtec STEP) and numbers of the ground pads"
+accessed = 2026-12-26
+[files]
+"x12lib.pretty/Samtec_QSH-060-01-x-D-A_2x60_P0.5mm_Vertical.kicad_mod" = "438baf2eedbd6f04cd32c9e2022ea1be330e55ab599b287f9b96a8ea4c779ab4"
+"x12lib.3dshapes/Samtec_QSH-060-01-x-D-A_2x60_P0.5mm_Vertical.step" = "bbc08a33713acb18b3b5e446eb142d9efb1999221000adef8b61168a9e6ad53a"

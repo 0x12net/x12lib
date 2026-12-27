@@ -31,6 +31,7 @@ Edit symbols and footprints right in KiCad; nothing has to be marked. The checke
 
 ```sh
 python3 tools/check.py                # check the library (Python 3.11+)
+python3 tools/check.py --doubts       # what is not confirmed about the parts; add a part name for one
 python3 tools/check.py --seal <part>  # accept the edit: write the new sums into the passport
 ```
 

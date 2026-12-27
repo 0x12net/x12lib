@@ -1,0 +1,14 @@
+Transformer_Zeming_ZMPT107-1:
+  description: "Current-type voltage transformer, Qingxian Zeming Langxi ZMPT107-1, 19x10x18.2mm, THT"
+  datasheet: "https://datasheet.lcsc.com/datasheet/pdf/55738d9bd8b1cd14c1b14cc02242e620.pdf#page=3"
+  tags: "transformer voltage sensing ZMPT Zeming THT"
+  smd_tht: tht
+  courtyard: 0.25
+  at: [-9.5, 5]
+  size: [19, 10]
+  pins: [
+    ["thtr", "1", -8.15, 3.6, 2.2, 0, 1.2],
+    ["tht", "2", -8.15, -3.6, 2.2, 0, 1.2],
+    ["tht", "3", 8.15, 3.6, 2.2, 0, 1.2],
+    ["tht", "4", 8.15, -3.6, 2.2, 0, 1.2]
+  ]

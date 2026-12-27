@@ -1,0 +1,21 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "optocoupler"
+status = "generated"
+footprint = "x12lib:SOIC-4_4.55x3.7mm_P2.54mm"
+copied_from = "Package_SO:SOIC-4_4.55x3.7mm_P2.54mm"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Package_SO; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, SOIC-4_4.55x3.7mm_P2.54mm.step"
+used_for = "3D model, placed by the pads"
+[files]
+"x12lib.pretty/SOIC-4_4.55x3.7mm_P2.54mm.kicad_mod" = "dcda50740b03302f752077147155a8179a8669a6179474b4c371203fbb855a54"
+"x12lib.3dshapes/SOIC-4_4.55x3.7mm_P2.54mm.step" = "5c26fb71b58dabe4271a5a128ec0544cb741a7339b4e87ba318333a1282bb52b"

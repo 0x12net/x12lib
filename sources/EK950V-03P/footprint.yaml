@@ -1,0 +1,13 @@
+TerminalBlock_Dinkle_EK950V-03P_1x03_P9.52mm_Horizontal:
+  description: "Terminal block Dinkle EK950V-03P, 3 pins, pitch 9.52mm, size 28.56x12.5mm, drill diameter 1.5mm, pad diameter 3mm"
+  datasheet: "https://datasheet.lcsc.com/datasheet/pdf/e09c6130ddb336ed0f915d6129743598.pdf"
+  tags: "connector terminal block Dinkle EK950V-03P pitch 9.52mm THT"
+  smd_tht: tht
+  courtyard: 0.5
+  at: [-14.28, 6.25]
+  size: [28.56, 12.5]
+  pins: [
+    ["thtr", "1", -9.52, 1.65, 3, 0, 1.5],
+    ["tht", "2", 0, 1.65, 3, 0, 1.5],
+    ["tht", "3", 9.52, 1.65, 3, 0, 1.5]
+  ]

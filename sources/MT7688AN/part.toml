@@ -1,0 +1,55 @@
+# The datasheet gives no land pattern: outer pads go 0.2 mm beyond the body, the gap between the rows is 0.2 mm.
+# Pin names are those of the DDR2 mode, the DDR1 names are alternates of the pins (DDR1_...).
+type = "mcu"
+status = "checked"
+symbol = "x12lib:MT7688AN"
+footprint = "x12lib:MediaTek_DR-QFN-156-1EP_12x12mm_P0.5mm_EP5.8x5.8mm"
+mpn = ["MT7688AN"]
+
+[[source]]
+kind = "datasheet"
+url = "https://w.electrodragon.com/w/images/1/17/MT7688_Datasheet_v1_4.pdf"
+used_for = "pins (p. 14 to 18), package DR-QFN156 (p. 43 to 46), leads and heights of the 3D model"
+revision = "v1.4, 2016"
+accessed = 2026-12-26
+sha256 = "eb468c700cdc09f1b00c9360193a98cf930bdb0cf293bb0ae0211f5063084b4f"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C9900000027"
+used_for = "second source for the pins and the pads, compared pin by pin with a script"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "grouping of the pins; the symbol is generated again from the datasheet tables"
+
+[[source]]
+kind = "model"
+note = "own CadQuery model (model.py)"
+used_for = "3D model"
+
+[[expected]]
+rule = "S4.3"
+reason = "stacks of supply and ground pins: hidden pins, the first one visible"
+
+[[expected]]
+rule = "F6.3"
+reason = "the exposed pad has its paste in separate unnumbered pads"
+
+[[expected]]
+rule = "S4.4"
+reason = "VOUT_FB is the feedback input of the buck converter, not an output"
+
+[[doubt]]
+risk = "choice"
+what = "the datasheet gives no land pattern: outer pads go 0.2 mm beyond the body, the gap between the rows is 0.2 mm"
+check = "compare with the vendor's reference board"
+
+[files]
+"x12lib.kicad_symdir/MT7688AN.kicad_sym" = "53254e4502c43d63d97bcc538056b335e5f015fe90f592a2d74501a28bdd4a47"
+"x12lib.pretty/MediaTek_DR-QFN-156-1EP_12x12mm_P0.5mm_EP5.8x5.8mm.kicad_mod" = "8d231e3cb981506e1952364fba0d1a0a564009ccd138c520babbc7af77604589"
+"x12lib.3dshapes/MediaTek_DR-QFN-156-1EP_12x12mm_P0.5mm_EP5.8x5.8mm.step" = "8742330c0e035fdabe47f3836049a084c74395db0b884267eeb22a0be6be1444"

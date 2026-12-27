@@ -1,0 +1,16 @@
+WR-MCX_Wuerth_60612102111406_Vertical:
+  description: "WR-MCX PCB SMT jack, vertical, 50 Ohm, 6 GHz"
+  datasheet: "https://www.we-online.com/components/products/datasheet/60612102111406.pdf"
+  tags: "connector MCX coaxial jack female 50Ohm vertical SMD"
+  smd_tht: smd
+  courtyard: 0.5
+  automatic_pin1_mark: false
+  at: [-3.0, 3.0]
+  size: [6.0, 6.0]
+  pins: [
+    ["smd", "1", 0, 0, 1.7, 1.7],
+    ["smd", "2", -2.5, 2.5, 2.0, 2.0],
+    ["smd", "2", 2.5, 2.5, 2.0, 2.0],
+    ["smd", "2", -2.5, -2.5, 2.0, 2.0],
+    ["smd", "2", 2.5, -2.5, 2.0, 2.0]
+  ]

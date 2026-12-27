@@ -144,6 +144,31 @@ class Check(unittest.TestCase):
         self.swap(self.sym, '(symbol "P1" ', '(symbol "P1" (extends "GONE") ')
         self.assertError("extends GONE")
 
+    def test_line_endings_are_no_edit(self):
+        step = self.root / "x12lib.3dshapes/F1.step"
+        step.write_bytes(b"A\nB\n")
+        unix = check.sha(step)
+        step.write_bytes(b"A\r\nB\r\n")
+        self.assertEqual(check.sha(step), unix)
+
+    DOUBT = '[[doubt]]\nrisk = "fit"\nwhat = "hole"\ncheck = "measure"\n[files]'
+
+    def test_doubts_listed_by_part_symbol_and_footprint(self):
+        self.swap(self.part, "[files]", self.DOUBT)
+        self.assertEqual(self.run_check().errors, [])
+        for names in ([], ["P1"], ["x12lib:P1"], ["F1"]):
+            out = "\n".join(self.lib().doubts(names))
+            self.assertIn("P1: hole", out)
+            self.assertIn("1 doubts in 1 of 1 parts", out)
+
+    def test_doubt_incomplete(self):
+        self.swap(self.part, "[files]", self.DOUBT.replace('"fit"', '"maybe"').replace('check = "measure"\n', ""))
+        self.assertEqual(len(self.run_check().errors), 2)
+
+    def test_generated_without_doubt_is_reported(self):
+        self.swap(self.part, '"checked"', '"generated"')
+        self.assertIn("without a [[doubt]]: P1", "\n".join(self.lib().doubts([])))
+
 
 if __name__ == "__main__":
     unittest.main()

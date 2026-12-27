@@ -1,0 +1,22 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "connector"
+status = "generated"
+symbol = "Connector:USB_B_Micro"
+footprint = "x12lib:USB_Micro-B_Molex-105133-0001"
+copied_from = "Connector_USB:USB_Micro-B_Molex-105133-0001"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Connector_USB; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, micro_usb_vetical.step"
+used_for = "3D model, placed by the pads"
+[files]
+"x12lib.pretty/USB_Micro-B_Molex-105133-0001.kicad_mod" = "ed3e2895b3f8c9e247909f7d98ee5a46ce325b7e6d5c62743290f0061202f1b4"
+"x12lib.3dshapes/USB_Micro-B_Molex-105133-0001.step" = "75f7983af42a1f213f50d9877189ca80f6c326b4a955a8e7c5f86aa7a4bd2828"

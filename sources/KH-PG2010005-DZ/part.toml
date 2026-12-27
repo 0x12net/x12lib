@@ -1,0 +1,28 @@
+type = "connector"
+status = "checked"
+symbol = "Connector:Conn_01x01_Pin"
+footprint = "x12lib:Kinghelm_KH-PG2010005-DZ_D2.0mm_H10.0mm"
+mpn = ["KH-PG2010005-DZ"]
+# the drawing has no land pattern: the pad is the 2.0 mm base + 0.2 mm around
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/a8d1287c1483aaf7ceba5a1c3a14e1b8.pdf"
+used_for = "dimensions (p. 1)"
+accessed = 2026-12-26
+sha256 = "afc252c43c647839d18a25b6fd0d2fab09d4bacba70e69d06c78bc06b90b8c71"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model, raised by 10 mm; pad size"
+
+[[doubt]]
+risk = "choice"
+what = "the drawing has no land pattern: the pad is the 2.0 mm base + 0.2 mm around"
+check = "compare with a sample before the first order"
+
+[files]
+"x12lib.pretty/Kinghelm_KH-PG2010005-DZ_D2.0mm_H10.0mm.kicad_mod" = "25dc868280532fb5fb3c1ba68aa325acd4cc7bfff737cad1444ca82571e7e279"
+"x12lib.3dshapes/Kinghelm_KH-PG2010005-DZ_D2.0mm_H10.0mm.step" = "19501989cc46007f749d08165a55272febc90c89a362f1f2a48975efd8add942"

@@ -1,0 +1,38 @@
+# Paste apertures are larger than the pads (0.89 mm on 0.64 mm): stencil of the drawing.
+# Other body heights have the same land pattern, but not this 3D model.
+type = "connector"
+status = "checked"
+symbol = "x12lib:Conn_08x50_Row_Letter_First"
+footprint = "x12lib:Samtec_SEAF-50-05.0-x-08-x-A_8x50_P1.27mm_Vertical"
+mpn = ["SEAF-50-05.0-S-08-2-A-K-TR", "SEAF-50-05.0-S-08-1-A-K-TR"]
+lcsc = ["C3641977"]
+
+[[source]]
+kind = "drawing"
+url = "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6129/seaf-xx-xx.x-xx-xx-x-a-xx-footprint.pdf"
+used_for = "land pattern, body and pin numbers (sheet 1), stencil (sheet 2)"
+revision = "X, 2021-05-16"
+accessed = 2026-12-26
+sha256 = "1dcbd2bac14b41d4ef5002232d8a0458776193070ca64c5cc66f23e007f2d431"
+
+[[source]]
+kind = "datasheet"
+url = "https://suddendocs.samtec.com/prints/seaf-xx-xx.x-xx-xx-x-a-xx-k-xr-mkt.pdf"
+used_for = "height of the body"
+accessed = 2026-12-26
+sha256 = "c56f63c516be779301d2c97fc599acf2313ba0aeaa1fe959b040a99b329dcda6"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model (Samtec STEP, made smaller by model.py) and the layout of the symbol"
+accessed = 2026-12-26
+
+[[expected]]
+rule = "S3.1"
+reason = "warning only: layout of the official Connector_Generic symbols, pins on the 100 mil grid"
+[files]
+"x12lib.kicad_symdir/Conn_08x50_Row_Letter_First.kicad_sym" = "cc8d6fcd4b929d46e532a1b450e5f9d397b3dba6181dd205e5775b24e62530da"
+"x12lib.pretty/Samtec_SEAF-50-05.0-x-08-x-A_8x50_P1.27mm_Vertical.kicad_mod" = "621ffd3cd0c37aa2688e7047356e97f4584c57ffe4a4191feaae83f17a00ec4c"
+"x12lib.3dshapes/Samtec_SEAF-50-05.0-x-08-x-A_8x50_P1.27mm_Vertical.step" = "bb3b6ba578d32d8ccf5cdca696d8f11be3a621276e87462998c8975c26ff5a97"

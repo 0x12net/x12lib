@@ -1,0 +1,24 @@
+type = "connector"
+status = "checked"
+symbol = "Connector_Generic_MountingPin:Conn_01x10_MountingPin"
+footprint = "x12lib:Jushuo_AFC07-S10Exx-00_1x10-1MP_P0.50mm_Horizontal"
+mpn = ["AFC07-S10ECC-00", "AFC07-S10ECA-00"]
+lcsc = ["C262235"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/e6db9dca17f20fc619a0f13e17b23bd3.pdf"
+used_for = "body, land pattern and contact 1. Only the versions with upper contacts (E). The courtyard covers the open latch"
+revision = "A, 2011-09-16"
+accessed = 2026-12-26
+sha256 = "a7a65a0c612e851f5fab4d8baca795c50d9d4097a89ce8587ebf902b867c8c5e"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C262235"
+used_for = "3D model; second source for the land pattern"
+accessed = 2026-12-26
+[files]
+"x12lib.pretty/Jushuo_AFC07-S10Exx-00_1x10-1MP_P0.50mm_Horizontal.kicad_mod" = "334181b287e299704220b3e1c3fe7cf06df6d9aa68d790dd16685e89fcb47139"
+"x12lib.3dshapes/Jushuo_AFC07-S10Exx-00_1x10-1MP_P0.50mm_Horizontal.step" = "505761d34e95a8316014c6d35eba8d9b05de8206d26c586e6f06a329eea40272"

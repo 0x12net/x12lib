@@ -1,0 +1,16 @@
+TerminalBlock_Ningbo-Kangnex_WJ25C-B-7.62-06P_1x06_P7.62mm:
+  description: "Barrier terminal block Ningbo Kangnex WJ25C-B-7.62-06P, 6 pins, pitch 7.62mm, size 47.2x13.5mm, drill diameter 1.6mm, pad diameter 3mm"
+  datasheet: "https://datasheet.lcsc.com/datasheet/pdf/3fb56a8816c38edc3a3d590eb0430ee8.pdf"
+  tags: "connector barrier terminal block Kangnex WJ25C-B pitch 7.62mm THT"
+  smd_tht: tht
+  courtyard: 0.5
+  at: [-23.61, 6.75]
+  size: [47.22, 13.5]
+  pins: [
+    ["thtr", "1", -19.05, -0.2, 3, 0, 1.6],
+    ["tht", "2", -11.43, -0.2, 3, 0, 1.6],
+    ["tht", "3", -3.81, -0.2, 3, 0, 1.6],
+    ["tht", "4", 3.81, -0.2, 3, 0, 1.6],
+    ["tht", "5", 11.43, -0.2, 3, 0, 1.6],
+    ["tht", "6", 19.05, -0.2, 3, 0, 1.6]
+  ]

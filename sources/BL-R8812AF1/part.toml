@@ -1,0 +1,42 @@
+type = "module"
+status = "generated"
+symbol = "x12lib:BL-R8812AF1"
+footprint = "x12lib:LB-LINK_BL-R8812AF1"
+mpn = ["BL-R8812AF1"]
+
+[[source]]
+kind = "photo"
+url = "https://docs.openipc.org/use-cases/fpv/net-cards/rtl8812au/"
+used_for = "pins 1 to 6; pad pitch, width and position scaled off the bottom view, agree with the footprint within 0.1 mm; bare ground pad on the underside"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "symbol pins, footprint, 3D model"
+
+[[source]]
+kind = "datasheet"
+url = "https://fcc.report/FCC-ID/2AL6K-R8812AF1/4028148.pdf"
+note = "not opened: the site asks for a browser check"
+used_for = "link only; to be compared: pins 7 to 12, pads, height"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of supply and ground pins"
+
+[[doubt]]
+risk = "function"
+what = "names of pins 7 to 12 come from the old library, no document confirms them"
+check = "open the FCC exhibit in a browser (link in the sources) or ask the vendor"
+
+[[doubt]]
+risk = "fit"
+what = "pads and height are scaled off a picture (within 0.1 mm), not dimensioned"
+check = "the same FCC exhibit, or measure a module"
+
+[files]
+"x12lib.kicad_symdir/BL-R8812AF1.kicad_sym" = "7f08abbe1469642f14f7c062f438096ea10376fc322e18edb38cb1fe34ae255b"
+"x12lib.pretty/LB-LINK_BL-R8812AF1.kicad_mod" = "1081821867987bca7878a9bf06e2c34d4c54a727516b3a460372ad021da3e051"
+"x12lib.3dshapes/LB-LINK_BL-R8812AF1.step" = "1bbfcf8b39c7939e985bbfafcc1b3e2fc34389db7e38dbfe279d8f3598f44846"

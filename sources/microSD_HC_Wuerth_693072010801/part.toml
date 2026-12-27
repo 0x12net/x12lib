@@ -1,0 +1,30 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "connector"
+status = "generated"
+symbol = "Connector:Micro_SD_Card"
+footprint = "x12lib:microSD_HC_Wuerth_693072010801"
+copied_from = "Connector_Card:microSD_HC_Wuerth_693072010801"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Connector_Card; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, microSD_HC_Wuerth_693072010801.stp"
+used_for = "3D model, placed by the pads"
+
+[[expected]]
+rule = "F6.3"
+reason = "as in the official footprint"
+
+[[expected]]
+rule = "F9.1"
+reason = "as in the official footprint"
+[files]
+"x12lib.pretty/microSD_HC_Wuerth_693072010801.kicad_mod" = "6e964a547fafb9c827bc890001f0e5ee27ec091c077a474852254d09c4bbc7a2"
+"x12lib.3dshapes/microSD_HC_Wuerth_693072010801.step" = "d687b3ee966f32aabd2d2922490afe560df63aee063b5224714d0cd4cd6d3170"

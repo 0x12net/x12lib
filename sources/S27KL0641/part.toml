@@ -1,0 +1,50 @@
+# CK# is used on the 1.8 V parts only; PSC and PSC# on the parts with DCARS only. Else these balls are RFU.
+type = "memory"
+status = "checked"
+symbol = "x12lib:S27Kx0641"
+footprint = "x12lib:BGA-24_6x8mm_Layout5x5_P1.0mm"
+copied_from = "Package_BGA:BGA-24_6x8mm_Layout5x5_P1.0mm"
+mpn = ["S27KL0641", "S27KS0641", "S70KL1281", "S70KS1281"]
+lcsc = ["C1349568", "C1348892"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.farnell.com/datasheets/2280498.pdf"
+used_for = "balls (p. 44, with DCARS p. 47), package VAA024 (p. 45): it matches the official footprint"
+revision = "001-97964 Rev. *I"
+accessed = 2026-12-26
+sha256 = "501d31d3a2f463b9182322874a4762178f14ff987ddcecc468f5f7df56a822e5"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C1349568"
+used_for = "second source for the pins, compared pin by pin with a script"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "grouping of the pins; the symbol is generated again from the datasheet tables"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Package_BGA; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, T-PBGA-24_6.0x8.0mm_Layout5x5_P1.0mm.step"
+used_for = "3D model, placed by the pads"
+
+[[expected]]
+rule = "S4.3"
+reason = "stacks of supply and ground pins: hidden pins, the first one visible"
+[files]
+"x12lib.kicad_symdir/S27Kx0641.kicad_sym" = "4322d29b743487df57b4cc098417135d6191db7d6eb434bd2e285355797cca9d"
+"x12lib.pretty/BGA-24_6x8mm_Layout5x5_P1.0mm.kicad_mod" = "46fe2bd7c3429e74eef49be4c968f1388276013ea365ca58d485d015008db7d9"
+"x12lib.3dshapes/BGA-24_6x8mm_Layout5x5_P1.0mm.step" = "8b8e2cfb09a1f93f9c4bc5ef827ef3d6bad278196cbede9e59bc05e949a97387"

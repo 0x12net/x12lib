@@ -1,0 +1,30 @@
+# The symbol fits ALT3232M too (same circuit), which needs its own footprint.
+type = "transformer"
+status = "checked"
+symbol = "x12lib:ALTxxxxM"
+footprint = "x12lib:Transformer_TDK_ALT4532M"
+mpn = ["ALT4532M-171-T001", "ALT4532M-201-T001"]
+
+[[source]]
+kind = "datasheet"
+url = "https://product.tdk.com/en/system/files/dam/doc/product/transformer/transformer/lan/catalog/trans_alt_en.pdf"
+used_for = "body, land pattern, circuit diagram (p. 3), turn ratio (p. 1)"
+revision = "2023-09-05"
+accessed = 2026-12-26
+sha256 = "0d3bd04e4567530b656bdeb93b80572c370bdd2e0877d669b29934032baf9f11"
+
+[[source]]
+kind = "model"
+url = "https://product.tdk.com/system/files/dam/doc/product/transformer/transformer/lan/3doutline_step/alt4532m-201.step"
+used_for = "3D model of ALT4532M-201, 2.9 mm high at most; ALT4532M-171 is 2.2 mm"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "which part"
+[files]
+"x12lib.kicad_symdir/ALTxxxxM.kicad_sym" = "e7f6539b7deadaaeffdbfa23a41aa5ad38923541b5f5fc7f548704b21831cad3"
+"x12lib.pretty/Transformer_TDK_ALT4532M.kicad_mod" = "d3a87bc61da28023b8262d22a0920cec6055771e0ce4e216bcce7d360c87bdb7"
+"x12lib.3dshapes/Transformer_TDK_ALT4532M.step" = "9430f7cb23db8af1f0eb369cec66d1f799368dcccb20f493a1cb53fa364fcbbf"

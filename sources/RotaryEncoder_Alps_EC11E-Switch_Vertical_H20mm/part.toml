@@ -1,0 +1,30 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "switch"
+status = "generated"
+symbol = "Device:RotaryEncoder_Switch"
+footprint = "x12lib:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm"
+copied_from = "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Rotary_Encoder; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, EC11-THT-20F-green.step"
+used_for = "3D model, placed by the pads"
+
+[[expected]]
+rule = "F5.2"
+reason = "as in the official footprint"
+
+[[expected]]
+rule = "F7.3"
+reason = "as in the official footprint"
+[files]
+"x12lib.pretty/RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm.kicad_mod" = "74f46c258e715290c78750c8c1b7f831ad4b3fa7c99157671fe2b36b8e3502f2"
+"x12lib.3dshapes/RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm.step" = "f31d07343dae44c05bfaaaf6aad2284abca4dabb8fa18d8d1c50280f05b90484"

@@ -1,0 +1,22 @@
+type = "mechanical"
+status = "checked"
+symbol = "Connector:TestPoint_Small"
+footprint = "x12lib:TestPoint_Keystone_5016_Compact"
+mpn = ["5016"]
+
+[[source]]
+kind = "drawing"
+url = "https://www.keyelco.com/product-pdf.cfm?p=1354"
+used_for = "body, mounting pad (p. 1)"
+revision = "D, 2014-03-18"
+accessed = 2026-12-26
+sha256 = "a9ea22ae73d478f291fe90981345bec2c596e0c263f71bd0c99f8fcc5ac8dba4"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model"
+[files]
+"x12lib.pretty/TestPoint_Keystone_5016_Compact.kicad_mod" = "7bca11b6ff591a898afb33c30b9b3794e0740ff7d4db8f8157dcc414ca1c7304"
+"x12lib.3dshapes/TestPoint_Keystone_5016_Compact.step" = "061e7ec0834522fdcb9f18c83aed5a4d136acc3e5593a32d6ed7b53e52a3d9cf"

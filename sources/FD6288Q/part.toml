@@ -1,0 +1,22 @@
+type = "driver"
+status = "checked"
+symbol = "x12lib:FD6288Q"
+footprint = "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm"
+mpn = ["FD6288Q"]
+lcsc = ["C328453"]
+
+[[source]]
+kind = "datasheet"
+url = "https://static.qingshow.net/fortiortech/file/1597746029372.pdf"
+used_for = "pins (figure on p. 6), package QFN24 (p. 16)"
+revision = "REV_1.3"
+accessed = 2026-12-26
+sha256 = "6f7c3537b2d5a47f1baf997416da6f1dc0d7d35b679e42fa85056a12c5c35f64"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+[files]
+"x12lib.kicad_symdir/FD6288Q.kicad_sym" = "7bbe700f2d284b236ff7f199a4ac7b5281815486c6d9c60b1997f46c3bd8cf55"

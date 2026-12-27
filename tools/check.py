@@ -4,6 +4,7 @@
   check.py                            # whole library; exit 1 on errors
   check.py --klc <kicad-library-tools> --official <dir of official *.pretty>   # + KLC, + pins against official FPs
   check.py --official-models <3dmodels dir>   # + the official footprints that symbols use have a model file
+  check.py --doubts [PART ...]        # what is not confirmed about the parts, from their passports
   check.py --seal <part>              # record the files' sums in the passport (new part, accepted manual edit)
 """
 import argparse
@@ -26,7 +27,12 @@ STATUSES = ("generated", "checked", "proven")
 SOURCES = ("datasheet", "drawing", "pinout", "library", "model", "photo", "sample", "other")
 FIELDS = {"Reference", "Value", "Footprint", "Datasheet", "Description"}
 EXPECTED = {"F9.3": "model path outside the official library", "F7.2": "origin at the body centre, THT too",
+            "S4.2": "supply and ground may stand on the sides",
             "S3.3": "outline width 0 (KiCad default) is accepted"}
+RISKS = {"function": "the part may not work: pins, polarity, view",
+         "fit": "the part may not fit or solder: holes, pads, body",
+         "choice": "a value the datasheet lacks, chosen by us with a margin",
+         "model": "the 3D model only"}
 NAME = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_.+-]*$")
 TOKEN = re.compile(r'(\()|(\))|"((?:[^"\\]|\\.)*)"|([^\s()"]+)')
 
@@ -58,9 +64,8 @@ def walk(node, name):
 
 
 def sha(path):
-    # text files: line endings must not count as an edit
-    data = path.read_bytes()
-    return hashlib.sha256(data if path.suffix == ".step" else data.replace(b"\r\n", b"\n")).hexdigest()
+    # line endings must not count as an edit: git stores every text file, STEP too, with LF
+    return hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
 
 
 def natural(s):
@@ -134,6 +139,11 @@ class Library:
                     self.err(w, f"source {i}: needs url or note")
                 if not s.get("used_for"):
                     self.err(w, f"source {i}: used_for is empty")
+            for i, d in enumerate(part.get("doubt", []), 1):
+                if d.get("risk") not in RISKS:
+                    self.err(w, f"doubt {i}: risk must be one of {', '.join(RISKS)}")
+                if not d.get("what") or not d.get("check"):
+                    self.err(w, f"doubt {i}: needs what (not confirmed) and check (how to settle it)")
             if not part.get("symbol") and not part.get("footprint"):
                 self.err(w, "neither symbol nor footprint")
             for key, d in (("symbol", self.syms), ("footprint", self.fps)):
@@ -292,6 +302,35 @@ class Library:
             if bad:
                 self.err(path.name, f"KLC {', '.join(sorted(bad))}\n" + r.stdout.rstrip())
 
+    def doubts(self, names):
+        """Lines of the report: the [[doubt]] entries by risk, then the parts nobody compared with a source."""
+        parts = {} if names else self.parts
+        for n in names:  # a part, or a symbol or footprint as a project names it
+            item = n if ":" in n else f"{LIB}:{n}"
+            found = {k: p for k, p in self.parts.items() if k == n or item in (p.get("symbol"), p.get("footprint"))}
+            if not found:
+                sys.exit(f"{n}: no part, symbol or footprint of that name")
+            parts.update(found)
+        out, total = [], 0
+        for risk, meaning in RISKS.items():
+            found = [(n, d) for n, p in parts.items() for d in p.get("doubt", []) if d.get("risk") == risk]
+            total += len(found)
+            if found:
+                out.append(f"{risk.upper()} ({len(found)}): {meaning}")
+                for n, d in found:
+                    out += [f"  {n}: {d.get('what')}", f"      check: {d.get('check')}"]
+                out.append("")
+        bare = [n for n, p in parts.items() if p.get("status") == "generated" and not p.get("doubt")]
+        copies = [n for n in bare if parts[n].get("copied_from")]
+        other = [n for n in bare if n not in copies]
+        if copies:
+            out.append(f"NOT COMPARED ({len(copies)}): copies of official footprints, the model was compared with the "
+                       "footprint only" + (": " + ", ".join(copies) if names else ""))
+        if other:
+            out.append(f"NOT COMPARED ({len(other)}), status generated without a [[doubt]]: {', '.join(other)}")
+        out.append(f"{total} doubts in {sum(bool(p.get('doubt')) for p in parts.values())} of {len(parts)} parts")
+        return out
+
     def seal(self, name):
         path = self.root / "sources" / name / "part.toml"
         if name not in self.parts:
@@ -315,10 +354,14 @@ def main():
     ap.add_argument("--official", type=Path, help="directory with the official *.pretty libraries")
     ap.add_argument("--official-models", type=Path, help="directory with the official 3D models (*.3dshapes)")
     ap.add_argument("--seal", metavar="PART", help="write the sums of the part's files into its passport")
+    ap.add_argument("--doubts", metavar="PART", nargs="*", help="list what is not confirmed, by risk; PART: passport, symbol or footprint name; none: all")
     ap.add_argument("--root", type=Path, default=ROOT, help=argparse.SUPPRESS)
     a = ap.parse_args()
     lib = Library(a.root.resolve(), a.official, a.official_models)
     lib.load()
+    if a.doubts is not None:
+        print("\n".join([f"ERROR: {e}" for e in lib.errors] + lib.doubts(a.doubts)))
+        sys.exit(bool(lib.errors))
     if a.seal:
         lib.seal(a.seal)
         return

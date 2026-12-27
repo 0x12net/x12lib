@@ -1,0 +1,13 @@
+Fuseholder_Cylinder-5x20mm_FH-101C_P21.00mm_Horizontal_Closed:
+  description: "FH-101C fuse holder with cover for 5x20 mm cylinder fuses, 5 A, 250 V"
+  datasheet: "https://static.chipdip.ru/lib/273/DOC000273180.pdf"
+  tags: "fuse holder 5x20mm FH-101 FH-101C THT"
+  smd_tht: tht
+  courtyard: 0.5
+  automatic_pin1_mark: false
+  at: [-13.25, 4.9]
+  size: [26.5, 9.8]
+  pins: [
+    ["tht", "1", -10.5, 0, 2.9, 2.9, 1.8],
+    ["tht", "2", 10.5, 0, 2.9, 2.9, 1.8]
+  ]

@@ -1,0 +1,46 @@
+type = "display"
+status = "checked"
+symbol = "x12lib:OLED_0.91in_128x32"
+footprint = "x12lib:OLED_0.91in_128x32_FPC-14_P0.62mm"
+mpn = ["WEO012832F", "UG-2832HSWEG02"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.winstar.com.tw/uploads/files/c594deb7d7746375c14ca187463091d6.pdf"
+used_for = "pins, glass, FPC and contacts (p. 3)"
+accessed = 2026-12-26
+sha256 = "75bc36d20275f7a07a8714bb0290ed901e031d5fe612d1cbd6f7da63cdf9a3fe"
+
+[[source]]
+kind = "datasheet"
+url = "https://cdn-shop.adafruit.com/datasheets/UG-2832HSWEG02.pdf"
+used_for = "second source for the pins; pin 6 is VBREF here, not connected in WEO012832F (section 1.5)"
+revision = "SAS1-B026-B"
+accessed = 2026-12-26
+sha256 = "29a09b8bebb48b92c1a8840e153f495d149f871b1aedf5719e7a507e863e70e0"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "position of the lands under the folded FPC, 0.75 mm inside the glass edge"
+
+[[source]]
+kind = "other"
+note = "model.py"
+used_for = "3D model made with CadQuery; the fold of the FPC is assumed"
+
+[[doubt]]
+risk = "fit"
+what = "the place of the lands under the folded FPC, 0.75 mm inside the glass edge, is that of the old library"
+check = "fold a sample over a 1:1 print"
+
+[[doubt]]
+risk = "model"
+what = "the fold of the FPC is assumed"
+check = "measure a sample if the height matters"
+
+[files]
+"x12lib.kicad_symdir/OLED_0.91in_128x32.kicad_sym" = "aa73500e38ded331939b1df285f329d8cf21cfa6b166723f72658f2630fbfe07"
+"x12lib.pretty/OLED_0.91in_128x32_FPC-14_P0.62mm.kicad_mod" = "8ca64cf43a85baf33ad3de3686398d5df6f6525221e89fa3259ebb0a7c47c13d"
+"x12lib.3dshapes/OLED_0.91in_128x32_FPC-14_P0.62mm.step" = "8ab63327ed37e5f73d68f53671ccb66b16ecacff9c5308f2701d3cba5bdc856d"

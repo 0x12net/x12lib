@@ -1,0 +1,43 @@
+type = "sensor"
+status = "checked"
+symbol = "x12lib:ADIS1647x"
+footprint = "x12lib:BGA-44_11x15mm_Layout8x10_P1.27mm"
+mpn = ["ADIS16470AMLZ", "ADIS16475-1BMLZ", "ADIS16475-2BMLZ", "ADIS16475-3BMLZ"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.analog.com/media/en/technical-documentation/data-sheets/ADIS16475.pdf"
+used_for = "package ML-44-1 (p. 37), land pattern (p. 32), pins (p. 8 and 9); also the source of the 3D model (model.py)"
+revision = "Rev. D"
+accessed = 2026-12-26
+sha256 = "784f80772ebcbcec41aaa73003f9d339345d4a90806c45cceacfe0204411d825"
+
+[[source]]
+kind = "datasheet"
+url = "https://www.analog.com/media/en/technical-documentation/data-sheets/ADIS16470.pdf"
+used_for = "same pins and land pattern (p. 8, 9 and 31)"
+revision = "Rev. C"
+accessed = 2026-12-26
+sha256 = "9dfd66104949ab8a8ec69612d2adde25ee9a8d1293e3331db0bffafa22d93523"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "pin numbers for the comparison"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of supply pins, hidden pins by choice"
+
+[[expected]]
+rule = "S4.5"
+reason = "depopulated positions of the 8x10 grid"
+
+[[expected]]
+rule = "F9.2"
+reason = "the datasheet asks for a mask opening of 0.73 mm on a 0.56 mm land"
+[files]
+"x12lib.kicad_symdir/ADIS1647x.kicad_sym" = "3f0d3c11fcae2933e138b82fa6b032415b44acbaa2807e41b70bfbd0d97aeb50"
+"x12lib.pretty/BGA-44_11x15mm_Layout8x10_P1.27mm.kicad_mod" = "4ad884841ae106b849f25e2b7db85f90b34a210c7e4af571f1f4556d4830619f"
+"x12lib.3dshapes/BGA-44_11x15mm_Layout8x10_P1.27mm.step" = "d79ee0191e0ba210c4324869baa04c05cae031cb8f68cf5e956292fefd53979d"

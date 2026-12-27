@@ -1,0 +1,29 @@
+type = "driver"
+status = "checked"
+symbol = "x12lib:HCPL-316J"
+footprint = "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+mpn = ["HCPL-316J-000E", "HCPL-316J-500E"]
+lcsc = ["C27553"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/89b98cca705c4946972e1aa9f17daf1b.pdf?productCode=C27553"
+used_for = "pins (p. 4), package SO-16"
+accessed = 2026-12-26
+sha256 = "6e2a357d95ab7ddcc2f57e07b26b452dc2809596963bc41b85e10c756dff2eec"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+
+[[expected]]
+rule = "S4.4"
+reason = "VOUT is a driver output, not a supply"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of pins with one name on one net"
+[files]
+"x12lib.kicad_symdir/HCPL-316J.kicad_sym" = "b78dbc4be2a9fe9b162c36a5dce34614429e336720e1491c3ed61a48a0fd1dc1"

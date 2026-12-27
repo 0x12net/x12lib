@@ -1,0 +1,25 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "switch"
+status = "generated"
+footprint = "x12lib:SW_SPDT_Shouhan_MSK12C02"
+copied_from = "Button_Switch_SMD:SW_SPDT_Shouhan_MSK12C02"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Button_Switch_SMD; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, Slide-SW_SPDT.step"
+used_for = "3D model, placed by the pads"
+
+[[expected]]
+rule = "F6.2"
+reason = "as in the official footprint"
+[files]
+"x12lib.pretty/SW_SPDT_Shouhan_MSK12C02.kicad_mod" = "0afb965ad1024d990e24861893c0f58e69d20c723999490f9a9def311b9fbea5"
+"x12lib.3dshapes/SW_SPDT_Shouhan_MSK12C02.step" = "8b0d6026d231b7e524d11c67e32bff8802c03995464b254ef53a9404bc6e729c"

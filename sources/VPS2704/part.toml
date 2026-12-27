@@ -1,0 +1,27 @@
+type = "bridge"
+status = "checked"
+symbol = "x12lib:VPS2704"
+footprint = "Package_TO_SOT_SMD:SOT-23-5"
+mpn = ["VPS2704"]
+lcsc = ["C7470586"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/14bf1f3e2ed9db4b11e1a3707a67cc0b.pdf"
+used_for = "pins (p. 2), package (p. 7); the DFN version VPS2704N has other pin numbers"
+revision = "2023-06"
+accessed = 2026-12-26
+sha256 = "a7d7b55674d3d8d0da7c3dfb12740d6677d81f9074b0b5c8d198f5546240ad06"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers and names; differences settled by the datasheet"
+accessed = 2026-12-26
+
+[[expected]]
+rule = "S4.3"
+reason = "the hidden pins of a stack are pads of the same net (repeated numbers in the datasheet pin table)"
+[files]
+"x12lib.kicad_symdir/VPS2704.kicad_sym" = "053d9d04c80c343ed98b1fe09c06c8da16bab8b962639b7db1fb4545df5187ba"

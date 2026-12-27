@@ -1,0 +1,36 @@
+type = "resistor"
+status = "checked"
+symbol = "Device:R_Small"
+footprint = "x12lib:R_Shunt_LRS1575_15.2x7.5mm"
+mpn = ["TLRS1575xxxxxxFTDG", "HoLRS1575-xxmR-1%"]
+# neither datasheet has a land pattern: the pads are those of the old library, 0.5 mm around the 4.2 mm feet
+
+[[source]]
+kind = "datasheet"
+url = "http://www.farnell.com/datasheets/1610597.pdf"
+used_for = "body, resistive strip (p. 2)"
+revision = "DS WR 03/2012"
+accessed = 2026-12-26
+sha256 = "906d6d687ab253cd5b6fe346b693b0535c33529602edb0bf514b93c9333d1626"
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/d95f5903e6d30728f97a68e366e14f1c.pdf"
+used_for = "foot length, height (p. 3)"
+accessed = 2026-12-26
+sha256 = "669992dd7a7024a7a76823314b5535f0d4e0d52e440b9a8379a2fe414dd6fd40"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "pads"
+
+[[doubt]]
+risk = "choice"
+what = "the datasheets have no land pattern: the pads are those of the old library, 0.5 mm around the 4.2 mm feet"
+check = "compare with a sample before the first order"
+
+[files]
+"x12lib.pretty/R_Shunt_LRS1575_15.2x7.5mm.kicad_mod" = "74054b01cc0b89ddc008848d7072f328ab5cc3365f21f168a397f25dbb7e3115"
+"x12lib.3dshapes/R_Shunt_LRS1575_15.2x7.5mm.step" = "c6d9fe33be0da6de6b665803dfe7a2075a344a124a330e21b648bea2e279b3ef"

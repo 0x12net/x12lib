@@ -1,0 +1,22 @@
+type = "sensor"
+status = "checked"
+symbol = "x12lib:ICM-45686"
+footprint = "Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y"
+mpn = ["ICM-45686"]
+lcsc = ["C22459454"]
+
+[[source]]
+kind = "datasheet"
+url = "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/9152/ICM-45686.pdf"
+used_for = "pins (p. 27-30), package (p. 52)"
+revision = "DS-000577 Rev. 1.0"
+accessed = 2026-12-26
+sha256 = "1fc7e54bcb03126e2094745a29440b97cd1ff8aff679f8a31e4ac121c415f274"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+[files]
+"x12lib.kicad_symdir/ICM-45686.kicad_sym" = "e764a889461eb0a6eb51c38772fd57d68618e11eeffc173745f244ba2acd2656"

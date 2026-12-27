@@ -1,0 +1,22 @@
+type = "resistor"
+status = "checked"
+symbol = "Device:R_Potentiometer_Trim"
+footprint = "x12lib:Potentiometer_Murata_PVM4A_Vertical"
+mpn = ["PVM4AxxxC01", "PVM4AxxxD01"]
+
+[[source]]
+kind = "datasheet"
+url = "https://docs.rs-online.com/ed6f/0900766b80c232ed.pdf"
+used_for = "body, pin numbers (p. 23), land pattern (p. 24)"
+revision = "R50E, 2008-08-26"
+accessed = 2026-12-26
+sha256 = "6d750a2ece46a5b5c035dc843a222d3362b54a21b52e3739e26f612c9e0fbed6"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model"
+[files]
+"x12lib.pretty/Potentiometer_Murata_PVM4A_Vertical.kicad_mod" = "989e90bd45d4ec66dd467c0a646057a8b3442fd2faf350639925b0e31bbbbb57"
+"x12lib.3dshapes/Potentiometer_Murata_PVM4A_Vertical.step" = "40b4826c3ac586592c6cd6b71e0bc8855d1b329f6684143a8879b7159426fee8"

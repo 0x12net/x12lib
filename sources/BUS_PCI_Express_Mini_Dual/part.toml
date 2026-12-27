@@ -1,0 +1,26 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "connector"
+status = "generated"
+symbol = "Connector:Bus_PCI_Express_Mini"
+footprint = "x12lib:BUS_PCI_Express_Mini_Dual"
+copied_from = "Connector_PCBEdge:BUS_PCI_Express_Mini_Dual"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Connector_PCBEdge; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, BUS_PCI_Express_Mini_con.step"
+used_for = "3D model, placed by the pads"
+
+[[expected]]
+rule = "F6.3"
+reason = "as in the official footprint"
+[files]
+"x12lib.pretty/BUS_PCI_Express_Mini_Dual.kicad_mod" = "76796ef8ad003d022e1348881613745ca93541a659b8407a623aff02ecaefe1f"
+"x12lib.3dshapes/BUS_PCI_Express_Mini_Dual.step" = "a3b6007781497c1fd8979bfb98261e6b1dacf0b15cd45a92e3e6427568d322f6"

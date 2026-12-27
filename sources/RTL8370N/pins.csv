@@ -1,0 +1,130 @@
+Pin,Name,Type,Side,Unit
+103,P0MDIAP,bidirectional,left,PHY ports
+104,P0MDIAN,bidirectional,left,PHY ports
+105,P0MDIBP,bidirectional,left,PHY ports
+106,P0MDIBN,bidirectional,left,PHY ports
+108,P0MDICP,bidirectional,left,PHY ports
+109,P0MDICN,bidirectional,left,PHY ports
+110,P0MDIDP,bidirectional,left,PHY ports
+111,P0MDIDN,bidirectional,left,PHY ports
+113,P1MDIAP,bidirectional,left,PHY ports
+114,P1MDIAN,bidirectional,left,PHY ports
+115,P1MDIBP,bidirectional,left,PHY ports
+116,P1MDIBN,bidirectional,left,PHY ports
+118,P1MDICP,bidirectional,left,PHY ports
+119,P1MDICN,bidirectional,left,PHY ports
+120,P1MDIDP,bidirectional,left,PHY ports
+121,P1MDIDN,bidirectional,left,PHY ports
+124,P2MDIAP,bidirectional,left,PHY ports
+125,P2MDIAN,bidirectional,left,PHY ports
+126,P2MDIBP,bidirectional,left,PHY ports
+127,P2MDIBN,bidirectional,left,PHY ports
+1,P2MDICP,bidirectional,left,PHY ports
+2,P2MDICN,bidirectional,left,PHY ports
+3,P2MDIDP,bidirectional,left,PHY ports
+4,P2MDIDN,bidirectional,left,PHY ports
+6,P3MDIAP,bidirectional,left,PHY ports
+7,P3MDIAN,bidirectional,left,PHY ports
+8,P3MDIBP,bidirectional,left,PHY ports
+9,P3MDIBN,bidirectional,left,PHY ports
+11,P3MDICP,bidirectional,left,PHY ports
+12,P3MDICN,bidirectional,left,PHY ports
+13,P3MDIDP,bidirectional,left,PHY ports
+14,P3MDIDN,bidirectional,left,PHY ports
+25,P4MDIAP,bidirectional,right,PHY ports
+26,P4MDIAN,bidirectional,right,PHY ports
+27,P4MDIBP,bidirectional,right,PHY ports
+28,P4MDIBN,bidirectional,right,PHY ports
+30,P4MDICP,bidirectional,right,PHY ports
+31,P4MDICN,bidirectional,right,PHY ports
+32,P4MDIDP,bidirectional,right,PHY ports
+33,P4MDIDN,bidirectional,right,PHY ports
+35,P5MDIAP,bidirectional,right,PHY ports
+36,P5MDIAN,bidirectional,right,PHY ports
+37,P5MDIBP,bidirectional,right,PHY ports
+38,P5MDIBN,bidirectional,right,PHY ports
+40,P5MDICP,bidirectional,right,PHY ports
+41,P5MDICN,bidirectional,right,PHY ports
+42,P5MDIDP,bidirectional,right,PHY ports
+43,P5MDIDN,bidirectional,right,PHY ports
+45,P6MDIAP,bidirectional,right,PHY ports
+46,P6MDIAN,bidirectional,right,PHY ports
+47,P6MDIBP,bidirectional,right,PHY ports
+48,P6MDIBN,bidirectional,right,PHY ports
+50,P6MDICP,bidirectional,right,PHY ports
+51,P6MDICN,bidirectional,right,PHY ports
+52,P6MDIDP,bidirectional,right,PHY ports
+53,P6MDIDN,bidirectional,right,PHY ports
+55,P7MDIAP,bidirectional,right,PHY ports
+56,P7MDIAN,bidirectional,right,PHY ports
+57,P7MDIBP,bidirectional,right,PHY ports
+58,P7MDIBN,bidirectional,right,PHY ports
+60,P7MDICP,bidirectional,right,PHY ports
+61,P7MDICN,bidirectional,right,PHY ports
+62,P7MDIDP,bidirectional,right,PHY ports
+63,P7MDIDN,bidirectional,right,PHY ports
+94,P0LED0;LED_CK;SLED_P4B;STRP_SMI_SEL_0,bidirectional,left,"LED, control"
+93,P0LED1;LED_DA;SLED_G2A,bidirectional,left,"LED, control"
+91,P0LED2;SLED_P0_4A;GPIO2;STRP_EN_PHY,bidirectional,left,"LED, control"
+89,P1LED0;SLED_P2_6A;STRP_MID29,bidirectional,left,"LED, control"
+90,P1LED1;SLED_P1_5A;STRP_EN_EEE,bidirectional,left,"LED, control"
+88,P1LED2;SLED_P3_7A;STRP_SMI_SEL_1,bidirectional,left,"LED, control"
+86,P2LED0;SLED_P0B;STRP_DISAUTOLOAD,bidirectional,left,"LED, control"
+87,P2LED1;SLED_G1B;GPIO4,bidirectional,left,"LED, control"
+85,P2LED2;SLED_P1B;STRP_DIS_8051,bidirectional,left,"LED, control"
+84,P3LED0;SLED_P2B;STRP_EN_FLASH,bidirectional,left,"LED, control"
+82,P3LED1;SLED_G1A;GPIO5,bidirectional,left,"LED, control"
+83,P3LED2;SLED_P3B;STRP_EN_PWRLIGHT,bidirectional,left,"LED, control"
+80,P4LED0;SLED_P6B;STRP_EEPROM_MOD,bidirectional,left,"LED, control"
+81,P4LED1;SLED_P5B;GPIO6,bidirectional,left,"LED, control"
+79,P4LED2;SLED_P7B;GPIO3,bidirectional,left,"LED, control"
+74,P5LED0,bidirectional,left,"LED, control"
+75,P5LED1,bidirectional,left,"LED, control"
+73,P5LED2;GPIO0,bidirectional,left,"LED, control"
+71,P6LED0;GPIO1,bidirectional,left,"LED, control"
+72,P6LED1;GPIO7,bidirectional,left,"LED, control"
+70,P6LED2;nSPI_F_CS,bidirectional,left,"LED, control"
+68,P7LED0;SPI_F_D0,bidirectional,left,"LED, control"
+69,P7LED1;SPI_F_D1,bidirectional,left,"LED, control"
+67,P7LED2;SPI_F_CLK,bidirectional,left,"LED, control"
+100,SCK/MMD_MDC,bidirectional,right,"LED, control"
+101,SDA/MMD_MDIO,bidirectional,right,"LED, control"
+99,~{RESET},input,right,"LED, control"
+98,XTALI,input,right,"LED, control"
+97,XTALO,output,right,"LED, control"
+17,MDIREF,passive,right,"LED, control"
+123,ATESTCK0,passive,right,"LED, control"
+65,GPIO8,bidirectional,right,"LED, control"
+66,GPIO9,bidirectional,right,"LED, control"
+77,DVDDIO,power_in,top,Power
+20,DVDDL,power_in,top,Power
+21,DVDDL,power_in,top,Power
+22,DVDDL,power_in,top,Power
+23,DVDDL,power_in,top,Power
+76,DVDDL,power_in,top,Power
+78,DVDDL,power_in,top,Power
+92,DVDDL,power_in,top,Power
+95,DVDDL,power_in,top,Power
+5,AVDDH,power_in,top,Power
+15,AVDDH,power_in,top,Power
+19,AVDDH,power_in,top,Power
+24,AVDDH,power_in,top,Power
+34,AVDDH,power_in,top,Power
+54,AVDDH,power_in,top,Power
+64,AVDDH,power_in,top,Power
+96,AVDDH,power_in,top,Power
+102,AVDDH,power_in,top,Power
+112,AVDDH,power_in,top,Power
+10,AVDDL,power_in,top,Power
+18,AVDDL,power_in,top,Power
+29,AVDDL,power_in,top,Power
+39,AVDDL,power_in,top,Power
+49,AVDDL,power_in,top,Power
+59,AVDDL,power_in,top,Power
+107,AVDDL,power_in,top,Power
+117,AVDDL,power_in,top,Power
+128,AVDDL,power_in,top,Power
+122,PLLVDDL0,power_in,top,Power
+44,PLLVDDL1,power_in,top,Power
+129,GND,power_in,bottom,Power
+16,AGND,power_in,bottom,Power

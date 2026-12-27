@@ -1,0 +1,47 @@
+# The official symbols of this pinout (ITQ24xxSA) hide pin 8 as NC; here it is CS, for an external capacitor.
+# The dual output VRAxxxxS-5W3 needs no own symbol: Converter_DCDC_Isolated:ITQ24xxS.
+type = "converter"
+status = "checked"
+symbol = "x12lib:VRBxxxxS-xWR3"
+footprint = "x12lib:Converter_DCDC_TRACO_TMR8-xxxxWI_THT"
+copied_from = "Converter_DCDC:Converter_DCDC_TRACO_TMR8-xxxxWI_THT"
+mpn = ["VRB0505S-5WR3", "VRB1205S-5WR3", "VRB2405S-5WR3"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/5c795d77c811d59f6f68336f60af0b35.pdf"
+used_for = "pin table, body 22.0x9.5x12.0 and hole positions compared with the official footprint (p. 5)"
+revision = "YLPTEC VRB_S-5WR3 and VRA_S-5W3"
+accessed = 2026-12-26
+sha256 = "3207d1070b7915015d1f3534b9ab73168ed053e7743f9f9699863320099d552a"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "symbol layout"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Converter_DCDC; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, SIP-8.stp"
+used_for = "3D model of a SIP-8 converter; 11 mm high, the VRB is 12 mm"
+
+[[expected]]
+rule = "S4.4"
+reason = "CS takes an external capacitor, it is no input"
+
+[[expected]]
+rule = "S4.5"
+reason = "the module has no pin 4"
+[files]
+"x12lib.kicad_symdir/VRBxxxxS-xWR3.kicad_sym" = "340b8bb0784749283d54cb2d4286fed6024008caf6e969921d094e488b299b65"
+"x12lib.pretty/Converter_DCDC_TRACO_TMR8-xxxxWI_THT.kicad_mod" = "60546e6235395f09b93c9be109638e422c2bafbc0f1107de509c140022ad716b"
+"x12lib.3dshapes/Converter_DCDC_TRACO_TMR8-xxxxWI_THT.step" = "5d96df78acf24bbdcdd98664edf83af8c437c9ea85123b411c68cc439d8e9a70"

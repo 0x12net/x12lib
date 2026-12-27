@@ -1,0 +1,21 @@
+type = "transceiver"
+status = "checked"
+symbol = "x12lib:MAX1348xE"
+footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+mpn = ["MAX13487EESA+", "MAX13488EESA+"]
+lcsc = ["C143342", "C18347"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.analog.com/media/en/technical-documentation/data-sheets/max13487e-max13488e.pdf"
+used_for = "pins (table Pin Description), package SOIC-8"
+accessed = 2026-12-26
+sha256 = "4c1d21276b48fa91d7a078b26007c2016dc3a0f170f28ca039be13410e823d23"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+[files]
+"x12lib.kicad_symdir/MAX1348xE.kicad_sym" = "f9a1ae622a0e8cb87b661cdfc0860b2013f5794bcd2bc9af36acd415807f338b"

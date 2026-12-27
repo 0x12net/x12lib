@@ -1,0 +1,12 @@
+R_Shunt_Bourns_CSS2H-3920_10052Metric:
+  description: "Bourns CSS2H-3920 metal strip shunt resistor, 3920 (10052 metric), 10.0x5.2 mm"
+  datasheet: "https://www.bourns.com/docs/product-datasheets/css2h-3920.pdf"
+  tags: "resistor shunt current sense 3920 Bourns CSS2H SMD"
+  smd_tht: smd
+  automatic_pin1_mark: false
+  at: [-5.0, 2.6]
+  size: [10.0, 5.2]
+  pins: [
+    ["smd", "1", -4.15, 0, 2.7, 6.2],
+    ["smd", "2", 4.15, 0, 2.7, 6.2]
+  ]

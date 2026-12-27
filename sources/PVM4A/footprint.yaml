@@ -1,0 +1,13 @@
+Potentiometer_Murata_PVM4A_Vertical:
+  description: "Murata PVM4A 4 mm SMD cermet trimmer potentiometer, single turn, top adjustment, IR reflow"
+  datasheet: "https://docs.rs-online.com/ed6f/0900766b80c232ed.pdf"
+  tags: "resistor potentiometer trimmer Murata PVM4A SMD"
+  smd_tht: smd
+  automatic_pin1_mark: false
+  at: [-2.0, 2.35]
+  size: [4.0, 4.7]
+  pins: [
+    ["smd", "1", -1.35, -2.6, 1.1, 1.2],
+    ["smd", "2", 0, 2.3, 1.7, 1.8],
+    ["smd", "3", 1.35, -2.6, 1.1, 1.2]
+  ]

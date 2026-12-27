@@ -1,6 +1,6 @@
-# No symbol of its own: Device:LED_RGBA fits (1 red, 2 green, 3 blue, 4 common anode).
 type = "led"
 status = "checked"
+symbol = "Device:LED_RGBA"    # 1 red, 2 green, 3 blue, 4 common anode
 footprint = "x12lib:LED_LiteOn_LTST-C19HE1WT"
 copied_from = "LED_SMD:LED_LiteOn_LTST-C19HE1WT"
 mpn = ["LTST-C19HE1WT"]

@@ -1,0 +1,17 @@
+E:
+  size_source: 'https://www.st.com/resource/en/datasheet/l7980.pdf'
+  device_type: 'HSOP'
+  body_size_x: 3.9
+  body_size_y: 4.9
+  overall_size_x: 5.8 .. 6.0 .. 6.2
+  lead_width: 0.31 .. 0.51
+  lead_len: 0.4 .. 1.27
+  pitch: 1.27
+  num_pins_x: 0
+  num_pins_y: 4
+  EP_size_x: 2.3
+  EP_size_y: 2.3
+  EP_num_paste_pads: [2, 2]
+  body_pcb_gap: 0.0 .. 0.1
+  overall_height: 1.7
+  lead_height: 0.17 .. 0.25

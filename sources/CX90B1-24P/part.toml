@@ -1,0 +1,32 @@
+# The L-shaped rear shell holes are drawn as two overlapping slots each; their inner end is 0.05 mm wider than in the drawing, for a 0.15 mm ring.
+type = "connector"
+status = "checked"
+symbol = "Connector:USB_C_Receptacle"
+footprint = "x12lib:USB_C_Receptacle_Hirose_CX90B1-24P"
+mpn = ["CX90B1-24P"]
+lcsc = ["C597821"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/923b6d695fa65e3ef4e3be03a4d1866e.pdf"
+used_for = "body, land pattern and contact numbers (p. 7)"
+revision = "2021-10-01"
+accessed = 2026-12-26
+sha256 = "fd31227d3170e830d69b87ab5ce7bea2ed49e24c5da9b79d909ac20c26497609"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C597821"
+used_for = "second source for the land pattern"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model"
+accessed = 2026-12-26
+[files]
+"x12lib.pretty/USB_C_Receptacle_Hirose_CX90B1-24P.kicad_mod" = "863af3416a236a947aa1701bc49a2a81c3da1e84ccc908b0b1c27ed327575109"
+"x12lib.3dshapes/USB_C_Receptacle_Hirose_CX90B1-24P.step" = "921116454241b1b29ed1618179e78e0b3f64a4b70c6b373b06617fc3f0116501"

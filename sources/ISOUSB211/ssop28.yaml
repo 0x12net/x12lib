@@ -1,0 +1,18 @@
+SSOP-28_7.5x10.3mm_P0.65mm:
+  size_source: 'https://www.ti.com/lit/ds/symlink/isousb211.pdf#page=39'
+  device_type: 'SSOP'
+  body_size_x: 7.4 .. 7.6
+  body_size_y: 10.1 .. 10.5
+  overall_size_x: 9.97 .. 10.63
+  lead_width: 0.29 .. 0.35
+  lead_len: 0.40 .. 1.27
+  pitch: 0.65
+  num_pins_x: 0
+  num_pins_y: 14
+  body_pcb_gap: 0.1 .. 0.3
+  overall_height: 2.65
+  lead_height: 0.204 .. 0.304
+  pad_to_pad_min_x_overwrite: 7.3
+  pad_to_pad_max_x_overwrite: 11.3
+  pad_size_y_overwrite: 0.45
+  compatible_mpns: ['DP0028A']

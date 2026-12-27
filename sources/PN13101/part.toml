@@ -1,0 +1,26 @@
+type = "inductor"
+status = "checked"
+symbol = "Device:L_Small"
+footprint = "x12lib:PNI_Sen-Z-f_PN13101"
+mpn = ["13101"]
+
+[[source]]
+kind = "datasheet"
+url = "https://pnicorp.com/wp-content/uploads/RM3100-Sensor-Suite-User-Manual-R07-1.pdf"
+used_for = "body, pads, paste and mask openings (p. 10 and 11)"
+revision = "1017252 R07, 2016-06"
+accessed = 2026-12-26
+sha256 = "910f33d3f275d37e98e44ee385dae548648e9d4bcb25b3979a9174939f8982f3"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model; pad 1 at the polarity mark"
+
+[[expected]]
+rule = "F6.3"
+reason = "paste openings are separate pads, smaller than the land, as the datasheet asks"
+[files]
+"x12lib.pretty/PNI_Sen-Z-f_PN13101.kicad_mod" = "17f8dbea6a6f4d89d1c2a62807f5d8b1e5799a813d568bee92738975821bfe3b"
+"x12lib.3dshapes/PNI_Sen-Z-f_PN13101.step" = "07fe57bfd375501c0216f1881ad282ae6bf9735497cee9a2c7b08b200d856ced"

@@ -1,0 +1,14 @@
+C:
+  size_source: 'http://www.thatcorp.com/datashts/THAT_626x_Datasheet.pdf'
+  device_type: 'QFN'
+  body_size_x: 7.0
+  body_size_y: 7.0
+  overall_height: 0.75
+  lead_width: 0.18 .. 0.3
+  lead_len: 0.3 .. 0.5
+  pitch: 0.5
+  num_pins_x: 12
+  num_pins_y: 12
+  EP_size_x: 5.45
+  EP_size_y: 5.45
+  EP_num_paste_pads: [2, 2]

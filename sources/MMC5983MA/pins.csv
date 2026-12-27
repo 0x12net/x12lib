@@ -1,0 +1,30 @@
+name,MMC5983MA
+reference,U
+footprint,Package_LGA:LGA-16_3x3mm_P0.5mm
+footprint_filter,LGA*3x3mm*P0.5mm*
+datasheet,https://www.memsic.com/Public/Uploads/uploadfile/files/20220119/MMC5983MADatasheetRevA.pdf
+description,"3-axis magnetic sensor, +/-8 Gauss, 18 bit, I2C/SPI, 2.8-3.6V, LGA-16"
+keywords,sensor magnetometer compass magnetic 3-axis I2C SPI
+,,,,
+Pin,Name,Type,Side
+2,VDD,power_in,left
+13,VDDIO,power_in,left
+,,space,left
+10,CAP,passive,left
+,,space,left
+,,space,left
+9,GND,power_in,left
+11,GND,power_in,left
+1,SCL/SPI_SCK,input,right
+16,SDA/SPI_SDI,bidirectional,right
+5,SPI_SDO,output,right
+4,~{SPI_CS},input,right
+,,space,right
+,,space,right
+15,INT,output,right
+3,NC,no_connect,bottom
+6,NC,no_connect,bottom
+7,NC,no_connect,bottom
+8,NC,no_connect,bottom
+12,NC,no_connect,bottom
+14,NC,no_connect,bottom

@@ -1,0 +1,28 @@
+name,RFX2401C
+reference,U
+footprint,Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm
+footprint_filter,QFN*1EP*3x3mm*P0.5mm*
+datasheet,https://www.skyworksinc.com/-/media/0CD3D8B5F6C74BF799F985E48EE2A072.pdf
+description,"2.4GHz front-end module, PA, LNA and TX/RX switch, Zigbee, ISM, 2.0-3.6V, QFN-16"
+keywords,rf front-end FEM PA LNA switch Zigbee Bluetooth 2.4GHz
+,,,,
+Pin,Name,Type,Side
+14,VDD,power_in,top
+16,VDD,power_in,top
+2,GND,power_in,bottom
+3,GND,power_in,bottom
+8,GND,power_in,bottom
+9,GND,power_in,bottom
+11,GND,power_in,bottom
+17,GND,power_in,bottom
+4,TXRX,passive,left
+,,space,left
+5,TXEN,input,left
+6,RXEN,input,left
+10,ANT,passive,right
+,,space,right
+1,N/C,free,right
+7,N/C,free,right
+12,N/C,free,right
+15,N/C,free,right
+13,DNC,no_connect,right

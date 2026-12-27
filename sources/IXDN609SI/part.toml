@@ -1,0 +1,26 @@
+type = "driver"
+status = "checked"
+symbol = "x12lib:IXDN609SI"
+footprint = "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm"
+mpn = ["IXDN609SI", "IXDN609SITR"]
+lcsc = ["C150426"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.littelfuse.com/assetdocs/IXD-609?assetguid=2E0352F3-1549-4FD2-9F7B-077F71DF5397"
+used_for = "pins (p. 3), package SI with exposed pad on GND (p. 11)"
+revision = "R10"
+accessed = 2026-12-26
+sha256 = "d1f79e73ff706e9aedd657694b7a6611b244e1ae3db15f151080894a8fb30a97"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of pins with one name on one net"
+[files]
+"x12lib.kicad_symdir/IXDN609SI.kicad_sym" = "e14e0002f3c157e6a854df550dccc8862f2d5a385de7c30b05aaa13874793666"

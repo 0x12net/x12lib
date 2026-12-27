@@ -1,0 +1,257 @@
+Pin,Name,Type,Side,Unit
+A2,PT4A,bidirectional,left,Bank 0
+B3,PT4B,bidirectional,left,Bank 0
+A3,PT6A,bidirectional,left,Bank 0
+A4,PT6B,bidirectional,left,Bank 0
+E4,PT9A,bidirectional,left,Bank 0
+D4,PT9B,bidirectional,left,Bank 0
+C4,PT11A,bidirectional,left,Bank 0
+B4,PT11B,bidirectional,left,Bank 0
+E5,PT13A,bidirectional,left,Bank 0
+D5,PT13B,bidirectional,left,Bank 0
+C5,PT15A,bidirectional,left,Bank 0
+B5,PT15B,bidirectional,left,Bank 0
+A5,PT18A,bidirectional,right,Bank 0
+A6,PT18B,bidirectional,right,Bank 0
+E6,PT20A,bidirectional,right,Bank 0
+D6,PT20B,bidirectional,right,Bank 0
+C6,PT22A,bidirectional,right,Bank 0
+B6,PT22B,bidirectional,right,Bank 0
+E7,PT24A/GR_PCLK0_1,bidirectional,right,Bank 0
+D7,PT24B/GR_PCLK0_0,bidirectional,right,Bank 0
+C7,PT27A/PCLKT0_1,bidirectional,right,Bank 0
+B7,PT27B/PCLKC0_1,bidirectional,right,Bank 0
+A7,PT29A/PCLKT0_0,bidirectional,right,Bank 0
+A8,PT29B/PCLKC0_0,bidirectional,right,Bank 0
+F6,VCCIO0,power_in,right,Bank 0
+F7,VCCIO0,power_in,right,Bank 0
+E8,PT33A/PCLKT1_1,bidirectional,left,Bank 1
+D8,PT33B/PCLKC1_1,bidirectional,left,Bank 1
+C8,PT35A/PCLKT1_0,bidirectional,left,Bank 1
+B8,PT35B/PCLKC1_0,bidirectional,left,Bank 1
+B9,PT38A/GR_PCLK1_0,bidirectional,left,Bank 1
+C9,PT38B/GR_PCLK1_1,bidirectional,left,Bank 1
+D9,PT40A,bidirectional,left,Bank 1
+E9,PT40B,bidirectional,left,Bank 1
+A9,PT42A,bidirectional,left,Bank 1
+A10,PT42B,bidirectional,left,Bank 1
+B10,PT44A,bidirectional,left,Bank 1
+C10,PT44B,bidirectional,left,Bank 1
+D10,PT47A,bidirectional,left,Bank 1
+E10,PT47B,bidirectional,left,Bank 1
+B11,PT49A,bidirectional,left,Bank 1
+C11,PT49B,bidirectional,left,Bank 1
+D11,PT51A,bidirectional,right,Bank 1
+E11,PT51B,bidirectional,right,Bank 1
+A11,PT53A,bidirectional,right,Bank 1
+A12,PT53B,bidirectional,right,Bank 1
+B12,PT56A,bidirectional,right,Bank 1
+C12,PT56B,bidirectional,right,Bank 1
+D12,PT58A,bidirectional,right,Bank 1
+E12,PT58B,bidirectional,right,Bank 1
+B13,PT60A,bidirectional,right,Bank 1
+C13,PT60B,bidirectional,right,Bank 1
+D13,PT62A,bidirectional,right,Bank 1
+E13,PT62B,bidirectional,right,Bank 1
+A13,PT65A,bidirectional,right,Bank 1
+A14,PT65B,bidirectional,right,Bank 1
+B14,PT67A,bidirectional,right,Bank 1
+A15,PT67B,bidirectional,right,Bank 1
+F10,VCCIO1,power_in,right,Bank 1
+F11,VCCIO1,power_in,right,Bank 1
+B16,PR2A/LVDS/RDQ8,bidirectional,left,Bank 2
+B15,PR2B/S0_IN/LVDS/RDQ8,bidirectional,left,Bank 2
+C14,PR2C/RDQ8,bidirectional,left,Bank 2
+D14,PR2D/RDQ8,bidirectional,left,Bank 2
+C16,PR5A/LVDS/RDQ8,bidirectional,left,Bank 2
+C15,PR5B/LVDS/RDQ8,bidirectional,left,Bank 2
+E14,PR5C/RDQ8,bidirectional,left,Bank 2
+F14,PR5D/RDQ8,bidirectional,left,Bank 2
+D16,PR8A/LVDS/RDQS8,bidirectional,left,Bank 2
+E15,PR8B/LVDS/RDQSN8,bidirectional,left,Bank 2
+F13,PR8C/RDQ8,bidirectional,left,Bank 2
+F12,PR8D/RDQ8,bidirectional,left,Bank 2
+G12,PR11A/LVDS/RDQ8,bidirectional,left,Bank 2
+G13,PR11B/LVDS/RDQ8,bidirectional,left,Bank 2
+F15,PR11C/RDQ8,bidirectional,left,Bank 2
+E16,PR11D/RDQ8,bidirectional,left,Bank 2
+F16,PR14A/LVDS/RDQ20,bidirectional,right,Bank 2
+G15,PR14B/LVDS/RDQ20,bidirectional,right,Bank 2
+G14,PR14C/VREF1_2/RDQ20,bidirectional,right,Bank 2
+H14,PR14D/RDQ20,bidirectional,right,Bank 2
+H12,PR17A/LVDS/RDQ20,bidirectional,right,Bank 2
+H13,PR17B/LVDS/RDQ20,bidirectional,right,Bank 2
+J13,PR17C/RDQ20,bidirectional,right,Bank 2
+J12,PR17D/RDQ20,bidirectional,right,Bank 2
+G16,PR20A/GR_PCLK2_1/LVDS/RDQS20,bidirectional,right,Bank 2
+H15,PR20B/LVDS/RDQSN20,bidirectional,right,Bank 2
+J14,PR20C/GR_PCLK2_0/RDQ20,bidirectional,right,Bank 2
+K14,PR20D/RDQ20,bidirectional,right,Bank 2
+J16,PR23A/PCLKT2_1/LVDS/RDQ20,bidirectional,right,Bank 2
+J15,PR23B/PCLKC2_1/LVDS/RDQ20,bidirectional,right,Bank 2
+K16,PR23C/PCLKT2_0/RDQ20,bidirectional,right,Bank 2
+K15,PR23D/PCLKC2_0/RDQ20,bidirectional,right,Bank 2
+H11,VCCIO2,power_in,right,Bank 2
+J11,VCCIO2,power_in,right,Bank 2
+L16,PR26A/PCLKT3_1/LVDS/RDQ32,bidirectional,left,Bank 3
+L15,PR26B/PCLKC3_1/LVDS/RDQ32,bidirectional,left,Bank 3
+M16,PR26C/PCLKT3_0/RDQ32,bidirectional,left,Bank 3
+M15,PR26D/PCLKC3_0/RDQ32,bidirectional,left,Bank 3
+K13,PR29A/GR_PCLK3_0/LVDS/RDQ32,bidirectional,left,Bank 3
+K12,PR29B/LVDS/RDQ32,bidirectional,left,Bank 3
+L13,PR29C/GR_PCLK3_1/RDQ32,bidirectional,left,Bank 3
+L12,PR29D/RDQ32,bidirectional,left,Bank 3
+N16,PR32A/LVDS/RDQS32,bidirectional,left,Bank 3
+P15,PR32B/LVDS/RDQSN32,bidirectional,left,Bank 3
+L14,PR32C/RDQ32,bidirectional,left,Bank 3
+M14,PR32D/RDQ32,bidirectional,left,Bank 3
+P16,PR35A/LVDS/RDQ32,bidirectional,left,Bank 3
+R16,PR35B/VREF1_3/LVDS/RDQ32,bidirectional,left,Bank 3
+M13,PR35C/RDQ32,bidirectional,left,Bank 3
+N14,PR35D/RDQ32,bidirectional,left,Bank 3
+N13,PR38A/LVDS/RDQ44,bidirectional,right,Bank 3
+P14,PR38B/LVDS/RDQ44,bidirectional,right,Bank 3
+R15,PR38C/RDQ44,bidirectional,right,Bank 3
+T15,PR38D/RDQ44,bidirectional,right,Bank 3
+P13,PR41A/LVDS/RDQ44,bidirectional,right,Bank 3
+R14,PR41B/LVDS/RDQ44,bidirectional,right,Bank 3
+R13,PR41C/RDQ44,bidirectional,right,Bank 3
+T14,PR41D/RDQ44,bidirectional,right,Bank 3
+R12,PR44A/LVDS/RDQS44,bidirectional,right,Bank 3
+T13,PR44B/LVDS/RDQSN44,bidirectional,right,Bank 3
+M12,PR44C/RDQ44,bidirectional,right,Bank 3
+N12,PR44D/RDQ44,bidirectional,right,Bank 3
+M11,PR47A/LVDS/RDQ44,bidirectional,right,Bank 3
+N11,PR47B/LVDS/RDQ44,bidirectional,right,Bank 3
+P11,PR47C/LRC_GPLL0T_IN/RDQ44,bidirectional,right,Bank 3
+P12,PR47D/LRC_GPLL0C_IN/RDQ44,bidirectional,right,Bank 3
+K11,VCCIO3,power_in,right,Bank 3
+L11,VCCIO3,power_in,right,Bank 3
+L1,PL26A/PCLKT6_1/LVDS/LDQ32,bidirectional,left,Bank 6
+L2,PL26B/PCLKC6_1/LVDS/LDQ32,bidirectional,left,Bank 6
+M1,PL26C/PCLKT6_0/LDQ32,bidirectional,left,Bank 6
+M2,PL26D/PCLKC6_0/LDQ32,bidirectional,left,Bank 6
+K4,PL29A/GR_PCLK6_0/LVDS/LDQ32,bidirectional,left,Bank 6
+K5,PL29B/LVDS/LDQ32,bidirectional,left,Bank 6
+L4,PL29C/GR_PCLK6_1/LDQ32,bidirectional,left,Bank 6
+L5,PL29D/LDQ32,bidirectional,left,Bank 6
+N1,PL32A/LVDS/LDQS32,bidirectional,left,Bank 6
+P2,PL32B/LVDS/LDQSN32,bidirectional,left,Bank 6
+L3,PL32C/LDQ32,bidirectional,left,Bank 6
+M3,PL32D/LDQ32,bidirectional,left,Bank 6
+P1,PL35A/LVDS/LDQ32,bidirectional,left,Bank 6
+R1,PL35B/VREF1_6/LVDS/LDQ32,bidirectional,left,Bank 6
+M4,PL35C/LDQ32,bidirectional,left,Bank 6
+N3,PL35D/LDQ32,bidirectional,left,Bank 6
+N4,PL38A/LVDS/LDQ44,bidirectional,right,Bank 6
+P3,PL38B/LVDS/LDQ44,bidirectional,right,Bank 6
+R2,PL38C/LDQ44,bidirectional,right,Bank 6
+T2,PL38D/LDQ44,bidirectional,right,Bank 6
+P4,PL41A/LVDS/LDQ44,bidirectional,right,Bank 6
+R3,PL41B/LVDS/LDQ44,bidirectional,right,Bank 6
+R4,PL41C/LDQ44,bidirectional,right,Bank 6
+T3,PL41D/LDQ44,bidirectional,right,Bank 6
+R5,PL44A/LVDS/LDQS44,bidirectional,right,Bank 6
+T4,PL44B/LVDS/LDQSN44,bidirectional,right,Bank 6
+M5,PL44C/LDQ44,bidirectional,right,Bank 6
+N5,PL44D/LDQ44,bidirectional,right,Bank 6
+M6,PL47A/LVDS/LDQ44,bidirectional,right,Bank 6
+N6,PL47B/LVDS/LDQ44,bidirectional,right,Bank 6
+P6,PL47C/LLC_GPLL0T_IN/LDQ44,bidirectional,right,Bank 6
+P5,PL47D/LLC_GPLL0C_IN/LDQ44,bidirectional,right,Bank 6
+J6,VCCIO6,power_in,right,Bank 6
+J7,VCCIO6,power_in,right,Bank 6
+B1,PL2A/LVDS/LDQ8,bidirectional,left,Bank 7
+B2,PL2B/LVDS/LDQ8,bidirectional,left,Bank 7
+C3,PL2C/LDQ8,bidirectional,left,Bank 7
+D3,PL2D/LDQ8,bidirectional,left,Bank 7
+C1,PL5A/LVDS/LDQ8,bidirectional,left,Bank 7
+C2,PL5B/LVDS/LDQ8,bidirectional,left,Bank 7
+E3,PL5C/LDQ8,bidirectional,left,Bank 7
+F3,PL5D/LDQ8,bidirectional,left,Bank 7
+D1,PL8A/LVDS/LDQS8,bidirectional,left,Bank 7
+E2,PL8B/LVDS/LDQSN8,bidirectional,left,Bank 7
+F4,PL8C/LDQ8,bidirectional,left,Bank 7
+F5,PL8D/LDQ8,bidirectional,left,Bank 7
+G5,PL11A/LVDS/LDQ8,bidirectional,left,Bank 7
+G4,PL11B/LVDS/LDQ8,bidirectional,left,Bank 7
+F2,PL11C/LDQ8,bidirectional,left,Bank 7
+E1,PL11D/LDQ8,bidirectional,left,Bank 7
+F1,PL14A/LVDS/LDQ20,bidirectional,right,Bank 7
+G2,PL14B/LVDS/LDQ20,bidirectional,right,Bank 7
+G3,PL14C/VREF1_7/LDQ20,bidirectional,right,Bank 7
+H3,PL14D/LDQ20,bidirectional,right,Bank 7
+H5,PL17A/LVDS/LDQ20,bidirectional,right,Bank 7
+H4,PL17B/LVDS/LDQ20,bidirectional,right,Bank 7
+J4,PL17C/LDQ20,bidirectional,right,Bank 7
+J5,PL17D/LDQ20,bidirectional,right,Bank 7
+G1,PL20A/GR_PCLK7_1/LVDS/LDQS20,bidirectional,right,Bank 7
+H2,PL20B/LVDS/LDQSN20,bidirectional,right,Bank 7
+J3,PL20C/GR_PCLK7_0/LDQ20,bidirectional,right,Bank 7
+K3,PL20D/LDQ20,bidirectional,right,Bank 7
+J1,PL23A/PCLKT7_1/LVDS/LDQ20,bidirectional,right,Bank 7
+J2,PL23B/PCLKC7_1/LVDS/LDQ20,bidirectional,right,Bank 7
+K1,PL23C/PCLKT7_0/LDQ20,bidirectional,right,Bank 7
+K2,PL23D/PCLKC7_0/LDQ20,bidirectional,right,Bank 7
+H6,VCCIO7,power_in,right,Bank 7
+H7,VCCIO7,power_in,right,Bank 7
+T6,PB4A/D7/IO7,bidirectional,left,"Bank 8, config"
+R6,PB4B/D6/IO6,bidirectional,left,"Bank 8, config"
+R7,PB6A/D5/MISO2/IO5,bidirectional,left,"Bank 8, config"
+P7,PB6B/D4/MOSI2/IO4,bidirectional,left,"Bank 8, config"
+N7,PB9A/D3/IO3,bidirectional,left,"Bank 8, config"
+M7,PB9B/D2/IO2,bidirectional,left,"Bank 8, config"
+T7,PB11A/D1/MISO/IO1,bidirectional,left,"Bank 8, config"
+T8,PB11B/D0/MOSI/IO0,bidirectional,left,"Bank 8, config"
+R8,PB13A/SN/CSN,bidirectional,left,"Bank 8, config"
+P8,PB13B/CS1N,bidirectional,left,"Bank 8, config"
+N8,PB15A/HOLDN/DI/BUSY/CSSPIN/CEN,bidirectional,left,"Bank 8, config"
+M8,PB15B/DOUT/CSON,bidirectional,left,"Bank 8, config"
+M9,PB18A/WRITEN,bidirectional,left,"Bank 8, config"
+N10,CFG_0,input,right,"Bank 8, config"
+P10,CFG_1,input,right,"Bank 8, config"
+R10,CFG_2,input,right,"Bank 8, config"
+R9,PROGRAMN,input,right,"Bank 8, config"
+T9,INITN,open_collector,right,"Bank 8, config"
+P9,DONE,open_collector,right,"Bank 8, config"
+N9,CCLK/MCLK/SCK,bidirectional,right,"Bank 8, config"
+T10,TCK,input,right,"Bank 8, config"
+T11,TMS,input,right,"Bank 8, config"
+R11,TDI,input,right,"Bank 8, config"
+M10,TDO,output,right,"Bank 8, config"
+L6,VCCIO8,power_in,right,"Bank 8, config"
+G6,VCC,power_in,top,Power
+G7,VCC,power_in,top,Power
+G9,VCC,power_in,top,Power
+L8,VCC,power_in,top,Power
+L9,VCC,power_in,top,Power
+L10,VCC,power_in,top,Power
+G11,VCCAUX,power_in,top,Power
+L7,VCCAUX,power_in,top,Power
+A1,GND,power_in,bottom,Power
+A16,GND,power_in,bottom,Power
+D2,GND,power_in,bottom,Power
+D15,GND,power_in,bottom,Power
+F8,GND,power_in,bottom,Power
+F9,GND,power_in,bottom,Power
+G8,GND,power_in,bottom,Power
+G10,GND,power_in,bottom,Power
+H1,GND,power_in,bottom,Power
+H8,GND,power_in,bottom,Power
+H9,GND,power_in,bottom,Power
+H10,GND,power_in,bottom,Power
+H16,GND,power_in,bottom,Power
+J8,GND,power_in,bottom,Power
+J9,GND,power_in,bottom,Power
+J10,GND,power_in,bottom,Power
+K6,GND,power_in,bottom,Power
+K7,GND,power_in,bottom,Power
+K8,GND,power_in,bottom,Power
+K9,GND,power_in,bottom,Power
+K10,GND,power_in,bottom,Power
+N2,GND,power_in,bottom,Power
+N15,GND,power_in,bottom,Power
+T1,GND,power_in,bottom,Power
+T5,GND,power_in,bottom,Power
+T12,GND,power_in,bottom,Power
+T16,GND,power_in,bottom,Power

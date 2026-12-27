@@ -1,0 +1,22 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "connector"
+status = "generated"
+symbol = "Connector_Generic:Conn_02x05_Odd_Even"
+footprint = "x12lib:IDC-Header_2x05_P2.54mm_Latch_Vertical"
+copied_from = "Connector_IDC:IDC-Header_2x05_P2.54mm_Latch_Vertical"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Connector_IDC; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, IDC-Header_2x05_P2.54mm_Latch_Vertical.step"
+used_for = "3D model, placed by the pads"
+[files]
+"x12lib.pretty/IDC-Header_2x05_P2.54mm_Latch_Vertical.kicad_mod" = "f99007a45fa192d537e5a4cd5cae47e5aa57c0805a37c6ca0e2fcee4ad60a11a"
+"x12lib.3dshapes/IDC-Header_2x05_P2.54mm_Latch_Vertical.step" = "799a986ec32c15c7163a408dc929b15c87a422c6af8937d07b7985c2b433b475"

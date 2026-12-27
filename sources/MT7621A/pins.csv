@@ -1,0 +1,347 @@
+Pin,Name,Type,Side,Unit
+C11,RDQ0,bidirectional,left,DDR
+B3,RDQ1,bidirectional,left,DDR
+A11,RDQ2,bidirectional,left,DDR
+A2,RDQ3,bidirectional,left,DDR
+B12,RDQ4,bidirectional,left,DDR
+B2,RDQ5,bidirectional,left,DDR
+C12,RDQ6,bidirectional,left,DDR
+C2,RDQ7,bidirectional,left,DDR
+A3,RDQ8,bidirectional,left,DDR
+C10,RDQ9,bidirectional,left,DDR
+B4,RDQ10,bidirectional,left,DDR
+B10,RDQ11,bidirectional,left,DDR
+A5,RDQ12,bidirectional,left,DDR
+B9,RDQ13,bidirectional,left,DDR
+C5,RDQ14,bidirectional,left,DDR
+C8,RDQ15,bidirectional,left,DDR
+A7,RDQS0,bidirectional,left,DDR
+B7,~{RDQS0},bidirectional,left,DDR
+B5,RDQM0,output,left,DDR
+C7,RDQS1,bidirectional,left,DDR
+B6,~{RDQS1},bidirectional,left,DDR
+B8,RDQM1,output,left,DDR
+C3,DVDD_VREF,power_in,left,DDR
+B1,REXTDN,passive,left,DDR
+E14,RA0,output,right,DDR
+B18,RA1,output,right,DDR
+D14,RA2,output,right,DDR
+A16,RA3,output,right,DDR
+E15,RA4,output,right,DDR
+B16,RA5,output,right,DDR
+D17,RA6,output,right,DDR
+E11,RA7,output,right,DDR
+D16,RA8,output,right,DDR
+D13,RA9,output,right,DDR
+E13,RA10,output,right,DDR
+C18,RA11,output,right,DDR
+D15,RA12,output,right,DDR
+B13,RA13,output,right,DDR
+C17,RA14,output,right,DDR
+C16,RBA0,output,right,DDR
+B17,RBA1,output,right,DDR
+A13,RBA2,output,right,DDR
+C9,RCLK,output,right,DDR
+D9,~{RCLK},output,right,DDR
+A17,RCKE,output,right,DDR
+B14,RODT,output,right,DDR
+C14,~{RRAS},output,right,DDR
+C15,~{RCAS},output,right,DDR
+A15,~{RWE},output,right,DDR
+B15,~{RCS},output,right,DDR
+D11,DDR3RSTB,output,right,DDR
+D6,DVDD_DDRIO,power_in,top,DDR
+D7,DVDD_DDRIO,power_in,top,DDR
+D12,DVDD_DDRIO,power_in,top,DDR
+E6,DVDD_DDRIO,power_in,top,DDR
+E7,DVDD_DDRIO,power_in,top,DDR
+F11,DVDD_DDRIO,power_in,top,DDR
+F12,DVDD_DDRIO,power_in,top,DDR
+P12,GPIO0,output,left,"GPIO, NAND, RGMII"
+R13,RXD1;GPIO1,input,left,"GPIO, NAND, RGMII"
+R14,TXD1;GPIO2,output,left,"GPIO, NAND, RGMII"
+H4,RXD2;GPIO12,input,left,"GPIO, NAND, RGMII"
+H2,TXD2;GPIO11,output,left,"GPIO, NAND, RGMII"
+J5,CTS2_N;GPIO10,input,left,"GPIO, NAND, RGMII"
+J3,RTS2_N;GPIO9,output,left,"GPIO, NAND, RGMII"
+H3,RXD3;GPIO8,input,left,"GPIO, NAND, RGMII"
+H1,TXD3;GPIO7,output,left,"GPIO, NAND, RGMII"
+H5,CTS3_N;GPIO6,input,left,"GPIO, NAND, RGMII"
+J4,RTS3_N;GPIO5,output,left,"GPIO, NAND, RGMII"
+P13,I2C_SCLK;GPIO4,bidirectional,left,"GPIO, NAND, RGMII"
+P14,I2C_SD;GPIO3,bidirectional,left,"GPIO, NAND, RGMII"
+F16,JTCLK;GPIO16,bidirectional,left,"GPIO, NAND, RGMII"
+G16,JTDI;GPIO14,bidirectional,left,"GPIO, NAND, RGMII"
+G17,JTDO;GPIO13,output,left,"GPIO, NAND, RGMII"
+G18,JTMS;GPIO15,bidirectional,left,"GPIO, NAND, RGMII"
+F17,JTRST_N;GPIO17,bidirectional,left,"GPIO, NAND, RGMII"
+R12,PORST_N,input,left,"GPIO, NAND, RGMII"
+G15,WDT_RST_N;GPIO18,output,left,"GPIO, NAND, RGMII"
+T15,MDC;GPIO21,output,left,"GPIO, NAND, RGMII"
+U15,MDIO;GPIO20,bidirectional,left,"GPIO, NAND, RGMII"
+T13,SCL,bidirectional,left,"GPIO, NAND, RGMII"
+F2,ND_D0,bidirectional,right,"GPIO, NAND, RGMII"
+E3,ND_D1,bidirectional,right,"GPIO, NAND, RGMII"
+E2,ND_D2,bidirectional,right,"GPIO, NAND, RGMII"
+E4,ND_D3,bidirectional,right,"GPIO, NAND, RGMII"
+D1,ND_D4,bidirectional,right,"GPIO, NAND, RGMII"
+D2,ND_D5,bidirectional,right,"GPIO, NAND, RGMII"
+C1,ND_D6,bidirectional,right,"GPIO, NAND, RGMII"
+D3,ND_D7,bidirectional,right,"GPIO, NAND, RGMII"
+G2,ND_CS_N,output,right,"GPIO, NAND, RGMII"
+F3,ND_RE_N,output,right,"GPIO, NAND, RGMII"
+G4,ND_WE_N,output,right,"GPIO, NAND, RGMII"
+F4,ND_WP,output,right,"GPIO, NAND, RGMII"
+G3,ND_CLE,output,right,"GPIO, NAND, RGMII"
+G5,ND_ALE,output,right,"GPIO, NAND, RGMII"
+F1,ND_RB_N,input,right,"GPIO, NAND, RGMII"
+V18,GE2_TXCLK,bidirectional,right,"GPIO, NAND, RGMII"
+V16,GE2_TXEN,output,right,"GPIO, NAND, RGMII"
+W18,GE2_TXD0;GPIO22,output,right,"GPIO, NAND, RGMII"
+W17,GE2_TXD1;GPIO23,output,right,"GPIO, NAND, RGMII"
+Y18,GE2_TXD2;GPIO24,output,right,"GPIO, NAND, RGMII"
+Y17,GE2_TXD3;GPIO25,output,right,"GPIO, NAND, RGMII"
+R17,GE2_RXCLK,bidirectional,right,"GPIO, NAND, RGMII"
+T16,GE2_RXDV,input,right,"GPIO, NAND, RGMII"
+T17,GE2_RXD0;GPIO28,input,right,"GPIO, NAND, RGMII"
+T18,GE2_RXD1;GPIO29,input,right,"GPIO, NAND, RGMII"
+U16,GE2_RXD2;GPIO30,input,right,"GPIO, NAND, RGMII"
+U17,GE2_RXD3;GPIO31,input,right,"GPIO, NAND, RGMII"
+T5,ESW_TXVP_A_P0,bidirectional,left,Ethernet switch
+R5,ESW_TXVN_A_P0,bidirectional,left,Ethernet switch
+R2,ESW_TXVP_B_P0,bidirectional,left,Ethernet switch
+R3,ESW_TXVN_B_P0,bidirectional,left,Ethernet switch
+T2,ESW_TXVP_C_P0,bidirectional,left,Ethernet switch
+T3,ESW_TXVN_C_P0,bidirectional,left,Ethernet switch
+U1,ESW_TXVP_D_P0,bidirectional,left,Ethernet switch
+U2,ESW_TXVN_D_P0,bidirectional,left,Ethernet switch
+T4,ESW_TXVP_A_P1,bidirectional,left,Ethernet switch
+U4,ESW_TXVN_A_P1,bidirectional,left,Ethernet switch
+V2,ESW_TXVP_B_P1,bidirectional,left,Ethernet switch
+V3,ESW_TXVN_B_P1,bidirectional,left,Ethernet switch
+W1,ESW_TXVP_C_P1,bidirectional,left,Ethernet switch
+W2,ESW_TXVN_C_P1,bidirectional,left,Ethernet switch
+Y1,ESW_TXVP_D_P1,bidirectional,left,Ethernet switch
+Y2,ESW_TXVN_D_P1,bidirectional,left,Ethernet switch
+AA2,ESW_TXVP_A_P2,bidirectional,left,Ethernet switch
+AA3,ESW_TXVN_A_P2,bidirectional,left,Ethernet switch
+Y3,ESW_TXVP_B_P2,bidirectional,left,Ethernet switch
+W3,ESW_TXVN_B_P2,bidirectional,left,Ethernet switch
+W6,ESW_TXVP_C_P2,bidirectional,left,Ethernet switch
+Y6,ESW_TXVN_C_P2,bidirectional,left,Ethernet switch
+W7,ESW_TXVP_D_P2,bidirectional,left,Ethernet switch
+Y7,ESW_TXVN_D_P2,bidirectional,left,Ethernet switch
+W8,ESW_TXVP_A_P3,bidirectional,right,Ethernet switch
+Y8,ESW_TXVN_A_P3,bidirectional,right,Ethernet switch
+W9,ESW_TXVP_B_P3,bidirectional,right,Ethernet switch
+Y9,ESW_TXVN_B_P3,bidirectional,right,Ethernet switch
+Y10,ESW_TXVP_C_P3,bidirectional,right,Ethernet switch
+AA10,ESW_TXVN_C_P3,bidirectional,right,Ethernet switch
+V10,ESW_TXVP_D_P3,bidirectional,right,Ethernet switch
+W10,ESW_TXVN_D_P3,bidirectional,right,Ethernet switch
+AA11,ESW_TXVP_A_P4,bidirectional,right,Ethernet switch
+Y11,ESW_TXVN_A_P4,bidirectional,right,Ethernet switch
+Y12,ESW_TXVP_B_P4,bidirectional,right,Ethernet switch
+W12,ESW_TXVN_B_P4,bidirectional,right,Ethernet switch
+AA13,ESW_TXVP_C_P4,bidirectional,right,Ethernet switch
+Y13,ESW_TXVN_C_P4,bidirectional,right,Ethernet switch
+Y14,ESW_TXVP_D_P4,bidirectional,right,Ethernet switch
+W14,ESW_TXVN_D_P4,bidirectional,right,Ethernet switch
+AA17,ESW_P0_LED_0,bidirectional,right,Ethernet switch
+W16,ESW_P0_LED_1,bidirectional,right,Ethernet switch
+Y16,ESW_P1_LED_0,bidirectional,right,Ethernet switch
+W15,ESW_P2_LED_0,bidirectional,right,Ethernet switch
+AA15,ESW_P3_LED_0,bidirectional,right,Ethernet switch
+Y15,ESW_P4_LED_0,bidirectional,right,Ethernet switch
+V7,ESW_XI,input,right,Ethernet switch
+V8,ESW_XO,output,right,Ethernet switch
+M2,SSUSB_TXP,output,left,"PCIe, USB, clock"
+M1,SSUSB_TXN,output,left,"PCIe, USB, clock"
+N2,SSUSB_RXP,input,left,"PCIe, USB, clock"
+N3,SSUSB_RXN,input,left,"PCIe, USB, clock"
+M5,USB_DP_P0,bidirectional,left,"PCIe, USB, clock"
+M4,USB_DM_P0,bidirectional,left,"PCIe, USB, clock"
+L2,SSUSB_VRT,passive,left,"PCIe, USB, clock"
+K2,USB_DP_P1,bidirectional,left,"PCIe, USB, clock"
+K1,USB_DM_P1,bidirectional,left,"PCIe, USB, clock"
+P17,XPTL_XI,input,left,"PCIe, USB, clock"
+P18,XPTL_XO,output,left,"PCIe, USB, clock"
+W5,ESW_REXT,passive,left,"PCIe, USB, clock"
+V5,ESW_TANA,passive,left,"PCIe, USB, clock"
+T12,A_POR_BPS_N,input,left,"PCIe, USB, clock"
+L16,CBG_VRT,passive,left,"PCIe, USB, clock"
+L10,CBG_AVOUTP,passive,left,"PCIe, USB, clock"
+L11,CBG_AVOUTN,passive,left,"PCIe, USB, clock"
+E17,TP_MEMPLL,passive,left,"PCIe, USB, clock"
+E18,TN_MEMPLL,passive,left,"PCIe, USB, clock"
+H14,PCIE_CKP0,output,right,"PCIe, USB, clock"
+H13,PCIE_CKN0,output,right,"PCIe, USB, clock"
+H16,PCIE_TXP0,output,right,"PCIe, USB, clock"
+H17,PCIE_TXN0,output,right,"PCIe, USB, clock"
+J17,PCIE_RXP0,input,right,"PCIe, USB, clock"
+J16,PCIE_RXN0,input,right,"PCIe, USB, clock"
+K13,PCIE_CKP1,output,right,"PCIe, USB, clock"
+K14,PCIE_CKN1,output,right,"PCIe, USB, clock"
+L18,PCIE_TXP1,output,right,"PCIe, USB, clock"
+L17,PCIE_TXN1,output,right,"PCIe, USB, clock"
+K17,PCIE_RXP1,input,right,"PCIe, USB, clock"
+K16,PCIE_RXN1,input,right,"PCIe, USB, clock"
+M13,PCIE_CKP2,output,right,"PCIe, USB, clock"
+M14,PCIE_CKN2,output,right,"PCIe, USB, clock"
+N16,PCIE_TXP2,output,right,"PCIe, USB, clock"
+N17,PCIE_TXN2,output,right,"PCIe, USB, clock"
+M17,PCIE_RXP2,input,right,"PCIe, USB, clock"
+M18,PCIE_RXN2,input,right,"PCIe, USB, clock"
+G14,PERST_N;GPIO19,output,right,"PCIe, USB, clock"
+J6,DVDD33_IO_1,power_in,left,Power
+H6,DVDD33_IO_2,power_in,left,Power
+R11,DVDD33_IO_3,power_in,left,Power
+F15,DVDD33_IO_4,power_in,left,Power
+U12,DVDD33_IO_4,power_in,left,Power
+U13,DVDD33_IO_4,power_in,left,Power
+F7,DVDDK,power_in,left,Power
+F8,DVDDK,power_in,left,Power
+G8,DVDDK,power_in,left,Power
+G12,DVDDK,power_in,left,Power
+H9,DVDDK,power_in,left,Power
+H11,DVDDK,power_in,left,Power
+J8,DVDDK,power_in,left,Power
+J10,DVDDK,power_in,left,Power
+K11,DVDDK,power_in,left,Power
+N10,DVDD_K_1,power_in,left,Power
+P10,DVDD_K_1,power_in,left,Power
+R10,DVDD_K_1,power_in,left,Power
+T10,DVDD_K_1,power_in,left,Power
+M7,DVDD_GE1_IO,power_in,left,Power
+M8,DVDD_GE1_IO,power_in,left,Power
+M6,DVDD_GE1_VREF,power_in,left,Power
+T11,DVDD_GE2_IO,power_in,left,Power
+U11,DVDD_GE2_IO,power_in,left,Power
+R6,AVDD10,power_in,left,Power
+N6,AVDD10_AFE_P0,power_in,left,Power
+P6,AVDD10_AFE_P1,power_in,left,Power
+N8,AVDD10_AFE_P2,power_in,left,Power
+P8,AVDD10_AFE_P3,power_in,left,Power
+R8,AVDD10_AFE_P4,power_in,left,Power
+J18,AVDD12_PE,power_in,left,Power
+J1,AVDD12_SSUSB,power_in,left,Power
+U5,AVDD33_LD_P0,power_in,right,Power
+U6,AVDD33_LD_P1,power_in,right,Power
+U7,AVDD33_LD_P2,power_in,right,Power
+U9,AVDD33_LD_P3,power_in,right,Power
+U10,AVDD33_LD_P4,power_in,right,Power
+U8,AVDD33_PLL_1,power_in,right,Power
+E16,AVDD33_MEMPLL,power_in,right,Power
+P11,AVDD33_XPTL,power_in,right,Power
+K6,AVDD33_XDRV,power_in,right,Power
+N11,AVDD33_PE,power_in,right,Power
+K4,AVDD33_SSUSB,power_in,right,Power
+K5,AVDD33_USB,power_in,right,Power
+F13,AVSS33_MEMPLL,power_in,right,Power
+W4,AVSS33_VBG,power_in,right,Power
+A1,GND,power_in,bottom,Power
+A9,GND,power_in,bottom,Power
+A18,GND,power_in,bottom,Power
+B11,GND,power_in,bottom,Power
+C4,GND,power_in,bottom,Power
+C6,GND,power_in,bottom,Power
+C13,GND,power_in,bottom,Power
+D4,GND,power_in,bottom,Power
+D5,GND,power_in,bottom,Power
+D8,GND,power_in,bottom,Power
+D10,GND,power_in,bottom,Power
+E5,GND,power_in,bottom,Power
+E8,GND,power_in,bottom,Power
+E9,GND,power_in,bottom,Power
+E10,GND,power_in,bottom,Power
+E12,GND,power_in,bottom,Power
+F5,GND,power_in,bottom,Power
+F6,GND,power_in,bottom,Power
+F9,GND,power_in,bottom,Power
+F10,GND,power_in,bottom,Power
+F14,GND,power_in,bottom,Power
+G6,GND,power_in,bottom,Power
+G7,GND,power_in,bottom,Power
+G9,GND,power_in,bottom,Power
+G10,GND,power_in,bottom,Power
+G11,GND,power_in,bottom,Power
+G13,GND,power_in,bottom,Power
+H7,GND,power_in,bottom,Power
+H8,GND,power_in,bottom,Power
+H10,GND,power_in,bottom,Power
+H12,GND,power_in,bottom,Power
+H15,GND,power_in,bottom,Power
+J2,GND,power_in,bottom,Power
+J7,GND,power_in,bottom,Power
+J9,GND,power_in,bottom,Power
+J11,GND,power_in,bottom,Power
+J12,GND,power_in,bottom,Power
+J13,GND,power_in,bottom,Power
+J14,GND,power_in,bottom,Power
+J15,GND,power_in,bottom,Power
+K3,GND,power_in,bottom,Power
+K7,GND,power_in,bottom,Power
+K8,GND,power_in,bottom,Power
+K9,GND,power_in,bottom,Power
+K10,GND,power_in,bottom,Power
+K12,GND,power_in,bottom,Power
+K15,GND,power_in,bottom,Power
+L3,GND,power_in,bottom,Power
+L4,GND,power_in,bottom,Power
+L5,GND,power_in,bottom,Power
+L6,GND,power_in,bottom,Power
+L7,GND,power_in,bottom,Power
+L8,GND,power_in,bottom,Power
+L9,GND,power_in,bottom,Power
+L12,GND,power_in,bottom,Power
+L13,GND,power_in,bottom,Power
+L14,GND,power_in,bottom,Power
+L15,GND,power_in,bottom,Power
+M3,GND,power_in,bottom,Power
+M9,GND,power_in,bottom,Power
+M10,GND,power_in,bottom,Power
+M11,GND,power_in,bottom,Power
+M12,GND,power_in,bottom,Power
+M15,GND,power_in,bottom,Power
+M16,GND,power_in,bottom,Power
+N4,GND,power_in,bottom,Power
+N5,GND,power_in,bottom,Power
+N12,GND,power_in,bottom,Power
+N13,GND,power_in,bottom,Power
+N14,GND,power_in,bottom,Power
+N15,GND,power_in,bottom,Power
+P1,GND,power_in,bottom,Power
+P2,GND,power_in,bottom,Power
+P3,GND,power_in,bottom,Power
+P4,GND,power_in,bottom,Power
+P5,GND,power_in,bottom,Power
+P7,GND,power_in,bottom,Power
+P9,GND,power_in,bottom,Power
+P15,GND,power_in,bottom,Power
+P16,GND,power_in,bottom,Power
+R1,GND,power_in,bottom,Power
+R4,GND,power_in,bottom,Power
+R7,GND,power_in,bottom,Power
+R9,GND,power_in,bottom,Power
+R15,GND,power_in,bottom,Power
+R16,GND,power_in,bottom,Power
+T6,GND,power_in,bottom,Power
+T7,GND,power_in,bottom,Power
+T8,GND,power_in,bottom,Power
+T9,GND,power_in,bottom,Power
+T14,GND,power_in,bottom,Power
+U3,GND,power_in,bottom,Power
+U14,GND,power_in,bottom,Power
+V4,GND,power_in,bottom,Power
+V6,GND,power_in,bottom,Power
+V9,GND,power_in,bottom,Power
+V11,GND,power_in,bottom,Power
+V12,GND,power_in,bottom,Power
+V13,GND,power_in,bottom,Power
+V17,GND,power_in,bottom,Power
+W11,GND,power_in,bottom,Power
+W13,GND,power_in,bottom,Power
+AA1,GND,power_in,bottom,Power
+AA6,GND,power_in,bottom,Power
+AA8,GND,power_in,bottom,Power
+AA18,GND,power_in,bottom,Power

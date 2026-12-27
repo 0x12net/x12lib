@@ -1,0 +1,26 @@
+type = "interface"
+status = "checked"
+symbol = "x12lib:FE2.1-LQFP48"
+footprint = "Package_QFP:LQFP-48_7x7mm_P0.5mm"
+mpn = ["FE2.1"]
+lcsc = ["C39693"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/5bd5dd29d45d88ed050e1a3ae98c5efc.pdf?productCode=C39693"
+used_for = "pins (p. 6-8), package LQFP-48 (p. 25)"
+revision = "Rev. 1.50, 2025-03-14"
+accessed = 2026-12-26
+sha256 = "530170cd911dba6f5df4aa12fdb831cca8d3942762ccd78ef1f91067177bc3f0"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of pins with one name on one net"
+[files]
+"x12lib.kicad_symdir/FE2.1-LQFP48.kicad_sym" = "3060a28775adc6ce024daa242674b4547e5fb1f607196135b48978d0b94e3851"

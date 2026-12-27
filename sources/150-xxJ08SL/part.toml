@@ -1,0 +1,24 @@
+# Pin 1 is Start, pin 2 is Finish, both shield can tabs are pad 3. The datasheet does not number them.
+type = "inductor"
+status = "checked"
+symbol = "x12lib:L_Trim_Shielded"
+footprint = "x12lib:L_Coilcraft_150_7.6x7.6mm_Shielded"
+mpn = ["150-01J08SL", "150-02J08SL", "150-03J08SL", "150-04J08SL", "150-05J08SL", "150-06J08SL", "150-07J08SL", "146-01J08SL", "146-02J08SL", "146-03J08SL", "146-04J08SL", "146-05J08SL", "146-06J08SL", "146-07J08SL", "146-08J08SL", "146-09J08SL", "146-10J08SL"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.coilcraft.com/getmedia/aaa9fcd2-5ef1-4ee2-b9b8-0ec1aa8c8db0/uni7.pdf"
+used_for = "body, pins, board layout, series with shield can (p. 1)"
+revision = "Document 109-1, 2023-09-21"
+accessed = 2026-12-26
+sha256 = "7815a771a52531335210d45048b89be3ea905aa2ce86a8edc62e60a730bad179"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model"
+[files]
+"x12lib.kicad_symdir/L_Trim_Shielded.kicad_sym" = "1e126d263506854e4530f04ff9e4a19637d6a7fc0b8d53aafcc49f0cd2d90135"
+"x12lib.pretty/L_Coilcraft_150_7.6x7.6mm_Shielded.kicad_mod" = "a46ab64ecf45e839ffa7941f33ea80821c4d1d4e27cddf0f57ef45a6421a0bba"
+"x12lib.3dshapes/L_Coilcraft_150_7.6x7.6mm_Shielded.step" = "2d05ba40c801e55d7effdd44e9ab082bc73842f06011b5f006912ffe1bc94ff7"

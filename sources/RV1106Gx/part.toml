@@ -1,0 +1,52 @@
+# The datasheet gives no land pattern: pads go 0.2 mm beyond the body.
+# Pin 110: SDMMC_D0 in the datasheet is a slip for SDMMC1_D0_M0 (pins 109 to 114 are that port).
+type = "mcu"
+status = "checked"
+symbol = "x12lib:RV1106Gx"
+footprint = "x12lib:QFN-128-1EP_12.3x12.3mm_P0.35mm_EP7x7mm"
+mpn = ["RV1106G2", "RV1106G3"]
+lcsc = ["C5272606", "C5328706"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/8dc02a624f68a139ee5d3819a355348e.pdf"
+used_for = "package (p. 16 and 17), pins (p. 18 and 19)"
+revision = "Rev 1.8, 2025"
+accessed = 2026-12-26
+sha256 = "2cac8eded045e404dc67d4d4662684cbef48ffb1737e3533f52e798e5ba4a017"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C5328706"
+used_for = "second source for the pins and the pads, compared pin by pin with a script"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "grouping of the pins; the symbol is generated again from the datasheet tables"
+
+[[source]]
+kind = "model"
+note = "official KiCad generator, dimensions of the drawing"
+used_for = "3D model"
+
+[[expected]]
+rule = "S4.3"
+reason = "stacks of supply and ground pins: hidden pins, the first one visible"
+
+[[expected]]
+rule = "F6.3"
+reason = "the exposed pad has its paste in separate unnumbered pads"
+
+[[doubt]]
+risk = "choice"
+what = "the datasheet gives no land pattern: the pads go 0.2 mm beyond the body"
+check = "compare with the vendor's reference board"
+
+[files]
+"x12lib.kicad_symdir/RV1106Gx.kicad_sym" = "16b9929f4cf717f983f49166ca32a813af825b1d43270ad1b08603ebb7fe4e42"
+"x12lib.pretty/QFN-128-1EP_12.3x12.3mm_P0.35mm_EP7x7mm.kicad_mod" = "8197be4bd0d7dec7be0cb5cd1ecc3f212fe0dd271ca1471aa33ad44de6e166ab"
+"x12lib.3dshapes/QFN-128-1EP_12.3x12.3mm_P0.35mm_EP7x7mm.step" = "524ce916f59e2e279ccb1db32ad2a3b36c5c4d634300e62cb7b51f7dee6b38e9"

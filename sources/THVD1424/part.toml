@@ -1,0 +1,37 @@
+type = "transceiver"
+status = "checked"
+symbol = "x12lib:THVD1424"
+footprint = "Package_DFN_QFN:WQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm"
+mpn = ["THVD1424RGTR"]
+lcsc = ["C5359161"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.ti.com/lit/ds/symlink/thvd1424.pdf"
+used_for = "pins (p. 3), package RGT0016C compared with the official footprint. The official VQFN of the same size has no 3D model file"
+revision = "SLLSFQ4A, 2023-03"
+accessed = 2026-12-26
+sha256 = "6e850d1244379fca6c71d7d667b64bdc7c9767aeea46fedcca4a41f4e3fdd91c"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C5359161"
+used_for = "second source for pin numbers and names"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "symbol layout; names, types, fields corrected by the datasheet"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of GND pins: pin 6 and the thermal pad"
+
+[[expected]]
+rule = "S3.1"
+reason = "warning only: pins kept on the 100 mil grid, half a step off the centre"
+[files]
+"x12lib.kicad_symdir/THVD1424.kicad_sym" = "8c4e871bf3f9b90c5725d607ef4e0c7907790b2c0bcbf09a4541f60a06560f79"

@@ -1,0 +1,22 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "connector"
+status = "generated"
+symbol = "Connector:RJ45_LED_Shielded"
+footprint = "x12lib:RJ45_Connfly_DS1128-09-S8xx-S_Horizontal"
+copied_from = "Connector_RJ:RJ45_Connfly_DS1128-09-S8xx-S_Horizontal"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Connector_RJ; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, RJ45_DS1128-09-S8B8X.STEP"
+used_for = "3D model, placed by the pads"
+[files]
+"x12lib.pretty/RJ45_Connfly_DS1128-09-S8xx-S_Horizontal.kicad_mod" = "57c7011d842b07ce10f118fccb584675d31b12090a1d46eb4b19d4edca6503e1"
+"x12lib.3dshapes/RJ45_Connfly_DS1128-09-S8xx-S_Horizontal.step" = "543c49dd942237e5877e3cca7521c9429af3fe76261f4d7b85975b854c206515"

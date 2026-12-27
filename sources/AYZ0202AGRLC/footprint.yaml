@@ -1,0 +1,18 @@
+SW_Slide_DPDT_CK_AYZ0202:
+  description: "C&K AYZ0202 miniature SMD slide switch, DPDT, vertical, two locating pegs"
+  datasheet: "https://www.littelfuse.com/assetdocs/littelfuse-c-k-slide-ayz-series-datasheet?assetguid=3ae7ecb1-94d1-46f5-b721-2e70b47a9e2b"
+  tags: "switch slide DPDT C&K AYZ SMD"
+  smd_tht: smd
+  courtyard: 0.25
+  at: [-3.6, 1.75]
+  size: [7.2, 3.5]
+  pins: [
+    ["smd", "1", -2.5, 2.825, 1.0, 1.15],
+    ["smd", "2", 0, 2.825, 1.0, 1.15],
+    ["smd", "3", 2.5, 2.825, 1.0, 1.15],
+    ["smd", "4", -2.5, -2.825, 1.0, 1.15],
+    ["smd", "5", 0, -2.825, 1.0, 1.15],
+    ["smd", "6", 2.5, -2.825, 1.0, 1.15],
+    ["npth", "", -1.5, 0, 0.85, 0, 0.85],
+    ["npth", "", 1.5, 0, 0.85, 0, 0.85]
+  ]

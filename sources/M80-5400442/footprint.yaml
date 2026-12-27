@@ -1,0 +1,16 @@
+Harwin_M80-54004xx_2x02_P2.00mm_Horizontal:
+  description: "Harwin Datamate J-Tek M80-540 male connector with jackscrews, 4 contacts in 2 rows, 2.00mm pitch, M2 board mount screws, through hole, right angle"
+  datasheet: "https://content.harwin.com/m/501f35f2e26b8fc5/original/DRG-01248-Technical-Drawing-Datasheet-M80-540-pdf.pdf"
+  tags: "connector Harwin Datamate J-Tek M80-540 2.00mm jackscrew THT horizontal"
+  smd_tht: tht
+  courtyard: 0.5
+  at: [-7.0, 4.3]
+  size: [14.0, 8.6]
+  pins: [
+    ["thtr", "1", 1.0, 3.7, 1.7, 0.0, 0.7],
+    ["tht", "2", -1.0, 3.7, 1.7, 0.0, 0.7],
+    ["tht", "3", 1.0, 1.7, 1.7, 0.0, 0.7],
+    ["tht", "4", -1.0, 1.7, 1.7, 0.0, 0.7],
+    ["npth", "", -4.5, 2.7, 2.25, 0.0, 2.25],
+    ["npth", "", 4.5, 2.7, 2.25, 0.0, 2.25]
+  ]

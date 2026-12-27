@@ -1,0 +1,30 @@
+type = "transformer"
+status = "checked"
+symbol = "x12lib:VPT87D"
+footprint = "x12lib:Transformer_VPSC_VPT87D"
+mpn = ["VPT87DDF01B"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/ac79d62b7d4402f4db81cf46f69c57e3.pdf"
+used_for = "body, land pattern, windings (p. 2)"
+revision = "2021-07"
+accessed = 2026-12-26
+sha256 = "c29cc17c02571b806688c176bdd02a35318b9c8a9f056926321e33a0442a29db"
+
+[[source]]
+kind = "model"
+url = "https://www.lcsc.com/product-detail/C2846916.html"
+note = "EasyEDA model of C2846916"
+used_for = "3D model (it carries the LCEDA logo); pads compared with its footprint"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "which part"
+[files]
+"x12lib.kicad_symdir/VPT87D.kicad_sym" = "7eeeafbb8f64c248e05aab89806c84c4f61b3fe6419175494dd195033bbafc63"
+"x12lib.pretty/Transformer_VPSC_VPT87D.kicad_mod" = "ad7ec8a3456541293f0000093f0fc53fe22c108fe4f57561e425a418906b0e36"
+"x12lib.3dshapes/Transformer_VPSC_VPT87D.step" = "7bc4911b26d8acae5cd0fd63476e8eff79e471395433da7afb453b45e37c8b0a"

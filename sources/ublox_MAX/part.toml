@@ -1,0 +1,22 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "rf"
+status = "generated"
+symbol = "RF_GPS:MAX-M8C"
+footprint = "x12lib:ublox_MAX"
+copied_from = "RF_GPS:ublox_MAX"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 RF_GPS; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, ublox-MAX.step"
+used_for = "3D model, placed by the pads"
+[files]
+"x12lib.pretty/ublox_MAX.kicad_mod" = "3458ea411d58336c2323f9bd3b8c45f946c35c56545c59e83cde781822d28ed3"
+"x12lib.3dshapes/ublox_MAX.step" = "c66d8ae6551ca4c3c810a2c83e18594f5e0d7e30b8f20be5ea44eb348f66210f"

@@ -1,0 +1,257 @@
+Pin,Name,Type,Side,Unit
+L15,IOT2A/LVDS/DQ15,bidirectional,left,Bank 0
+D16,IOT4A/LVDS/DQ15,bidirectional,left,Bank 0
+E14,IOT4B/LVDS/DQ15,bidirectional,left,Bank 0
+C16,IOT5A/DQ15,bidirectional,left,Bank 0
+D15,IOT5B/DQ15,bidirectional,left,Bank 0
+E16,IOT6A/LVDS/DQ15,bidirectional,left,Bank 0
+F15,IOT6B/LVDS/DQ15,bidirectional,left,Bank 0
+F13,IOT8A/LVDS/DQ15,bidirectional,left,Bank 0
+G12,IOT8B/LVDS/DQ15,bidirectional,left,Bank 0
+F14,IOT9A/DQS15,bidirectional,left,Bank 0
+F16,IOT9B/DQS15,bidirectional,left,Bank 0
+F12,IOT12A/LVDS/DQ14,bidirectional,left,Bank 0
+G13,IOT12B/LVDS/DQ14,bidirectional,left,Bank 0
+G15,IOT13A/DQ14,bidirectional,left,Bank 0
+G14,IOT13B/DQ14,bidirectional,right,Bank 0
+G11,IOT14A/LVDS/DQ14,bidirectional,right,Bank 0
+H12,IOT14B/LVDS/DQ14,bidirectional,right,Bank 0
+G16,IOT16A/LVDS/DQ14,bidirectional,right,Bank 0
+H15,IOT16B/LVDS/DQ14,bidirectional,right,Bank 0
+H13,IOT18A/LVDS/DQ14,bidirectional,right,Bank 0
+J12,IOT18B/LVDS/DQ14,bidirectional,right,Bank 0
+H14,IOT20A/LVDS/DQ14,bidirectional,right,Bank 0
+H16,IOT20B/LVDS/DQ14,bidirectional,right,Bank 0
+J16,IOT22A/LVDS/DQ14,bidirectional,right,Bank 0
+J14,IOT22B/LVDS/DQ14,bidirectional,right,Bank 0
+J15,IOT24A/LVDS/DQ14,bidirectional,right,Bank 0
+K16,IOT24B/LVDS/DQ14,bidirectional,right,Bank 0
+H11,IOT27A/GCLKT_0/DQ14,bidirectional,right,Bank 0
+J13,IOT27B/GCLKC_0/DQ14,bidirectional,right,Bank 0
+E13,VCCIO0,power_in,right,Bank 0
+H10,VCCIO0,power_in,right,Bank 0
+K14,IOT30A/GCLKT_1/LVDS/DQ13,bidirectional,left,Bank 1
+K15,IOT30B/GCLKC_1/LVDS/DQ13,bidirectional,left,Bank 1
+J11,IOT32A/LVDS/DQ13,bidirectional,left,Bank 1
+L12,IOT32B/LVDS/DQ13,bidirectional,left,Bank 1
+L16,IOT34A/LVDS/DQ13,bidirectional,left,Bank 1
+L14,IOT34B/LVDS/DQ13,bidirectional,left,Bank 1
+K13,IOT36A/LVDS/DQ13,bidirectional,left,Bank 1
+K12,IOT36B/LVDS/DQ13,bidirectional,left,Bank 1
+K11,IOT38A/LVDS/DQ13,bidirectional,left,Bank 1
+L13,IOT38B/LVDS/DQ13,bidirectional,left,Bank 1
+M14,IOT40A/LVDS/DQ13,bidirectional,right,Bank 1
+M15,IOT40B/LVDS/DQ13,bidirectional,right,Bank 1
+D14,IOT44A/LVDS/DQ13,bidirectional,right,Bank 1
+E15,IOT44B/LVDS/DQ13,bidirectional,right,Bank 1
+N15,IOT48A/LVDS/DQS12,bidirectional,right,Bank 1
+P16,IOT48B/LVDS/DQS12,bidirectional,right,Bank 1
+N16,IOT52A/LVDS/DQ12,bidirectional,right,Bank 1
+N14,IOT52B/LVDS/DQ12,bidirectional,right,Bank 1
+P15,IOT54A/LVDS/DQ12,bidirectional,right,Bank 1
+R16,IOT54B/LVDS/DQ12,bidirectional,right,Bank 1
+J10,VCCIO1,power_in,right,Bank 1
+M13,VCCIO1,power_in,right,Bank 1
+T15,IOR7A/RPLL1_T_in/DQ11,bidirectional,left,Bank 2
+R14,IOR7B/RPLL1_C_in/DQ11,bidirectional,left,Bank 2
+P12,IOR8A/RPLL1_T_fb/LVDS/DQ11,bidirectional,left,Bank 2
+T13,IOR8B/RPLL1_C_fb/LVDS/DQ11,bidirectional,left,Bank 2
+R12,IOR11A/LVDS/DQ10,bidirectional,left,Bank 2
+P13,IOR11B/LVDS/DQ10,bidirectional,left,Bank 2
+R11,IOR17A/LVDS/DQ10,bidirectional,left,Bank 2
+T12,IOR17B/LVDS/DQ10,bidirectional,left,Bank 2
+R13,IOR20A/LVDS/DQ10,bidirectional,left,Bank 2
+T14,IOR20B/LVDS/DQ10,bidirectional,left,Bank 2
+M10,IOR22A/LVDS/DQS10,bidirectional,right,Bank 2
+N11,IOR22B/LVDS/DQS10,bidirectional,right,Bank 2
+T11,IOR24A/LVDS/DQ10,bidirectional,right,Bank 2
+P11,IOR24B/LVDS/DQ10,bidirectional,right,Bank 2
+C6,IOR25A/TDO/DQ10,bidirectional,right,Bank 2
+B8,IOR25B/TMS/DQ10,bidirectional,right,Bank 2
+A7,IOR26A/TCK/LVDS/DQ10,bidirectional,right,Bank 2
+A6,IOR26B/TDI/LVDS/DQ10,bidirectional,right,Bank 2
+N10,IOR27A/GCLKT_2/DQ10,bidirectional,right,Bank 2
+M11,IOR27B/GCLKC_2/DQ10,bidirectional,right,Bank 2
+N12,VCCIO2,power_in,right,Bank 2
+T7,IOR29A/GCLKT_3/LVDS/DQ9,bidirectional,left,Bank 3
+R8,IOR29B/GCLKC_3/LVDS/DQ9,bidirectional,left,Bank 3
+M16,IOR30A/MODE0/DQ9,bidirectional,left,Bank 3
+B16,IOR30B/MODE1/DQ9,bidirectional,left,Bank 3
+C15,IOR31A/MODE2/LVDS/DQ9,bidirectional,left,Bank 3
+B10,IOR31B/RECONFIG_N/LVDS/DQ9,bidirectional,left,Bank 3
+A13,IOR32A/READY/DQ9,bidirectional,left,Bank 3
+C13,IOR32B/DONE/DQ9,bidirectional,left,Bank 3
+P10,IOR33A/MI/D7/LVDS/DQ9,bidirectional,left,Bank 3
+R10,IOR33B/MO/D6/LVDS/DQ9,bidirectional,left,Bank 3
+M9,IOR34A/MCS_N/D5/DQ9,bidirectional,left,Bank 3
+L10,IOR34B/MCLK/D4/DQ9,bidirectional,left,Bank 3
+R9,IOR35A/FASTRD_N/D3/LVDS/DQ9,bidirectional,left,Bank 3
+T10,IOR35B/SI/D2/LVDS/DQ9,bidirectional,left,Bank 3
+M8,IOR36A/SO/D1/DQS9,bidirectional,left,Bank 3
+N9,IOR36B/SSPI_CS_N/D0/DQS9,bidirectional,left,Bank 3
+T9,IOR38A/DIN/CLKHOLD_N/LVDS/DQ9,bidirectional,right,Bank 3
+P9,IOR38B/DOUT/WE_N/LVDS/DQ9,bidirectional,right,Bank 3
+C10,IOR39A/SCLK/DQ9,bidirectional,right,Bank 3
+N8,IOR40A/LVDS/DQ9,bidirectional,right,Bank 3
+L9,IOR40B/LVDS/DQ9,bidirectional,right,Bank 3
+P8,IOR42A/LVDS/DQ9,bidirectional,right,Bank 3
+T8,IOR42B/LVDS/DQ9,bidirectional,right,Bank 3
+M6,IOR44A/LVDS/DQ9,bidirectional,right,Bank 3
+L8,IOR44B/LVDS/DQ9,bidirectional,right,Bank 3
+M7,IOR47A/RPLL2_T_fb/LVDS/DQ8,bidirectional,right,Bank 3
+N7,IOR47B/RPLL2_C_fb/LVDS/DQ8,bidirectional,right,Bank 3
+R7,IOR49A/LVDS/DQ8,bidirectional,right,Bank 3
+P7,IOR49B/LVDS/DQ8,bidirectional,right,Bank 3
+N6,IOR51A/LVDS/DQ8,bidirectional,right,Bank 3
+P6,IOR53A/LVDS/DQ8,bidirectional,right,Bank 3
+T6,IOR53B/LVDS/DQ8,bidirectional,right,Bank 3
+K8,VCCIO3,power_in,right,Bank 3
+N5,VCCIO3,power_in,right,Bank 3
+L2,IOB30A/GCLKT_4/LVDS/DQ6,bidirectional,left,Bank 4
+M1,IOB30B/GCLKC_4/LVDS/DQ6,bidirectional,left,Bank 4
+H3,IOB32A/LVDS/DQ6,bidirectional,left,Bank 4
+H1,IOB32B/LVDS/DQ6,bidirectional,left,Bank 4
+J2,IOB34A/LVDS/DQ6,bidirectional,left,Bank 4
+K1,IOB34B/LVDS/DQ6,bidirectional,left,Bank 4
+H5,IOB35A/DQ6,bidirectional,left,Bank 4
+J4,IOB35B/DQ6,bidirectional,left,Bank 4
+K3,IOB36A/LVDS/DQ6,bidirectional,left,Bank 4
+K2,IOB36B/LVDS/DQ6,bidirectional,left,Bank 4
+J5,IOB37A/DQS6,bidirectional,left,Bank 4
+K6,IOB37B/DQS6,bidirectional,left,Bank 4
+L1,IOB38A/LVDS/DQ6,bidirectional,left,Bank 4
+L3,IOB38B/LVDS/DQ6,bidirectional,left,Bank 4
+K4,IOB39A/DQ6,bidirectional,left,Bank 4
+L5,IOB39B/DQ6,bidirectional,left,Bank 4
+K5,IOB40A/LVDS/DQ6,bidirectional,left,Bank 4
+L4,IOB40B/LVDS/DQ6,bidirectional,left,Bank 4
+N2,IOB41A/DQ6,bidirectional,right,Bank 4
+P1,IOB41B/DQ6,bidirectional,right,Bank 4
+M3,IOB42A/LVDS/DQ6,bidirectional,right,Bank 4
+N1,IOB42B/LVDS/DQ6,bidirectional,right,Bank 4
+M2,IOB43A/DQ6,bidirectional,right,Bank 4
+N3,IOB43B/DQ6,bidirectional,right,Bank 4
+R1,IOB44A/LVDS/DQ6,bidirectional,right,Bank 4
+P2,IOB44B/LVDS/DQ6,bidirectional,right,Bank 4
+P4,IOB45A/DQ6,bidirectional,right,Bank 4
+T4,IOB45B/DQ6,bidirectional,right,Bank 4
+R3,IOB48A/LVDS/DQS7,bidirectional,right,Bank 4
+T2,IOB48B/LVDS/DQS7,bidirectional,right,Bank 4
+P5,IOB50A/LVDS/DQ7,bidirectional,right,Bank 4
+R5,IOB50B/LVDS/DQ7,bidirectional,right,Bank 4
+R4,IOB52A/LVDS/DQ7,bidirectional,right,Bank 4
+T3,IOB52B/LVDS/DQ7,bidirectional,right,Bank 4
+R6,IOB54A/LVDS/DQ7,bidirectional,right,Bank 4
+T5,IOB54B/LVDS/DQ7,bidirectional,right,Bank 4
+J7,VCCIO4,power_in,right,Bank 4
+M4,VCCIO4,power_in,right,Bank 4
+A4,IOB2A/LVDS/DQ4,bidirectional,left,Bank 5
+C5,IOB2B/LVDS/DQ4,bidirectional,left,Bank 5
+D6,IOB3A/DQ4,bidirectional,left,Bank 5
+E7,IOB3B/DQ4,bidirectional,left,Bank 5
+A3,IOB4A/LVDS/DQ4,bidirectional,left,Bank 5
+B4,IOB4B/LVDS/DQ4,bidirectional,left,Bank 5
+A5,IOB7A/DQ4,bidirectional,left,Bank 5
+B6,IOB7B/DQ4,bidirectional,left,Bank 5
+B1,IOB8A/LVDS/DQ4,bidirectional,left,Bank 5
+C2,IOB8B/LVDS/DQ4,bidirectional,left,Bank 5
+D3,IOB9A/DQS4,bidirectional,left,Bank 5
+D1,IOB9B/DQS4,bidirectional,left,Bank 5
+E2,IOB12A/LVDS/DQ5,bidirectional,left,Bank 5
+E3,IOB12B/LVDS/DQ5,bidirectional,left,Bank 5
+B3,IOB13A/DQ5,bidirectional,left,Bank 5
+A2,IOB13B/DQ5,bidirectional,left,Bank 5
+C1,IOB14A/LVDS/DQ5,bidirectional,left,Bank 5
+D2,IOB14B/LVDS/DQ5,bidirectional,left,Bank 5
+E1,IOB16A/LVDS/DQ5,bidirectional,right,Bank 5
+F2,IOB16B/LVDS/DQ5,bidirectional,right,Bank 5
+F4,IOB18A/LVDS/DQ5,bidirectional,right,Bank 5
+G6,IOB18B/LVDS/DQ5,bidirectional,right,Bank 5
+F3,IOB19A/DQ5,bidirectional,right,Bank 5
+F1,IOB19B/DQ5,bidirectional,right,Bank 5
+G5,IOB20A/LVDS/DQ5,bidirectional,right,Bank 5
+G4,IOB20B/LVDS/DQ5,bidirectional,right,Bank 5
+G2,IOB21A/DQS5,bidirectional,right,Bank 5
+G3,IOB21B/DQS5,bidirectional,right,Bank 5
+F5,IOB22A/LVDS/DQ5,bidirectional,right,Bank 5
+H6,IOB22B/LVDS/DQ5,bidirectional,right,Bank 5
+G1,IOB24A/LVDS/DQ5,bidirectional,right,Bank 5
+H2,IOB24B/LVDS/DQ5,bidirectional,right,Bank 5
+H4,IOB26A/LVDS/DQ5,bidirectional,right,Bank 5
+J6,IOB26B/LVDS/DQ5,bidirectional,right,Bank 5
+J1,IOB27A/GCLKT_5/DQ5,bidirectional,right,Bank 5
+J3,IOB27B/GCLKC_5/DQ5,bidirectional,right,Bank 5
+E4,VCCIO5,power_in,right,Bank 5
+H7,VCCIO5,power_in,right,Bank 5
+C8,IOL29A/GCLKT_6/LVDS/DQ2,bidirectional,left,Bank 6
+A8,IOL29B/GCLKC_6/LVDS/DQ2,bidirectional,left,Bank 6
+F9,IOL31A/LVDS/DQ2,bidirectional,left,Bank 6
+E11,IOL31B/LVDS/DQ2,bidirectional,left,Bank 6
+B9,IOL33A/LVDS/DQ2,bidirectional,left,Bank 6
+A10,IOL33B/LVDS/DQ2,bidirectional,left,Bank 6
+F8,IOL35A/LVDS/DQ2,bidirectional,left,Bank 6
+D9,IOL35B/LVDS/DQ2,bidirectional,left,Bank 6
+D8,IOL38A/LVDS/DQ2,bidirectional,left,Bank 6
+E9,IOL38B/LVDS/DQ2,bidirectional,left,Bank 6
+B7,IOL40A/LVDS/DQ2,bidirectional,right,Bank 6
+C7,IOL40B/LVDS/DQ2,bidirectional,right,Bank 6
+F7,IOL45A/LPLL2_T_in/DQ2,bidirectional,right,Bank 6
+E8,IOL45B/LPLL2_C_in/DQ2,bidirectional,right,Bank 6
+C4,IOL47A/LPLL2_T_fb/LVDS/DQ3,bidirectional,right,Bank 6
+B5,IOL47B/LPLL2_C_fb/LVDS/DQ3,bidirectional,right,Bank 6
+E6,IOL53A/LVDS/DQ3,bidirectional,right,Bank 6
+D7,IOL53B/LVDS/DQ3,bidirectional,right,Bank 6
+D5,VCCIO6,power_in,right,Bank 6
+B14,IOL2A/LVDS/DQ0,bidirectional,left,Bank 7
+A15,IOL2B/LVDS/DQ0,bidirectional,left,Bank 7
+C12,IOL7A/LPLL1_T_in/DQ0,bidirectional,left,Bank 7
+B12,IOL7B/LPLL1_C_in/DQ0,bidirectional,left,Bank 7
+B13,IOL8A/LPLL1_T_fb/LVDS/DQ0,bidirectional,left,Bank 7
+A14,IOL8B/LPLL1_C_fb/LVDS/DQ0,bidirectional,left,Bank 7
+F10,IOL11A/LVDS/DQ1,bidirectional,left,Bank 7
+B11,IOL13A/LVDS/DQ1,bidirectional,left,Bank 7
+A12,IOL13B/LVDS/DQ1,bidirectional,right,Bank 7
+A11,IOL15A/LVDS/DQ1,bidirectional,right,Bank 7
+C11,IOL15B/LVDS/DQ1,bidirectional,right,Bank 7
+D10,IOL17A/LVDS/DQ1,bidirectional,right,Bank 7
+E10,IOL17B/LVDS/DQ1,bidirectional,right,Bank 7
+D11,IOL22A/LVDS/DQS1,bidirectional,right,Bank 7
+A9,IOL27A/GCLKT_7/DQ1,bidirectional,right,Bank 7
+C9,IOL27B/GCLKC_7/DQ1,bidirectional,right,Bank 7
+D12,VCCIO7,power_in,right,Bank 7
+G9,VCCIO7,power_in,right,Bank 7
+L7,EXTR,passive,left,Power
+A1,VCC,power_in,top,Power
+A16,VCC,power_in,top,Power
+G7,VCC,power_in,top,Power
+K10,VCC,power_in,top,Power
+T1,VCC,power_in,top,Power
+T16,VCC,power_in,top,Power
+G8,VCCX,power_in,top,Power
+K9,VCCX,power_in,top,Power
+G10,VCCPLLL,power_in,top,Power
+K7,VCCPLLR,power_in,top,Power
+B2,VSS,power_in,bottom,Power
+B15,VSS,power_in,bottom,Power
+C3,VSS,power_in,bottom,Power
+C14,VSS,power_in,bottom,Power
+D4,VSS,power_in,bottom,Power
+D13,VSS,power_in,bottom,Power
+E5,VSS,power_in,bottom,Power
+E12,VSS,power_in,bottom,Power
+F6,VSS,power_in,bottom,Power
+F11,VSS,power_in,bottom,Power
+H8,VSS,power_in,bottom,Power
+H9,VSS,power_in,bottom,Power
+J8,VSS,power_in,bottom,Power
+J9,VSS,power_in,bottom,Power
+L6,VSS,power_in,bottom,Power
+L11,VSS,power_in,bottom,Power
+M5,VSS,power_in,bottom,Power
+M12,VSS,power_in,bottom,Power
+N4,VSS,power_in,bottom,Power
+N13,VSS,power_in,bottom,Power
+P3,VSS,power_in,bottom,Power
+P14,VSS,power_in,bottom,Power
+R2,VSS,power_in,bottom,Power
+R15,VSS,power_in,bottom,Power

@@ -1,0 +1,27 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "connector"
+status = "generated"
+symbol = "x12lib:Conn_02x45_Odd_Even_MountingPin"
+footprint = "x12lib:Hirose_DF40C-90DP-0.4V_2x45-1MP_P0.4mm"
+copied_from = "Connector_Hirose_DF40:Hirose_DF40C-90DP-0.4V_2x45-1MP_P0.4mm"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Connector_Hirose_DF40; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, DF40C_90DP_0-4V.step"
+used_for = "3D model, placed by the pads"
+
+[[expected]]
+rule = "F6.3"
+reason = "as in the official footprint"
+[files]
+"x12lib.kicad_symdir/Conn_02x45_Odd_Even_MountingPin.kicad_sym" = "f0f79bff9a11a618ee0bef13dd8a4087d2ac2c9bf514ffbef58e138f26fa38d3"
+"x12lib.pretty/Hirose_DF40C-90DP-0.4V_2x45-1MP_P0.4mm.kicad_mod" = "31787aeabdec88b1ff5ad6c7120fce7ab6ed83dedd4fa35ff5a0aa6a6e87747c"
+"x12lib.3dshapes/Hirose_DF40C-90DP-0.4V_2x45-1MP_P0.4mm.step" = "3784b425c3a1c2db6f9229e45eada28d6e8fdb139a59fe2a1a33893af0ec94ca"

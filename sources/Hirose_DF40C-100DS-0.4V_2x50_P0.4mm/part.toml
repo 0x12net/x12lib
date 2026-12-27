@@ -1,0 +1,23 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "connector"
+status = "generated"
+symbol = "x12lib:Conn_02x50_Odd_Even"
+footprint = "x12lib:Hirose_DF40C-100DS-0.4V_2x50_P0.4mm"
+copied_from = "Connector_Hirose_DF40:Hirose_DF40C-100DS-0.4V_2x50_P0.4mm"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Connector_Hirose_DF40; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, DF40C_100DS_0-4V.step"
+used_for = "3D model, placed by the pads"
+[files]
+"x12lib.kicad_symdir/Conn_02x50_Odd_Even.kicad_sym" = "fd4af490a3eb15a65d8f0ecb845cda81774def3d8be10ef28fe6e2bade63d02f"
+"x12lib.pretty/Hirose_DF40C-100DS-0.4V_2x50_P0.4mm.kicad_mod" = "e9a7c9ad004d98b2cb86c2ace0593fbf93e5b3d6da2c7b2828db14252fc74a82"
+"x12lib.3dshapes/Hirose_DF40C-100DS-0.4V_2x50_P0.4mm.step" = "dba37971e28389011f22bbda0a6b57ba5f8678b0b643a95ed294114efd44ff06"

@@ -1,0 +1,36 @@
+# Hole 0.9 mm and pad 1.5 mm: as in the old library, by the decision of the owner. EasyEDA has 1.3 mm and 2 mm.
+type = "antenna"
+status = "generated"
+symbol = "Device:Antenna"
+footprint = "x12lib:Antenna_GNSS_Patch_25x25x4mm"
+mpn = ["BWGNSCNX25-25W4"]
+lcsc = ["C784398"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/e4521362a3373789657b0b5bdabf1355.pdf"
+used_for = "body, height and pin length (p. 6)"
+revision = "2025-08-21"
+accessed = 2026-12-26
+sha256 = "d13e1dc7702f6178cdd6c6360c12ffaefd769b2e043310c5c53ae842bea1941b"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C784398"
+used_for = "pin 2.5 mm off the centre"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "hole and pad; 3D model, its pin is 3 mm long, the datasheet gives 1.5 mm"
+
+[[doubt]]
+risk = "fit"
+what = "the diameter of the feed pin is not in the datasheet: the 0.9 mm hole (kept by the owner) may be tight, EasyEDA has 1.3 mm; the pin position is from EasyEDA"
+check = "measure the pin of a sample"
+[files]
+"x12lib.pretty/Antenna_GNSS_Patch_25x25x4mm.kicad_mod" = "01f2c37dd0d4c6c485cad18d2a1c0fc9337d64be5816eb12d64d69b6820e5b03"
+"x12lib.3dshapes/Antenna_GNSS_Patch_25x25x4mm.step" = "6cff34e134c47c50504765ebbf573917e42ef4f975508ec76f5d8b404ee237d5"

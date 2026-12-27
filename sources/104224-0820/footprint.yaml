@@ -1,0 +1,23 @@
+nanoSIM_Molex_104224-0820:
+  description: "Molex 104224-0820 nanoSIM card socket, push-pull, 6 contacts, without switch, height 1.11mm"
+  datasheet: "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/104/104224/1042240820_sd.pdf"
+  tags: "connector nanoSIM SIM card socket Molex SMD"
+  smd_tht: smd
+  courtyard: 0.5
+  arrow_points: WEST
+  at: [-4.875, 6.15]
+  size: [9.75, 12.3]
+  pins: [
+    ["smd", "1", 4.9, -1.9, 1, 0.8],
+    ["smd", "2", 4.9, -0.7, 1, 0.8],
+    ["smd", "3", -4.9, -1.9, 1, 0.8],
+    ["smd", "5", 4.9, 0.5, 1, 0.8],
+    ["smd", "6", -4.9, -0.7, 1, 0.8],
+    ["smd", "7", -4.9, 0.5, 1, 0.8],
+    ["smd", "SH", -5.1, 2.45, 1, 2.3],
+    ["smd", "SH", -5.1, -4.75, 1, 2.3],
+    ["smd", "SH", 5.1, 2.45, 1, 2.3],
+    ["smd", "SH", 5.1, -4.75, 1, 2.3],
+    ["smd", "MP", -1.82, 6.375, 1.1, 1],
+    ["smd", "MP", 1.82, 6.375, 1.1, 1]
+  ]

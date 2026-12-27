@@ -1,0 +1,38 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "sensor"
+status = "generated"
+symbol = "Sensor_Humidity:HDC1080"
+footprint = "x12lib:Texas_PWSON-N6"
+copied_from = "Package_SON:Texas_PWSON-N6"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Package_SON; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, HDC1080.step"
+used_for = "3D model, placed by the pads"
+
+[[expected]]
+rule = "F5.1"
+reason = "as in the official footprint"
+
+[[expected]]
+rule = "F5.2"
+reason = "as in the official footprint"
+
+[[expected]]
+rule = "F5.3"
+reason = "as in the official footprint"
+
+[[expected]]
+rule = "F6.3"
+reason = "as in the official footprint"
+[files]
+"x12lib.pretty/Texas_PWSON-N6.kicad_mod" = "0abcf08f1fa814b6a9bf15faddac65ac44c58c89beb297d4865305deab4e2f51"
+"x12lib.3dshapes/Texas_PWSON-N6.step" = "85ab3815a6acf7f7bb7ee068c75d4db69d8efd52bc18ba8172225aea250f4b7a"

@@ -1,0 +1,26 @@
+type = "rf"
+status = "checked"
+symbol = "x12lib:FM11NC08S"
+footprint = "Package_DFN_QFN:DFN-10-1EP_3x3mm_P0.5mm_EP1.65x2.38mm"
+mpn = ["FM11NC08S-DN-T-G"]
+lcsc = ["C182885"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/263e9041cf9d4c98ac0da526be753719.pdf"
+used_for = "pins (p. 6 and 7), package: exposed pad 1.6 to 1.8 x 2.3 to 2.5 mm (p. 9). The exposed pad has no description"
+revision = "1.0, 2014-02"
+accessed = 2026-12-26
+sha256 = "6771ba274a58977ce1cc431035184f5a3df2ec14d800b29fdd3487b753d9b674"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "pin names compared"
+
+[[expected]]
+rule = "S4.2"
+reason = "not a power converter: the outputs are internal supplies"
+[files]
+"x12lib.kicad_symdir/FM11NC08S.kicad_sym" = "2c0854213d8cdb2b67fbb707187b07f5665070d88da4186f585e7ef55b7f6e31"

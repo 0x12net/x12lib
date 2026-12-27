@@ -1,0 +1,32 @@
+type = "fuse"
+status = "checked"
+symbol = "Device:Fuse_Small"
+footprint = "x12lib:Fuseholder_Cylinder-5x20mm_FH-101C_P21.00mm_Horizontal_Closed"
+mpn = ["FH-101C", "FH-101"]
+# the drawing gives no holes: 1.8 mm is for the 1.5 x 0.5 mm terminal
+
+[[source]]
+kind = "datasheet"
+url = "https://static.chipdip.ru/lib/273/DOC000273180.pdf"
+used_for = "body, cover, terminals and their pitch (p. 1)"
+accessed = 2026-12-26
+sha256 = "aebdf3908f61c4a92470507cbdc44a7328d660c6170bbcfeb9ea7f53ffaf8562"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model; terminal thickness 0.5 mm was measured in it"
+
+[[expected]]
+rule = "F7.3"
+reason = "two-terminal part without polarity: no pad is marked as pin 1"
+
+[[doubt]]
+risk = "fit"
+what = "the drawing gives no holes: 1.8 mm is for the 1.5 x 0.5 mm terminal"
+check = "measure a sample"
+
+[files]
+"x12lib.pretty/Fuseholder_Cylinder-5x20mm_FH-101C_P21.00mm_Horizontal_Closed.kicad_mod" = "8532232db51324c11696173911d526e027ac0a0c52950f3447dc0197fc079422"
+"x12lib.3dshapes/Fuseholder_Cylinder-5x20mm_FH-101C_P21.00mm_Horizontal_Closed.step" = "88b3d7810f582e9f320d41f3270a49bfe799140c586ec7c073a616aee7d9a62b"

@@ -1,0 +1,22 @@
+type = "connector"
+status = "checked"
+symbol = "Connector:RJ12"
+footprint = "x12lib:RJ12_TE_5520258-3_Vertical"
+mpn = ["5520258-3", "5520258-4"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=5520258&DocType=Customer+Drawing&DocLang=English"
+used_for = "holes, contact 1, body (sheet 1)"
+revision = "Rev. B1, 2011-03"
+accessed = 2026-12-26
+sha256 = "98c539df75c7174d646969b4bdcd5d6cadd9f294c51ba15588ff368a515a9de4"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model (5520258-3 by TraceParts), compared with the drawing"
+[files]
+"x12lib.pretty/RJ12_TE_5520258-3_Vertical.kicad_mod" = "e75728106ccd3fa8865017cabd74e90e6d40529b9936ecc46a36cc168166294d"
+"x12lib.3dshapes/RJ12_TE_5520258-3_Vertical.step" = "2cb437550953bf3913efdc753f036b6a46f713673b0f59d6de866f042d6d4cb1"

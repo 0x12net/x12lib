@@ -1,0 +1,39 @@
+# -A, -B, -C are packaging only. Keep-out for tracks and vias under the grounded shell (hatched area of the drawing); copper fill is allowed for GND.
+type = "connector"
+status = "checked"
+symbol = "Connector_Generic_MountingPin:Conn_01x30_MountingPin"
+footprint = "x12lib:KEL_USL00-30L_1x30-1MP_P0.4mm_Horizontal"
+mpn = ["USL00-30L-A", "USL00-30L-B", "USL00-30L-C"]
+lcsc = ["C5730171", "C17702332"]
+
+[[source]]
+kind = "datasheet"
+url = "https://kelconnectors.com/wp-content/uploads/assets/product/drawing/pdf/w_P39387_USL00-xxL-x.pdf"
+used_for = "body and land pattern"
+revision = "P39387 rev. 4, 2017-08-10"
+accessed = 2026-12-26
+sha256 = "fec85d91303260fc3ec88c75825ce93a36779963d2918e5aefb15ac998e95270"
+
+[[source]]
+kind = "datasheet"
+url = "https://kelconnectors.com/wp-content/uploads/assets/product/catalog/pdf/c_usl_en.pdf"
+used_for = "number of contact 1 (p. 2)"
+accessed = 2026-12-26
+sha256 = "37081521b589e954b08e2680aa81da1682bfa8f674401a58a5028110394886dc"
+
+[[source]]
+kind = "model"
+url = "https://kelconnectors.com/wp-content/uploads/assets/product/cad/P39377_USL00-30L_s.zip"
+used_for = "3D model"
+accessed = 2026-12-26
+sha256 = "a750b92845ee56b88c0014ffaff5e327ca9de68b7856b7456624f310ee32a40d"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C17702332"
+used_for = "second source for the land pattern"
+accessed = 2026-12-26
+[files]
+"x12lib.pretty/KEL_USL00-30L_1x30-1MP_P0.4mm_Horizontal.kicad_mod" = "672b6393459a618ff29ddd600faf907ae3c65802541a6065f7b39d08bf8b81ff"
+"x12lib.3dshapes/KEL_USL00-30L_1x30-1MP_P0.4mm_Horizontal.step" = "f1dae59fb26b15a1c34c874b21cdb7e5aaed64c65b1300f38d882ce9c79217c7"

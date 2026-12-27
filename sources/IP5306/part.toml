@@ -1,0 +1,41 @@
+type = "regulator"
+status = "checked"
+symbol = "x12lib:IP5306"
+footprint = "x12lib:HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.3x2.3mm"
+copied_from = "Package_SO:HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.3x2.3mm"
+mpn = ["IP5306"]
+lcsc = ["C181692"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/309666add984eaea02a8f06d99102496.pdf"
+used_for = "pins (p. 2), package (p. 10): exposed pad 2.09x2.09 mm"
+revision = "V1.10, 2016"
+accessed = 2026-12-26
+sha256 = "76818e77bf2002bf361c2f865ac4bd59a622afb18551f056dce546f4fdc89a1f"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers and names; differences settled by the datasheet"
+accessed = 2026-12-26
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Package_SO; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "other"
+note = "model generator of the official KiCad library"
+used_for = "3D model; body, pitch and exposed pad as in the footprint, lead size and height typical of the package (model.yaml)"
+
+[[expected]]
+rule = "F6.3"
+reason = "as in the official footprint"
+[files]
+"x12lib.kicad_symdir/IP5306.kicad_sym" = "acc8bebb5406963e17c7b5c25860004a491160fc2a16b0c8c465b047395aaf53"
+"x12lib.pretty/HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.3x2.3mm.kicad_mod" = "a6e76d550e35957f3f9f174b7156f1c0074a75d37dc9b9d973c10d065622ec44"
+"x12lib.3dshapes/HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.3x2.3mm.step" = "2143b6d2487f1c877c5587bff9b4b69db2b00ae087f2411fdf87529c835983fa"

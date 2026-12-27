@@ -1,0 +1,35 @@
+# Pins 1 and 3 are the winding starts (marked with a star in the datasheet).
+type = "transformer"
+status = "checked"
+symbol = "Device:Transformer_1P_1S"
+footprint = "x12lib:Transformer_Zeming_ZMPT107-1"
+mpn = ["ZMPT107-1"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/55738d9bd8b1cd14c1b14cc02242e620.pdf"
+used_for = "body, pins, windings (p. 3)"
+revision = "2025-05-15"
+accessed = 2026-12-26
+sha256 = "4c0981589974e3df3a692dede864026f3d6bcd8bedcd0093527c0ef627f5a812"
+
+[[source]]
+kind = "model"
+url = "https://www.lcsc.com/product-detail/C125191.html"
+note = "EasyEDA model of C125191"
+used_for = "3D model (it carries the EasyEDA logo); pads compared with its footprint"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "which part; its 3D model is 12 mm high, the part is 18.2 mm"
+
+[[doubt]]
+risk = "function"
+what = "the datasheet does not say whether the pin drawing is a top or a bottom view; a mirrored part has both windings reversed, the phase stays right"
+check = "check pins 1 and 3 (winding starts) on a sample"
+[files]
+"x12lib.pretty/Transformer_Zeming_ZMPT107-1.kicad_mod" = "876ec36ea97b4a06ba304bff8af41ed9d362e6a88876cac90ffc37ab0701f02b"
+"x12lib.3dshapes/Transformer_Zeming_ZMPT107-1.step" = "944557b44ff4718e66de6019a16520a273181136e3fcf818202bd54fb2cb4319"

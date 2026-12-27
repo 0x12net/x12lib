@@ -1,0 +1,37 @@
+type = "driver"
+status = "checked"
+symbol = "x12lib:PWD13F60"
+footprint = "x12lib:ST_VFQFPN-28_10x13mm_PWD13F60"
+mpn = ["PWD13F60", "PWD13F60TR"]
+lcsc = ["C2969893", "C2653454"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.st.com/resource/en/datasheet/pwd13f60.pdf"
+used_for = "pins (p. 4 and 5), body and leads (p. 18-22), land pattern (p. 24)"
+revision = "DocID030865 Rev 2"
+accessed = 2026-12-26
+sha256 = "d8cd1ee31ea01c5eb81c0edbb749f43bb1a0ba8d8b089ababa7e3086972e07be"
+
+[[source]]
+kind = "model"
+note = "made by model.py from the drawings on p. 18-22"
+used_for = "3D model"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+
+[[expected]]
+rule = "F6.3"
+reason = "large lands: copper and mask only, the paste is in separate windows"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of pins with one name on one net"
+[files]
+"x12lib.kicad_symdir/PWD13F60.kicad_sym" = "48c07c07af7b8dc41a61b0f654741871200b6e3af14c83403ba877deee6b2e76"
+"x12lib.pretty/ST_VFQFPN-28_10x13mm_PWD13F60.kicad_mod" = "59a00f73adc7185ba43b62710a35c74420f57951c369d9e2efe269c7ea798f60"
+"x12lib.3dshapes/ST_VFQFPN-28_10x13mm_PWD13F60.step" = "cecc4ad136f5eb67d8ea6fbe19d2929c33728b0a40d1d9f941c6f15291ed6725"

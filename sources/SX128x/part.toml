@@ -1,0 +1,30 @@
+type = "rf"
+status = "checked"
+symbol = "x12lib:SX128x"
+footprint = "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
+mpn = ["SX1280IMLTRT", "SX1281IMLTRT"]
+lcsc = ["C125969", "C2151551"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/a45ba65d2c8690c33c912536eaac205e.pdf"
+used_for = "pins (table 2-1, p. 17), package (p. 152), land pattern (p. 153). The exposed pad is pin 0 there, 25 here"
+revision = "DS.SX1280-1.W.APP Rev. 3.2, 2020-03"
+accessed = 2026-12-26
+sha256 = "ff541551f0d9ac7cb84c96d0ac0e364c68689fdf4ba3d38b0ad5562b45e1fa5c"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "pin names compared"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of supply and ground pins"
+
+[[expected]]
+rule = "S4.2"
+reason = "not a power converter: the outputs are internal supplies"
+[files]
+"x12lib.kicad_symdir/SX128x.kicad_sym" = "2d98fa653ed3471fe20bf767eff423dbec5cf7d6eb2312644d24504538229876"

@@ -1,0 +1,36 @@
+# The chip of the RM3100 and RM2100 sensor suites is MagI2C, part number 13156.
+# The coils are separate parts: PN13104 (Sen-XY-f, X and Y) and PN13101 (Sen-Z-f, Z).
+type = "sensor"
+status = "checked"
+symbol = "x12lib:RM3100"
+footprint = "x12lib:QFN-28_4x4mm_P0.4mm"
+mpn = ["13156"]
+
+[[source]]
+kind = "datasheet"
+url = "https://pnicorp.com/wp-content/uploads/RM3100-Sensor-Suite-User-Manual-R07-1.pdf"
+used_for = "package (p. 12), pins (table 4-1, p. 21). The exposed pad is not connected and PNI recommends not to solder it: no land here"
+revision = "1017252 R07, 2016-06"
+accessed = 2026-12-26
+sha256 = "910f33d3f275d37e98e44ee385dae548648e9d4bcb25b3979a9174939f8982f3"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "symbol layout; names, types, fields corrected by the datasheet"
+
+[[source]]
+kind = "model"
+url = "https://gitlab.com/kicad/libraries/kicad-packages3D"
+note = "KiCad 10 Package_DFN_QFN/QFN-28-1EP_4x4mm_P0.4mm_EP2.4x2.4mm.step"
+used_for = "3D model; its exposed pad is 2.4 mm, the drawing gives 2.5 mm"
+accessed = 2026-12-26
+
+[[expected]]
+rule = "S3.1"
+reason = "warning only: pins kept on the 100 mil grid, half a step off the centre"
+[files]
+"x12lib.kicad_symdir/RM3100.kicad_sym" = "685ecf6dd1a19cb0bd121e9ff8c8a43907707c1609b2749e3509a78574b08e03"
+"x12lib.pretty/QFN-28_4x4mm_P0.4mm.kicad_mod" = "9a9a833a675c602382920c34e65bdf1af9b4e6560bedcc48b8a71bb5fc12e618"
+"x12lib.3dshapes/QFN-28_4x4mm_P0.4mm.step" = "0b42fb5f31ab9718d1588ad44b5a0e56ecaa6b053899e6e55df661d0922543f6"

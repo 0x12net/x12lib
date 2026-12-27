@@ -1,0 +1,22 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "fuse"
+status = "generated"
+symbol = "Device:Fuse_Small"
+footprint = "x12lib:Fuse_2920_7451Metric"
+copied_from = "Fuse:Fuse_2920_7451Metric"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Fuse; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, FUSE-2920.step"
+used_for = "3D model, placed by the pads"
+[files]
+"x12lib.pretty/Fuse_2920_7451Metric.kicad_mod" = "b7b0647ff63d8f242c7d8e2e817fc6a9328ff76b432571e777bbea7b478c0d21"
+"x12lib.3dshapes/Fuse_2920_7451Metric.step" = "0402fcb06b62eea18cb313f29c78e2bafe7c33778271c17ca61e0cec4a36f962"

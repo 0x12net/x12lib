@@ -1,0 +1,23 @@
+RJ45_TE_100616-x_Vertical:
+  description: "1 Port RJ45 8P8C modular jack, top entry, shielded, with panel stops, through hole"
+  datasheet: "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=100616&DocType=Customer+Drawing&DocLang=English"
+  tags: "connector RJ45 8P8C modular jack ethernet vertical"
+  smd_tht: tht
+  courtyard: 0.5
+  # Sheet 2 is the CIRCUIT side view: mirrored here. Pegs: 9.3 from the rear and 3.4 from the front of the housing (12.7), the shield 13.4 is centred on it; 18.0 wide over the panel stops (sheet 1).
+  at: [-9.0, 6.7]
+  size: [18.0, 13.4]
+  pins: [
+    ["thtr", "1", -4.445, 3.41, 1.5, 1.5, 0.9],
+    ["tht", "2", -3.175, 5.95, 1.5, 0, 0.9],
+    ["tht", "3", -1.905, 3.41, 1.5, 0, 0.9],
+    ["tht", "4", -0.635, 5.95, 1.5, 0, 0.9],
+    ["tht", "5", 0.635, 3.41, 1.5, 0, 0.9],
+    ["tht", "6", 1.905, 5.95, 1.5, 0, 0.9],
+    ["tht", "7", 3.175, 3.41, 1.5, 0, 0.9],
+    ["tht", "8", 4.445, 5.95, 1.5, 0, 0.9],
+    ["tht", "SH", -7.875, 0.0, 2.5, 0, 1.6],
+    ["tht", "SH", 7.875, 0.0, 2.5, 0, 1.6],
+    ["npth", "", -5.715, -2.95, 3.25, 0, 3.25],
+    ["npth", "", 5.715, -2.95, 3.25, 0, 3.25]
+  ]

@@ -1,0 +1,22 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "connector"
+status = "generated"
+symbol = "Connector_Generic:Conn_02x02_Top_Bottom"
+footprint = "x12lib:Molex_Mini-Fit_Jr_5566-04A_2x02_P4.20mm_Vertical"
+copied_from = "Connector_Molex:Molex_Mini-Fit_Jr_5566-04A_2x02_P4.20mm_Vertical"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Connector_Molex; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, Molex_Mini-Fit_Jr_5566-04A_2x02_P4.20mm_Vertical.stp"
+used_for = "3D model, placed by the pads"
+[files]
+"x12lib.pretty/Molex_Mini-Fit_Jr_5566-04A_2x02_P4.20mm_Vertical.kicad_mod" = "4c6d3a62046855c0cbce23f8fa007914d6389f0b53fcc779b3a91b22a4a2e647"
+"x12lib.3dshapes/Molex_Mini-Fit_Jr_5566-04A_2x02_P4.20mm_Vertical.step" = "77bb3795bada0e99f1e4323277280e9e1237837019a4c70d0696e4e51cff22f0"

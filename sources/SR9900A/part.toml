@@ -1,0 +1,26 @@
+type = "interface"
+status = "checked"
+symbol = "x12lib:SR9900A"
+footprint = "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm"
+mpn = ["SR9900A", "SR9900AI"]
+lcsc = ["C521278"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/a86ba95b510208288df9157103ffaa26.pdf?productCode=C521278"
+used_for = "pins (p. 3 and 4), package QFN24 (p. 8)"
+revision = "V0.6, 2019-10-30"
+accessed = 2026-12-26
+sha256 = "153531cb1c1df4ac7b5ab667b31052c8958429a606a5b30b820cd83a790e77f5"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of pins with one name on one net"
+[files]
+"x12lib.kicad_symdir/SR9900A.kicad_sym" = "76704080ec9ae8b9519b9e71dab5004f6a966ec00cdd57b194d51dfba1515878"

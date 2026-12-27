@@ -1,0 +1,17 @@
+Transformer_TDK_ALT4532M:
+  description: "LAN pulse transformer, 1CT:1CT, TDK ALT4532M, 4.5x3.2mm"
+  datasheet: "https://product.tdk.com/en/system/files/dam/doc/product/transformer/transformer/lan/catalog/trans_alt_en.pdf#page=3"
+  tags: "transformer pulse LAN Ethernet TDK ALT"
+  arrow_points: NORTH
+  smd_tht: smd
+  courtyard: 0.25
+  at: [-2.25, 1.6]
+  size: [4.5, 3.2]
+  pins: [
+    ["smd", "1", -1.99, -1.35, 1.2, 0.41],
+    ["smd", "2", -1.99, -0.7, 1.2, 0.41],
+    ["smd", "3", -1.99, 1.35, 1.2, 0.5],
+    ["smd", "4", 1.99, 1.35, 1.2, 0.41],
+    ["smd", "5", 1.99, 0.7, 1.2, 0.41],
+    ["smd", "6", 1.99, -1.35, 1.2, 0.5]
+  ]

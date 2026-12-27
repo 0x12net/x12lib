@@ -1,0 +1,12 @@
+Kinghelm_KH-PG2010005-DZ_D2.0mm_H10.0mm:
+  description: "Kinghelm KH-PG2010005-DZ spring-loaded (pogo) contact pin, SMD, D2.0 mm base, H10.0 mm"
+  datasheet: "https://datasheet.lcsc.com/datasheet/pdf/a8d1287c1483aaf7ceba5a1c3a14e1b8.pdf"
+  tags: "connector pogo pin spring contact Kinghelm SMD"
+  smd_tht: smd
+  automatic_pin1_mark: false
+  pad_shape: circle
+  at: [-1.0, 1.0]
+  size: [2.0, 2.0]
+  pins: [
+    ["smd", "1", 0, 0, 2.4, 2.4]
+  ]

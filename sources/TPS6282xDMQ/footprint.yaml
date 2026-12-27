@@ -1,0 +1,16 @@
+Texas_DMQ0006A_VSON-HR-6_1.5x1.5mm_P0.5mm:
+  description: "Texas Instruments DMQ0006A, VSON-HR, 6 pin, 1.5x1.5x1.0mm body, 0.5mm pitch"
+  datasheet: "https://www.ti.com/lit/ds/symlink/tps62825.pdf#page=32"
+  tags: "regulator Texas DMQ VSON-HR NoLead"
+  smd_tht: smd
+  courtyard: 0.25
+  at: [-0.75, 0.75]
+  size: [1.5, 1.5]
+  pins: [
+    ["smd", "1", -0.65,  0.5, 0.6, 0.25],
+    ["smd", "2", -0.65,  0.0, 0.6, 0.25],
+    ["smd", "3", -0.65, -0.5, 0.6, 0.25],
+    ["smd", "4",  0.45, -0.5, 1.0, 0.2],
+    ["smd", "5",  0.45,  0.0, 1.0, 0.2],
+    ["smd", "6",  0.45,  0.5, 1.0, 0.2]
+  ]

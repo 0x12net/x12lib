@@ -1,0 +1,54 @@
+type = "regulator"
+status = "checked"
+symbol = "x12lib:IP6559"
+footprint = "x12lib:QFN-48-1EP_7x7mm_P0.5mm_EP5.45x5.45mm"
+copied_from = "Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.45x5.45mm"
+mpn = ["IP6559", "IP6559-C", "IP6559-AC"]
+lcsc = ["C5140592", "C5124802"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/171e25b1e79fbab3f088b438529f8a37.pdf"
+used_for = "pins (p. 2 and 3), package (p. 18 and 19): exposed pad 5.4 mm"
+revision = "V1.3, 2021"
+accessed = 2026-12-26
+sha256 = "08a96ee28c61964dab95d109fcde3dd4eb01bd371ef2d3fce8232cbf8ba8c85b"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers and names; differences settled by the datasheet"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Package_DFN_QFN; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "other"
+note = "model generator of the official KiCad library"
+used_for = "3D model; body, pitch and exposed pad as in the footprint, lead size and height typical of the package (model.yaml)"
+
+[[expected]]
+rule = "S4.2"
+reason = "outputs of the internal 5V and 3.3V regulators stand at the top as supply pins, the right side holds the power stage"
+
+[[expected]]
+rule = "S4.3"
+reason = "the hidden pins of a stack are pads of the same net (repeated numbers in the datasheet pin table)"
+
+[[expected]]
+rule = "S4.4"
+reason = "VOUTI, VOUT1 and VOUT2 are current sense inputs, VOUT1G and VOUT2G drive MOSFET gates"
+
+[[expected]]
+rule = "F6.3"
+reason = "as in the official footprint"
+[files]
+"x12lib.kicad_symdir/IP6559.kicad_sym" = "963a728939b0329b6cc00b05c8e43ac645aa466bd75ef6e53d5a8fa46bc8e9a0"
+"x12lib.pretty/QFN-48-1EP_7x7mm_P0.5mm_EP5.45x5.45mm.kicad_mod" = "66c9b5a70ef02402b62b19b335654c37e2aaedae49e12b45fc25f8288d0fb6b4"
+"x12lib.3dshapes/QFN-48-1EP_7x7mm_P0.5mm_EP5.45x5.45mm.step" = "7ae1c447ed611023baccfcea23771a1af66bd7a545e17fd163bfddc18df222ec"

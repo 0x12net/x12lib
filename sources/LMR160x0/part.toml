@@ -1,0 +1,35 @@
+type = "regulator"
+status = "checked"
+symbol = "x12lib:LMR160x0"
+footprint = "Package_SO:TI_SO-PowerPAD-8"
+mpn = ["LMR16030SDDAR", "LMR16030PDDAR", "LMR16020PDDAR"]
+lcsc = ["C136648", "C90665"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.ti.com/lit/ds/symlink/lmr16030.pdf"
+used_for = "pins (p. 3), package DDA0008B (p. 35)"
+revision = "SNVSAH9B, 2021-03"
+accessed = 2026-12-26
+sha256 = "b5950b13f5096e2bd16dfef9d291a8f5027c0013b31cb4a900cd923be93ed39f"
+
+[[source]]
+kind = "datasheet"
+url = "https://www.ti.com/lit/ds/symlink/lmr16020.pdf"
+used_for = "pins of LMR16020 (p. 3), the same"
+revision = "SNVSAH8A, 2016-05"
+accessed = 2026-12-26
+sha256 = "6d893731e57590b98ea210562d0a47b653ed1e9af378130178fb415ebdb45395"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers and names; differences settled by the datasheet"
+accessed = 2026-12-26
+
+[[expected]]
+rule = "S4.3"
+reason = "the hidden pins of a stack are pads of the same net (repeated numbers in the datasheet pin table): pin 7 and the thermal pad"
+[files]
+"x12lib.kicad_symdir/LMR160x0.kicad_sym" = "314cc412a535e47474678cc6d27adfe289d3f44176997efdebe9c2586a2680c6"

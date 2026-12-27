@@ -1,0 +1,33 @@
+type = "transformer"
+status = "checked"
+symbol = "x12lib:H2450G"
+footprint = "x12lib:Transformer_Ethernet_E-NETTR_H2450G_SO-24_9.0x16.6mm"
+mpn = ["H2450G"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/d19b15806d76f264d1959e4c8eccc168.pdf"
+used_for = "pins, body, leads, land pattern (p. 1); the pins have no names there, only the schematic"
+accessed = 2026-12-26
+sha256 = "1f52a7ebf73925b0556520299423cde2126997e9587e5abd9e751096ec9f2d43"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "symbol drawing"
+
+[[source]]
+kind = "model"
+url = "https://easyeda.com/api/products/C4155005/components"
+note = "EasyEDA footprint and symbol of LCSC C4155005"
+used_for = "3D model; cross-check of the pads"
+accessed = 2026-12-26
+
+[[expected]]
+rule = "S6.1"
+reason = "TR, as the Ethernet transformers of the official library"
+[files]
+"x12lib.kicad_symdir/H2450G.kicad_sym" = "bb45b4ff59026ab3f6cc32edc817bedbd49bce46fce7bd5bbe7da34c742d2476"
+"x12lib.pretty/Transformer_Ethernet_E-NETTR_H2450G_SO-24_9.0x16.6mm.kicad_mod" = "5dab916b5af268cf26d276ffa98553f31ea609022da7a2f60fd6b173df027278"
+"x12lib.3dshapes/Transformer_Ethernet_E-NETTR_H2450G_SO-24_9.0x16.6mm.step" = "922d2ffbce624a19f0725488a989ed2fe137ff22ba31173e640fc931a014bb0f"

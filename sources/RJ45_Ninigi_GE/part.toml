@@ -1,0 +1,22 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "connector"
+status = "generated"
+symbol = "Connector:RJ45_Shielded"
+footprint = "x12lib:RJ45_Ninigi_GE"
+copied_from = "Connector_RJ:RJ45_Ninigi_GE"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Connector_RJ; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, RJ45_AT-889X1-FSE_Vertical.step"
+used_for = "3D model, placed by the pads"
+[files]
+"x12lib.pretty/RJ45_Ninigi_GE.kicad_mod" = "64261781de89a542581e2780a797bb39286f4ff24e6dfbb04721af5133604895"
+"x12lib.3dshapes/RJ45_Ninigi_GE.step" = "5234e1fafaaebd4b68a407f4f1a005cce4721c61c569f5910115061573d7ee9f"

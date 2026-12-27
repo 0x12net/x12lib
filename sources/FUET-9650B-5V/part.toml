@@ -1,0 +1,23 @@
+type = "buzzer"
+status = "checked"
+symbol = "Device:Buzzer"
+footprint = "x12lib:MagneticBuzzer_FUET-9650B_9.6x9.6mm"
+mpn = ["FUET-9650B-5V"]
+# the datasheet has no land pattern: 2.4 x 2.4 mm pads are for its 1.5 x 1.7 mm terminals
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/b4b020cc8e37a95468ca1c2d28a45c1b.pdf"
+used_for = "body, terminals, polarity, cut corner (p. 2, bottom view)"
+revision = "2018-08-28"
+accessed = 2026-12-26
+sha256 = "5a3f5f63187188385bdf1a261d581b89dea2b7109523246e13fa6e722c1de1f1"
+
+[[doubt]]
+risk = "choice"
+what = "the datasheet has no land pattern: 2.4 x 2.4 mm pads are for its 1.5 x 1.7 mm terminals"
+check = "compare with a sample before the first order"
+
+[files]
+"x12lib.pretty/MagneticBuzzer_FUET-9650B_9.6x9.6mm.kicad_mod" = "44e7d8a293ae9cb08e8792271f431284b66ac7cca8330f738f972ed3e7910aae"
+"x12lib.3dshapes/MagneticBuzzer_FUET-9650B_9.6x9.6mm.step" = "de3c36aafe243d2285fe28633a3daf7ac0651ad5c64cd86810c0e1811bdb7ad9"

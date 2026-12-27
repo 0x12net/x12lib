@@ -1,0 +1,22 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "transformer"
+status = "generated"
+symbol = "Transformer:PT61020EL"
+footprint = "x12lib:Transformer_Ethernet_Bourns_PT61020EL"
+copied_from = "Transformer_SMD:Transformer_Ethernet_Bourns_PT61020EL"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Transformer_SMD; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, G2405CE.stp"
+used_for = "3D model, placed by the pads"
+[files]
+"x12lib.pretty/Transformer_Ethernet_Bourns_PT61020EL.kicad_mod" = "7ee0d2bbb07d7af90e6866bfe6a735425e284d6e2edb92c07cb96f250c5c6f60"
+"x12lib.3dshapes/Transformer_Ethernet_Bourns_PT61020EL.step" = "d8426366dc92786a53c88205f4e186f01a219d616c1af712b0a645b7e1f1005c"

@@ -1,0 +1,27 @@
+type = "regulator"
+status = "checked"
+symbol = "x12lib:LM2587S"
+footprint = "Package_TO_SOT_SMD:TO-263-5_TabPin3"
+mpn = ["LM2587S-ADJ/NOPB", "LM2587SX-ADJ/NOPB", "LM2587S-12/NOPB", "LM2587SX-12/NOPB", "LM2587S-5.0/NOPB", "LM2587SX-5.0/NOPB", "LM2587S-3.3/NOPB"]
+lcsc = ["C1355343", "C1355608", "C2071082", "C2071707"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.ti.com/lit/ds/symlink/lm2587.pdf"
+used_for = "pins (drawing on p. 3), package KTT0005B (p. 40)"
+revision = "SNVS115E, 2019-06"
+accessed = 2026-12-26
+sha256 = "44ff1fb98caa709d90359d9328c25ba36c7915f1e3dcd61f542b4f9f265c6bff"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers and names; differences settled by the datasheet"
+accessed = 2026-12-26
+
+[[expected]]
+rule = "S4.2"
+reason = "supply input at the top of the left side, as in the official symbols of such parts; the exception for regulators does not see this part, because its output is a switch node or a gate, not a power_out pin"
+[files]
+"x12lib.kicad_symdir/LM2587S.kicad_sym" = "f9ee3f5ffe0d030ae189f0871fe4e37ea43e958b8254cf0b1181dbdaa2db9295"

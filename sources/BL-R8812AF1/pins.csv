@@ -1,0 +1,25 @@
+name,BL-R8812AF1
+reference,U
+footprint,x12lib:LB-LINK_BL-R8812AF1
+footprint_filter,LB?LINK*BL?R8812AF1*
+datasheet,https://fcc.report/FCC-ID/2AL6K-R8812AF1/4028148.pdf
+description,"WiFi 802.11a/b/g/n/ac 2x2 dual band module, Realtek RTL8812AU, USB 2.0, 3.3V"
+keywords,module WiFi RTL8812AU USB dual-band
+,,,,
+Pin,Name,Type,Side
+4,USB_DP,bidirectional,left
+3,USB_DM,bidirectional,left
+,,space,left
+,,space,left
+1,~{PDN},input,left
+2,VDD,power_in,right
+,,space,right
+6,LED,output,right
+,,space,right
+5,GND,power_in,right
+10,GND,power_in,right
+12,GND,power_in,right
+7,GND,power_in,right
+9,GND,power_in,right
+8,NC,no_connect,bottom
+11,NC,no_connect,bottom

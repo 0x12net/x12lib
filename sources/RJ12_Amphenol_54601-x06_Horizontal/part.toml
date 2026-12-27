@@ -1,0 +1,22 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "connector"
+status = "generated"
+symbol = "Connector:RJ12"
+footprint = "x12lib:RJ12_Amphenol_54601-x06_Horizontal"
+copied_from = "Connector_RJ:RJ12_Amphenol_54601-x06_Horizontal"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Connector_RJ; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, RJ12_Amphenol_54601.step"
+used_for = "3D model, placed by the pads"
+[files]
+"x12lib.pretty/RJ12_Amphenol_54601-x06_Horizontal.kicad_mod" = "f2374e71d145301e18de49fca2ae5f3eb31f5857e403c7c81acfb96117afbaa9"
+"x12lib.3dshapes/RJ12_Amphenol_54601-x06_Horizontal.step" = "00c860ea42d4d4f44380b9ccb982d3152f73a2d456f76ce035a90c5b3ff334b8"

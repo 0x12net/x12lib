@@ -1,0 +1,28 @@
+Samtec_EHF-108-01-x-D-SM_2x08_P1.27mm_Vertical:
+  description: "Samtec EHF ejector header, 16 contacts in 2 rows, 1.27mm pitch, shrouded with ejector latches, keyed, holes for the locking clips of the -LC option, SMD, vertical"
+  datasheet: "https://suddendocs.samtec.com/prints/ehf-1xx-01-xx-d-xx-xx-xx-x-xx-mkt.pdf"
+  tags: "connector Samtec EHF shrouded ejector header IDC 1.27mm SMD vertical"
+  smd_tht: smd
+  courtyard: 0.5
+  at: [-3.335, 12.32]
+  size: [6.67, 24.64]
+  pins: [
+    ["smd", "1", -2.475, 4.445, 4.09, 0.74],
+    ["smd", "2", 2.475, 4.445, 4.09, 0.74],
+    ["smd", "3", -2.475, 3.175, 4.09, 0.74],
+    ["smd", "4", 2.475, 3.175, 4.09, 0.74],
+    ["smd", "5", -2.475, 1.905, 4.09, 0.74],
+    ["smd", "6", 2.475, 1.905, 4.09, 0.74],
+    ["smd", "7", -2.475, 0.635, 4.09, 0.74],
+    ["smd", "8", 2.475, 0.635, 4.09, 0.74],
+    ["smd", "9", -2.475, -0.635, 4.09, 0.74],
+    ["smd", "10", 2.475, -0.635, 4.09, 0.74],
+    ["smd", "11", -2.475, -1.905, 4.09, 0.74],
+    ["smd", "12", 2.475, -1.905, 4.09, 0.74],
+    ["smd", "13", -2.475, -3.175, 4.09, 0.74],
+    ["smd", "14", 2.475, -3.175, 4.09, 0.74],
+    ["smd", "15", -2.475, -4.445, 4.09, 0.74],
+    ["smd", "16", 2.475, -4.445, 4.09, 0.74],
+    ["npth", "", -2.11, 8.765, 1.19, 0.0, 1.19],
+    ["npth", "", -2.11, -8.765, 1.19, 0.0, 1.19]
+  ]

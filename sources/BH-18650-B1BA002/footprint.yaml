@@ -1,0 +1,13 @@
+BatteryHolder_MYOUNG_BH-18650-B1BA002_1x18650:
+  description: "MYOUNG BH-18650-B1BA002 SMD battery holder for one 18650 cell"
+  datasheet: "https://datasheet.lcsc.com/datasheet/pdf/5f2599547507c2c2cd861970e69d32be.pdf"
+  tags: "battery holder 18650 MYOUNG BH-18650 SMD"
+  smd_tht: smd
+  courtyard: 0.5
+  at: [-38.525, 10.325]
+  size: [77.05, 20.65]
+  pins: [
+    ["smd", "1", -39.63, 0, 7.77, 7.35],
+    ["smd", "2", 39.63, 0, 7.77, 7.35],
+    ["npth", "", -35.84, 8.0, 2.4, 0, 2.4]
+  ]

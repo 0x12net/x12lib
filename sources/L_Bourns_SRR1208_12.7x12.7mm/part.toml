@@ -1,0 +1,26 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "inductor"
+status = "generated"
+symbol = "Device:L_Small"
+footprint = "x12lib:L_Bourns_SRR1208_12.7x12.7mm"
+copied_from = "Inductor_SMD:L_Bourns_SRR1208_12.7x12.7mm"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Inductor_SMD; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, SRR1208.stp"
+used_for = "3D model, placed by the pads"
+
+[[expected]]
+rule = "F6.3"
+reason = "as in the official footprint"
+[files]
+"x12lib.pretty/L_Bourns_SRR1208_12.7x12.7mm.kicad_mod" = "d899d2731f5dba53b2cd5921f844bd7ea98b98a310e5a21daaa4c9d11c6e5f31"
+"x12lib.3dshapes/L_Bourns_SRR1208_12.7x12.7mm.step" = "3433ce66c56e57dddb7f0ca9e133dd67b99c1da40de20b2757dfd906a955be06"

@@ -1,0 +1,40 @@
+type = "mechanical"
+status = "checked"
+symbol = "Mechanical:MountingHole_Pad"
+footprint = "x12lib:Sinhoo_SMTSO20xx_M2_D5.6mm"
+mpn = ["SMTSO20xxCTJ"]
+# one land for all heights (0.5 to 10 mm); the 3D model is the 2 mm one, SMTSO2020
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/07e8040e775a52d6a457c20bf2f7d8dc.pdf"
+used_for = "body and shank of SMTSO2010CTJ (p. 1)"
+revision = "A, 2017-05-26"
+accessed = 2026-12-26
+sha256 = "c2584afe136e5963c353162f19fe5369fb51eb671fb2200fc421a9de058159d7"
+
+[[source]]
+kind = "datasheet"
+url = "https://www.pemnet.com/wp-content/uploads/sites/23/2022/06/kdata.pdf"
+used_for = "hole 3.73 +0.08 mm and land 6.2 mm of SMTSO-M2, the part it is based on (p. 5)"
+accessed = 2026-12-26
+sha256 = "a4f1d4dff4c475c8daaf8381f0a87bfa757ff5b660d8b2b7ec818c2a4c3c3c96"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model"
+
+[[expected]]
+rule = "F6.3"
+reason = "paste openings are four separate pads, so that no paste gets into the hole"
+
+[[doubt]]
+risk = "model"
+what = "one model for all heights: the 2 mm one, SMTSO2020"
+check = "take the height of your part into account"
+
+[files]
+"x12lib.pretty/Sinhoo_SMTSO20xx_M2_D5.6mm.kicad_mod" = "75082d3c04e63c87fc30d7735685bfa4639f101e1506043be0ad5ffe0b83e3b8"
+"x12lib.3dshapes/Sinhoo_SMTSO20xx_M2_D5.6mm.step" = "06759ac3ea058b3ef56d901f413eb43f5a0ac65d9e3b6967de46f179024e6c0a"

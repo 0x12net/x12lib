@@ -1,0 +1,41 @@
+type = "mcu"
+status = "checked"
+symbol = "x12lib:F1Cx00s"
+footprint = "Package_DFN_QFN:ArtInChip_QFN-88-1EP_10x10mm_P0.4mm_EP6.74x6.74mm"
+mpn = ["F1C100s", "F1C200s"]
+lcsc = ["C1511928", "C2879851"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/49d631ee83485e4ad60534e257414cc7.pdf"
+used_for = "pins (p. 12 and 13), GPIO functions (p. 14 and 15), package (p. 21): it matches the official footprint"
+revision = "F1C200s, Revision 1.1, 2017"
+accessed = 2026-12-26
+sha256 = "7c102c56b0ef5d6fd318d8480f579851dfadd8ef40d223161870b6d9b616bdd3"
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/839b9d815b28e91be381a36acd26cb07.pdf"
+used_for = "same pins and names as F1C200s"
+revision = "F1C100s, 2017"
+accessed = 2026-12-26
+sha256 = "de0fd6f252d006a26e1b2e2c37e81a6193d9a1d26f0223cde35a11f6dfc2f14d"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C2879851, C1511928"
+used_for = "second source for the pins, compared pin by pin with a script"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "grouping of the pins; the symbol is generated again from the datasheet tables"
+
+[[expected]]
+rule = "S4.3"
+reason = "stacks of supply and ground pins: hidden pins, the first one visible"
+[files]
+"x12lib.kicad_symdir/F1Cx00s.kicad_sym" = "fbb0cfb827b6890b7047ce3dddd488603de6a44f5e65bdd261adf6c9dbace7b5"

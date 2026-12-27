@@ -1,0 +1,50 @@
+type = "connector"
+status = "checked"
+symbol = "x12lib:RJ45_LED_Shielded_x4"
+footprint = "x12lib:RJ45_Amphenol_RJHSE538X-04"
+copied_from = "Connector_RJ:RJ45_Amphenol_RJHSE538X-04"
+mpn = ["RJ45-B-1*4"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/820860ae28113e4966c87fce21d14c24.pdf"
+used_for = "holes of RJ45-B-1*4 (p. 1: the official footprint is within 0.02 mm; shield holes 1.7 there, 1.57 in the footprint), LED polarity"
+revision = "A/0"
+accessed = 2026-12-26
+sha256 = "3da4c58dad0d7fe89d22eaa0a383c01f20dea174d70f3e21fd94d53662ff1473"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-symbols"
+used_for = "symbol: Connector:8P8C_LED_Shielded_x2 with two more units, pins numbered as the pads of the footprint"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Connector_RJ; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, RJ45_B_1_4.step"
+used_for = "3D model, placed by the pads"
+
+[[expected]]
+rule = "S3.1"
+reason = "position of the official 1 and 2 port symbols kept"
+
+[[expected]]
+rule = "S4.1"
+reason = "contacts have no names, as in the official symbols"
+
+[[doubt]]
+risk = "fit"
+what = "shield holes are 1.57 mm in the official footprint, the datasheet wants 1.7 mm; the tab is about 1.4 mm, scaled off the drawing: it goes in tightly"
+check = "measure the tab of a sample; ask the fab for at least 1.55 mm"
+
+[files]
+"x12lib.kicad_symdir/RJ45_LED_Shielded_x4.kicad_sym" = "b7ebbe532255473f242ce7b529b78a99d9196134f90596b07fdf44d4f5cb2c0b"
+"x12lib.pretty/RJ45_Amphenol_RJHSE538X-04.kicad_mod" = "379c66dedb3a478b75ae07b0b555d5638d891c68be0eb79bb2ff9fb3df392783"
+"x12lib.3dshapes/RJ45_Amphenol_RJHSE538X-04.step" = "bede656d9501bd6e997ccf73af745d006b0761fe52aa7648fcaf1192f681bf9f"

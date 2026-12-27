@@ -1,0 +1,20 @@
+Samtec_EHF-105-01-x-D_2x05_P1.27mm_Vertical:
+  description: "Samtec EHF ejector header, 10 contacts in 2 rows, 1.27mm pitch, shrouded with ejector latches, keyed, through hole, vertical"
+  datasheet: "https://suddendocs.samtec.com/prints/ehf-1xx-01-xx-d-xx-xx-xx-x-xx-mkt.pdf"
+  tags: "connector Samtec EHF shrouded ejector header IDC 1.27mm THT vertical"
+  smd_tht: tht
+  courtyard: 0.5
+  at: [-3.335, 10.415]
+  size: [6.67, 20.83]
+  pins: [
+    ["thtr", "1", -0.635, 2.54, 1.05, 0.0, 0.71],
+    ["tht", "2", 0.635, 2.54, 1.05, 0.0, 0.71],
+    ["tht", "3", -0.635, 1.27, 1.05, 0.0, 0.71],
+    ["tht", "4", 0.635, 1.27, 1.05, 0.0, 0.71],
+    ["tht", "5", -0.635, 0.0, 1.05, 0.0, 0.71],
+    ["tht", "6", 0.635, 0.0, 1.05, 0.0, 0.71],
+    ["tht", "7", -0.635, -1.27, 1.05, 0.0, 0.71],
+    ["tht", "8", 0.635, -1.27, 1.05, 0.0, 0.71],
+    ["tht", "9", -0.635, -2.54, 1.05, 0.0, 0.71],
+    ["tht", "10", 0.635, -2.54, 1.05, 0.0, 0.71]
+  ]

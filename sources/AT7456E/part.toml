@@ -1,0 +1,37 @@
+type = "display"
+status = "checked"
+symbol = "x12lib:xx7456"
+footprint = "Package_SO:HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP3.4x9.5mm_Mask2.4x6.17mm"
+mpn = ["AT7456E", "MAX7456EUI+"]
+lcsc = ["C82351", "C5346361"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/05e3e037fbf1dab52895a7a9e3a9c97c.pdf?productCode=C82351"
+used_for = "pins (table of pin functions), package HTSSOP-28 with a 2.75x6.2 mm pad (p. 38): the footprint opens the mask 2.4x6.17 mm"
+revision = "V1.1"
+accessed = 2026-12-26
+sha256 = "bc0500dff1b12afbb80dda24d048333eabeb80d354a412cc44eb6f606230fc51"
+
+[[source]]
+kind = "other"
+note = "MAX7456: named by the AT7456E datasheet as the compatible part; its own datasheet was not opened"
+used_for = "name of the shared symbol"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+
+[[expected]]
+rule = "S4.4"
+reason = "VIN and VOUT are the video input and output, not supplies"
+
+[[doubt]]
+risk = "function"
+what = "MAX7456 is listed as compatible by the AT7456E datasheet only, its own datasheet was not opened"
+check = "open the MAX7456 datasheet before using that part"
+
+[files]
+"x12lib.kicad_symdir/xx7456.kicad_sym" = "dc762747faa8c18d5b53187d83f3e3a4cad508166f3afebe708250f3c135787d"

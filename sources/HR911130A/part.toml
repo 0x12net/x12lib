@@ -1,0 +1,30 @@
+type = "connector"
+status = "checked"
+symbol = "x12lib:HR911130A"
+footprint = "x12lib:RJ45_Hanrun_HR911130A_Horizontal"
+mpn = ["HR911130A"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/d9b1e130e54a44fe9872ced55aa393e4.pdf"
+used_for = "pins, schematic (p. 1; P1 is the common centre tap of the chip side, P10 the 1000 pF capacitor), holes and body (p. 2)"
+revision = "Rev. A"
+accessed = 2026-12-26
+sha256 = "b54a098fdd21c20b07ef95727b6872a9f20308cd3804dd975182b6c7e2eb87e6"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model, compared with p. 2"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com/api/products/C54408/components"
+note = "EasyEDA footprint and symbol of LCSC C54408"
+used_for = "cross-check of pins and holes: agrees, even contacts 0.11 mm off, the datasheet kept"
+accessed = 2026-12-26
+[files]
+"x12lib.kicad_symdir/HR911130A.kicad_sym" = "80c9539203a505a96e23f98aa5831d3ebd663d4dc920306310b133044bd2c07f"
+"x12lib.pretty/RJ45_Hanrun_HR911130A_Horizontal.kicad_mod" = "5a9f5223c709a65d7be39911882f03cc08f23b1d491e1b1f5142cb4ff9e9c337"
+"x12lib.3dshapes/RJ45_Hanrun_HR911130A_Horizontal.step" = "6831fe9327b9818d0120ef8f4ea406c1b4f81260dab1ad2a4496bd2053c3388a"

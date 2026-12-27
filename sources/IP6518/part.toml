@@ -1,0 +1,35 @@
+type = "regulator"
+status = "checked"
+symbol = "x12lib:IP6518"
+footprint = "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
+mpn = ["IP6518", "IP6518C"]
+lcsc = ["C181688"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/1239727c80ab128ffe20593219847f66.pdf"
+used_for = "pins (p. 2 and 3), package (p. 11): exposed pad 2.4 to 2.6 mm"
+revision = "V1.12, 2017"
+accessed = 2026-12-26
+sha256 = "70c6797a2bf887649b6d1e0c89ea8f24d94626203415d5c3d9af25a22b5e871c"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers and names; differences settled by the datasheet"
+accessed = 2026-12-26
+
+[[expected]]
+rule = "S4.2"
+reason = "supply input at the top of the left side, as in the official symbols of such parts; the exception for regulators does not see this part, because its output is a switch node or a gate, not a power_out pin"
+
+[[expected]]
+rule = "S4.3"
+reason = "the hidden pins of a stack are pads of the same net (repeated numbers in the datasheet pin table)"
+
+[[expected]]
+rule = "S4.4"
+reason = "VOUT is the input of the output voltage feedback and current sense"
+[files]
+"x12lib.kicad_symdir/IP6518.kicad_sym" = "0c2accd63cc0995a3fb8f233821aa6e59e6bb59a6b8c1733401b1309a3dce88e"

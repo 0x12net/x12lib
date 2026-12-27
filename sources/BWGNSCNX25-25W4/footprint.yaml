@@ -1,0 +1,13 @@
+# Changed after generation: model rotated 90 about z.
+Antenna_GNSS_Patch_25x25x4mm:
+  description: "GNSS ceramic patch antenna, 25x25x4mm, feed pin 2.5mm off the centre"
+  datasheet: "https://datasheet.lcsc.com/datasheet/pdf/e4521362a3373789657b0b5bdabf1355.pdf"
+  tags: "antenna GNSS GPS ceramic patch"
+  smd_tht: "tht"
+  courtyard: 0.25
+  at: [-12.5, 12.5]
+  size: [25, 25]
+  automatic_pin1_mark: false
+  pins: [
+    ["tht", "1", 0, 2.5, 1.5, 1.5, 0.9]
+  ]

@@ -1,0 +1,25 @@
+TQFP-128:
+  size_source: 'https://ww1.microchip.com/downloads/en/DeviceDoc/KSZ9897R-Data-Sheet-DS00002330D.pdf#page=187'
+  device_type: 'TQFP'
+  body_size_x: 14.00
+  body_size_y: 14.00
+  body_height: 0.95 .. 1.00 .. 1.05
+  overall_height: 1.00 .. 1.20
+  body_pcb_gap: 0.05 .. 0.15
+  overall_size_x: 16.00
+  overall_size_y: 16.00
+  lead_width: 0.13 .. 0.18 .. 0.23
+  lead_len: 0.45 .. 0.60 .. 0.75
+  lead_height: 0.09 .. 0.20
+  pitch: 0.40
+  num_pins_x: 32
+  num_pins_y: 32
+  EP_size_x: 9.85 .. 10.00 .. 10.15
+  EP_size_y: 9.85 .. 10.00 .. 10.15
+  EP_num_paste_pads: [6, 6]
+  # land pattern C04-2418B: C1 = C2 = 15.40, X1 = 0.20, Y1 = 1.54
+  pad_to_pad_min_x_overwrite: 13.86
+  pad_to_pad_max_x_overwrite: 16.94
+  pad_to_pad_min_y_overwrite: 13.86
+  pad_to_pad_max_y_overwrite: 16.94
+  pad_size_y_overwrite: 0.20

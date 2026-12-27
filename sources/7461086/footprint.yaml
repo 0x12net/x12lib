@@ -1,0 +1,24 @@
+Wurth_REDCUBE_WP-BUCF_7461086_M4:
+  description: "Wurth Elektronik REDCUBE PRESS-FIT WP-BUCF 7461086, M4 internal thread, 12 press-fit pins, 9x9x6 mm, 175 A"
+  datasheet: "https://www.we-online.com/components/products/datasheet/7461086.pdf"
+  tags: "connector screw terminal M4 REDCUBE press-fit WP-BUCF THT"
+  smd_tht: tht
+  courtyard: 0.5
+  automatic_pin1_mark: false
+  at: [-4.5, 4.5]
+  size: [9.0, 9.0]
+  pins: [
+    ["tht", "1", -3.81, 3.81, 2.1, 2.1, 1.475],
+    ["tht", "1", -1.27, 3.81, 2.1, 2.1, 1.475],
+    ["tht", "1", 1.27, 3.81, 2.1, 2.1, 1.475],
+    ["tht", "1", 3.81, 3.81, 2.1, 2.1, 1.475],
+    ["tht", "1", -3.81, 1.27, 2.1, 2.1, 1.475],
+    ["tht", "1", 3.81, 1.27, 2.1, 2.1, 1.475],
+    ["tht", "1", -3.81, -1.27, 2.1, 2.1, 1.475],
+    ["tht", "1", 3.81, -1.27, 2.1, 2.1, 1.475],
+    ["tht", "1", -3.81, -3.81, 2.1, 2.1, 1.475],
+    ["tht", "1", -1.27, -3.81, 2.1, 2.1, 1.475],
+    ["tht", "1", 1.27, -3.81, 2.1, 2.1, 1.475],
+    ["tht", "1", 3.81, -3.81, 2.1, 2.1, 1.475],
+    ["npth", "", 0, 0, 4.3, 0, 4.3]
+  ]

@@ -1,0 +1,22 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "transistor"
+status = "generated"
+symbol = "Device:Q_NIGBT_GCE"
+footprint = "x12lib:TO-247-3_Horizontal_TabUp"
+copied_from = "Package_TO_SOT_THT:TO-247-3_Horizontal_TabUp"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Package_TO_SOT_THT; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, TO-247_recumbent.step"
+used_for = "3D model, turned over: in the old library it lies under the board"
+[files]
+"x12lib.pretty/TO-247-3_Horizontal_TabUp.kicad_mod" = "5a07480e5bb0f08fcbf0151c360a438a9dd08403a14309a8c9274c61f9dd4168"
+"x12lib.3dshapes/TO-247-3_Horizontal_TabUp.step" = "8920c8d43aa935c4ddbd523ab772c38d5e450b304ee023887571adf873fff0f2"

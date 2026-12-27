@@ -1,0 +1,38 @@
+type = "module"
+status = "checked"
+symbol = "x12lib:NV08C-CSM"
+footprint = "x12lib:NVS_NV08C-CSM"
+mpn = ["NV08C-CSM"]
+
+[[source]]
+kind = "datasheet"
+url = "http://www.canalgeomatics.com/wp-content/uploads/2017/08/nvs-nv08c-csm-datasheet.pdf"
+used_for = "pins (table 3, p. 9), outline drawing (p. 23). It gives the contacts of the module only: the lands are 0.8 mm longer to the outside"
+revision = "V2.7, 2015-02"
+accessed = 2026-12-26
+sha256 = "ee27f2e6cabdad9b91bcccfe5d631c8d9ca249feb22dc2db575c73e760d6a7ca"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "pin names compared"
+
+[[source]]
+kind = "other"
+note = "model.py"
+used_for = "3D model made with CadQuery"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of supply and ground pins"
+
+[[doubt]]
+risk = "choice"
+what = "the datasheet gives the contacts of the module only: the lands are 0.8 mm longer to the outside"
+check = "compare with a sample before the first order"
+
+[files]
+"x12lib.kicad_symdir/NV08C-CSM.kicad_sym" = "a2ff42ece2adb80b36117f6c7389b79311983e1183c674fc40995cea8349111d"
+"x12lib.pretty/NVS_NV08C-CSM.kicad_mod" = "2926d43f4348269385173f4876ecd4368883c3f5a54d677363048b53f72c8a87"
+"x12lib.3dshapes/NVS_NV08C-CSM.step" = "d3e7d8fb59fb9cc308eb7aed82e4fa4a55e3d9cd71d77372da6e08b0fa934019"

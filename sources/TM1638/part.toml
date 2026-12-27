@@ -1,0 +1,25 @@
+type = "driver"
+status = "checked"
+symbol = "x12lib:TM1638"
+footprint = "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
+mpn = ["TM1638"]
+lcsc = ["C19187"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.makerhero.com/img/files/download/TM1638-Datasheet.pdf"
+used_for = "pins (p. 1 and 2), package SOP28"
+accessed = 2026-12-26
+sha256 = "69d8b0e3557f437e91b89983cbc337ab2ba1c074a8f7c65844bea8e73ea83596"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of pins with one name on one net"
+[files]
+"x12lib.kicad_symdir/TM1638.kicad_sym" = "7107286efc7272f1843f84adc482d8c9182b923fcd79ff5697b3e98280f84218"

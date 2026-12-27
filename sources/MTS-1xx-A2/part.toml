@@ -1,0 +1,29 @@
+type = "switch"
+status = "checked"
+symbol = "Switch:SW_SPDT"
+footprint = "x12lib:SW_Toggle_SPDT_MTS-1xx-A2_P4.70mm_Vertical"
+mpn = ["MTS-102-A2", "MTS-103-A2", "MTS-112-A2", "MTS-113-A2", "MTS-123-A2"]
+# the drawing gives no holes: 1.7 mm is the diagonal of the 0.8 x 1.2 mm terminal + 0.25 mm. Symbol: contact 2 is the common one
+
+[[source]]
+kind = "datasheet"
+url = "https://www.bomin.com.tw/pdf/ES102.pdf"
+used_for = "body, terminals and their pitch, heights (p. 2, last row)"
+accessed = 2026-12-26
+sha256 = "65c21f71660911f9dfbf891289d73634546056cb93cafa335bd9931816d34e1b"
+
+[[source]]
+kind = "datasheet"
+url = "https://static.chipdip.ru/lib/154/DOC001154458.pdf"
+used_for = "part numbers and circuits (p. 1)"
+accessed = 2026-12-26
+sha256 = "09463c5da8c83f2be78093221dbc04317a905ddfcd76e60338922628ca43a6a0"
+
+[[doubt]]
+risk = "fit"
+what = "the drawing gives no holes: 1.7 mm is the diagonal of the 0.8 x 1.2 mm terminal + 0.25 mm"
+check = "measure a sample"
+
+[files]
+"x12lib.pretty/SW_Toggle_SPDT_MTS-1xx-A2_P4.70mm_Vertical.kicad_mod" = "257a0e18d23089003683139d14096a46f7f965edb7fcb8f740e468620479401f"
+"x12lib.3dshapes/SW_Toggle_SPDT_MTS-1xx-A2_P4.70mm_Vertical.step" = "3eef23f3457b5ccd975db87499d148deaf6131c1863307a8b569dc65586cd25c"

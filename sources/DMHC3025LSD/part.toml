@@ -1,0 +1,30 @@
+type = "mosfet"
+status = "checked"
+symbol = "x12lib:DMHC3025LSD"
+footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+mpn = ["DMHC3025LSD-13"]
+lcsc = ["C156387"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.diodes.com/assets/Datasheets/DMHC3025LSD.pdf"
+used_for = "pins (p. 1), package SO-8"
+revision = "DS35821 Rev. 5, 2018-01"
+accessed = 2026-12-26
+sha256 = "26061431183de85657da80919e16f81395f3be2647ab11196068ded0b39fd48c"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+
+[[expected]]
+rule = "S3.1"
+reason = "warning only: the pins stay on the 100 mil grid and the unit is off the centre along one axis"
+
+[[expected]]
+rule = "S3.3"
+reason = "transistor symbol without a body rectangle, as in the official library"
+[files]
+"x12lib.kicad_symdir/DMHC3025LSD.kicad_sym" = "a8ad0b0c8519be45e914be2c971d6f00385c3b6c2205e3b695a1c1dc593cc094"

@@ -1,0 +1,25 @@
+# Changed after generation: courtyard includes the folded FPC, silkscreen redrawn off the pads, FPC outline on Dwgs.User.
+OLED_0.91in_128x32_FPC-14_P0.62mm:
+  description: "OLED panel 0.91in 128x32, SSD1306, 30x11.5mm glass, 14 pin 0.62mm pitch FPC folded under the glass and soldered (hot bar or by hand)"
+  datasheet: "https://www.winstar.com.tw/uploads/files/c594deb7d7746375c14ca187463091d6.pdf"
+  tags: "display OLED SSD1306 128x32 0.91in I2C"
+  smd_tht: "smd"
+  courtyard: 0.25
+  at: [-15.0, 5.75]
+  size: [30, 11.5]
+  pins: [
+    ["smd", "1", 14.25, -5.18, 2, 0.32],
+    ["smd", "2", 14.25, -4.56, 2, 0.32],
+    ["smd", "3", 14.25, -3.94, 2, 0.32],
+    ["smd", "4", 14.25, -3.32, 2, 0.32],
+    ["smd", "5", 14.25, -2.7, 2, 0.32],
+    ["smd", "6", 14.25, -2.08, 2, 0.32],
+    ["smd", "7", 14.25, -1.46, 2, 0.32],
+    ["smd", "8", 14.25, -0.84, 2, 0.32],
+    ["smd", "9", 14.25, -0.22, 2, 0.32],
+    ["smd", "10", 14.25, 0.4, 2, 0.32],
+    ["smd", "11", 14.25, 1.02, 2, 0.32],
+    ["smd", "12", 14.25, 1.64, 2, 0.32],
+    ["smd", "13", 14.25, 2.26, 2, 0.32],
+    ["smd", "14", 14.25, 2.88, 2, 0.32]
+  ]

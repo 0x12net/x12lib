@@ -1,0 +1,26 @@
+# Copy of an official footprint without a 3D model. The model was compared with the footprint, not with a datasheet.
+type = "regulator"
+status = "generated"
+symbol = "Regulator_Switching:TPS54360DDA"
+footprint = "x12lib:Texas_R-PDSO-G8_EP2.95x4.9mm_Mask2.4x3.1mm"
+copied_from = "Package_SO:Texas_R-PDSO-G8_EP2.95x4.9mm_Mask2.4x3.1mm"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Package_SO; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe, /R-PDSO-G8.step"
+used_for = "3D model, placed by the pads"
+
+[[expected]]
+rule = "F6.3"
+reason = "as in the official footprint"
+[files]
+"x12lib.pretty/Texas_R-PDSO-G8_EP2.95x4.9mm_Mask2.4x3.1mm.kicad_mod" = "26945dacbcef8f841500faa848d54d8c50b8fba4d5519cecbc3dfda562834176"
+"x12lib.3dshapes/Texas_R-PDSO-G8_EP2.95x4.9mm_Mask2.4x3.1mm.step" = "211cd19494649091ad77d80aac1845286a3963e5d4942491ee38375f1201fe5e"

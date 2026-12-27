@@ -1,0 +1,49 @@
+type = "mcu"
+status = "checked"
+symbol = "x12lib:CC2340Rxxx0RGE"
+footprint = "x12lib:VQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm"
+copied_from = "Package_DFN_QFN:VQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm"
+mpn = ["CC2340R52E0RGER", "CC2340R52N0RGER", "CC2340R21E0RGER", "CC2340R21N0RGER"]
+lcsc = ["C20416850"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.ti.com/lit/ds/symlink/cc2340r5.pdf"
+used_for = "pins (p. 7, table 6-1), package RGE0024B (p. 77 and 78)"
+revision = "SWRS272F, 2026-05"
+accessed = 2026-12-26
+sha256 = "f935d9b7f6cb7dbd1ca75d005056a10307e94c9252d5015cc8a8b1f76cadc9fe"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "pin names compared"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-footprints"
+note = "KiCad 10 Package_DFN_QFN; its 3D model file does not exist"
+used_for = "footprint, unchanged except the model and the first tag"
+accessed = 2026-12-27
+
+[[source]]
+kind = "other"
+note = "model generator of the official KiCad library"
+used_for = "3D model; body, pitch and exposed pad as in the footprint, lead size and height typical of the package (model.yaml)"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of supply and ground pins"
+
+[[expected]]
+rule = "S3.1"
+reason = "warning only: pins kept on the 100 mil grid, columns of different height"
+
+[[expected]]
+rule = "F6.3"
+reason = "as in the official footprint"
+[files]
+"x12lib.kicad_symdir/CC2340Rxxx0RGE.kicad_sym" = "9f17d4e3061a657592eecc6ced578ebab6577a46565fe8e72d0e01ed1729e4e3"
+"x12lib.pretty/VQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm.kicad_mod" = "6eac300e7a254efe82b19b279cb8b007b4706f1f9f0693dd2bd975fbb18530c4"
+"x12lib.3dshapes/VQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm.step" = "17d0145d6de51865918e265e4356adbde3b46a60e4fe1e13968845b00eeb1911"

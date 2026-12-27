@@ -1,0 +1,29 @@
+type = "driver"
+status = "checked"
+symbol = "x12lib:ACPL-332J"
+footprint = "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+mpn = ["ACPL-332J-000E", "ACPL-332J-500E"]
+lcsc = ["C41526"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/7afaba7ac4d14abeaa253d702ecea2a7.pdf?productCode=C41526"
+used_for = "pins (p. 2), package SO-16"
+accessed = 2026-12-26
+sha256 = "01292508558309e0f814c07644b032abf77de66db319359d432724637c0a59fc"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+
+[[expected]]
+rule = "S4.4"
+reason = "VOUT is a driver output, not a supply"
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of pins with one name on one net"
+[files]
+"x12lib.kicad_symdir/ACPL-332J.kicad_sym" = "67cbcfee6faf2ca15bdef7e1be90cae388a45a90115ddb3880da18d01e0e70ef"

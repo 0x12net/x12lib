@@ -1,0 +1,18 @@
+Honeywell_SSCMRNx_SMD-8_Horizontal:
+  description: "Pressure sensor, single radial barbed port, SMT RN package, Honeywell TruStability SSC/HSC, 13.3x10mm"
+  datasheet: "https://www.tme.eu/Document/b0ef08a6816604a4f2b3724397d390ad/SSC-Trustability-en.pdf#page=22"
+  tags: "sensor pressure Honeywell TruStability SSC HSC SMD-8"
+  smd_tht: smd
+  courtyard: 0.25
+  at: [-6.65, 5]
+  size: [13.3, 10]
+  pins: [
+    ["smd", "1", -5.716, 3.81, 2.032, 1.143],
+    ["smd", "2", -5.716, 1.27, 2.032, 1.143],
+    ["smd", "3", -5.716, -1.27, 2.032, 1.143],
+    ["smd", "4", -5.716, -3.81, 2.032, 1.143],
+    ["smd", "5", 5.716, -3.81, 2.032, 1.143],
+    ["smd", "6", 5.716, -1.27, 2.032, 1.143],
+    ["smd", "7", 5.716, 1.27, 2.032, 1.143],
+    ["smd", "8", 5.716, 3.81, 2.032, 1.143]
+  ]

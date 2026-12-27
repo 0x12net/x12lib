@@ -1,0 +1,17 @@
+BGA-44:
+  size_source: 'https://www.analog.com/media/en/technical-documentation/data-sheets/ADIS16475.pdf#page=37'
+  device_type: 'BGA'
+  package_type: 'BGA'
+  compatible_mpns: ['ML-44-1']
+  body_size_x: 11.0
+  body_size_y: 15.0
+  body_pcb_gap: 0.6
+  overall_height: 11.0
+  pitch: 1.27
+  layout_x: 8
+  layout_y: 10
+  ball_diameter: 0.75
+  ball_type: 'collapsible'
+  pad_diameter: 0.56
+  mask_margin: 0.085
+  row_skips: [[], [1, 2, 7, 8], [1, 4, 5, 8], [1, 2, 4, 5, 7, 8], [1, 4, 5, 8], [2, 4, 5, 7], [1, 4, 5, 8], [2, 4, 5, 7], [1, 8], [2, 4, 5, 7]]

@@ -1,0 +1,22 @@
+type = "interface"
+status = "checked"
+symbol = "x12lib:FE1.1s-BQFN24B"
+footprint = "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
+mpn = ["FE1.1S-BQFN24B", "FE1.1S-BQFN24BT"]
+lcsc = ["C6776948", "C5370767"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/8efa8612c1a2f686a78bf25f13e77c9f.pdf?productCode=C42383361"
+used_for = "pins (p. 6, 8 and 9), package WQFN-24, pad 2.5 or 2.7 mm"
+revision = "Rev. B12.8, 2022-09-01"
+accessed = 2026-12-26
+sha256 = "ccbc23872e3ab537b987167237d949c4ee726b0c8c155ac731a8d58edab121d3"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+[files]
+"x12lib.kicad_symdir/FE1.1s-BQFN24B.kicad_sym" = "4de7a26c56defd26ee69647cbfcd83a4f4e118437845dd88ed248f2d1ded7188"

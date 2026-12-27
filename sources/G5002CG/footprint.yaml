@@ -1,0 +1,19 @@
+Transformer_Ethernet_Mentech_G5002CG_SO-50_7.3x27.8mm:
+  size_source: 'https://datasheet.lcsc.com/datasheet/pdf/525351d79941161eeb6dc41cf3b34011.pdf'
+  custom_name_format: 'Transformer_Ethernet_Mentech_G5002CG_SO-50_7.3x27.8mm'
+  manufacturer: 'Mentech'
+  part_number: 'G5002CG'
+  device_type: 'SO'
+  library: Transformer_SMD
+  body_size_x: {nominal: 7.3, tolerance: 0.25}
+  body_size_y: {nominal: 27.75, tolerance: 0.25}
+  overall_size_x: {nominal: 10.7, tolerance: 0.25}
+  lead_width: {nominal: 0.38, tolerance: 0.05}
+  lead_len: {nominal: 0.8, tolerance: 0.25}
+  pitch: 1.02
+  num_pins_x: 0
+  num_pins_y: 25
+  # land pattern of the datasheet
+  pad_to_pad_min_x_overwrite: 7.04
+  pad_to_pad_max_x_overwrite: 11.9
+  pad_size_y_overwrite: 0.64

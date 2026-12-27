@@ -1,0 +1,12 @@
+PNI_Sen-XY-f_PN13104:
+  description: "PNI Sen-XY-f magneto-inductive sensor coil of the RM3100 and RM2100 geomagnetic sensor suites, part number 13104, pad 1 at the polarity mark"
+  datasheet: "https://pnicorp.com/wp-content/uploads/RM3100-Sensor-Suite-User-Manual-R07-1.pdf"
+  tags: "inductor sensor coil PNI RM3100 RM2100 magnetometer 13104"
+  smd_tht: smd
+  courtyard: 0.25
+  at: [-3.0, 1.05]
+  size: [6.0, 2.1]
+  pins: [
+    ["smd", "1", -2.9, 0, 1.4, 1.7],
+    ["smd", "2", 2.9, 0, 1.4, 1.7]
+  ]

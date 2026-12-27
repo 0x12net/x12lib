@@ -1,0 +1,21 @@
+type = "isolator"
+status = "checked"
+symbol = "x12lib:CPC5902Gx"
+footprint = "Package_DIP:IXYS_SMD-8_6.3x9.7mm_P2.54mm"
+mpn = ["CPC5902G", "CPC5902GS", "CPC5902GSTR"]
+
+[[source]]
+kind = "datasheet"
+url = "https://download.mikroe.com/documents/datasheets/CPC5902%20Datasheet.pdf"
+used_for = "pins (p. 3), packages G (DIP-8) and GS (SMD-8) (p. 13)"
+revision = "R04"
+accessed = 2026-12-26
+sha256 = "edad703caae172573c56162ed187e6092de15222ad271d62c11bcf1faa118ceb"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+[files]
+"x12lib.kicad_symdir/CPC5902Gx.kicad_sym" = "444a7195e81c743c22fd6e5a1ec93f73c3f996cdcb47ef4b52bfafffc53eb7fc"

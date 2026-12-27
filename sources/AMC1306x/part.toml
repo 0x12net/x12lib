@@ -1,0 +1,22 @@
+type = "adc"
+status = "checked"
+symbol = "x12lib:AMC1306x"
+footprint = "Package_SO:SOIC-8_7.5x5.85mm_P1.27mm"
+mpn = ["AMC1306M05DWV", "AMC1306M25DWV", "AMC1306E05DWV", "AMC1306E25DWV"]
+lcsc = ["C471874"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.ti.com/lit/ds/symlink/amc1306m25.pdf"
+used_for = "pins (p. 3), package DWV"
+revision = "SBAS734D, 2026-08"
+accessed = 2026-12-26
+sha256 = "7588c1085d109737987d3474a3d0dcbded5b29839baed7179146cd4042f5349d"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+[files]
+"x12lib.kicad_symdir/AMC1306x.kicad_sym" = "2dc8d41a313ef5925a2da9b48b7909625a818b3ea94aea797be38f3653bda8c2"

@@ -1,0 +1,12 @@
+R_Shunt_LRS1575_15.2x7.5mm:
+  description: "LRS1575 metal strip shunt resistor, 15.2x7.5 mm (TE TLRS1575, Milliohm HoLRS1575)"
+  datasheet: "http://www.farnell.com/datasheets/1610597.pdf"
+  tags: "resistor shunt current sense LRS1575 TLRS1575 HoLRS1575 SMD"
+  smd_tht: smd
+  automatic_pin1_mark: false
+  at: [-7.6, 3.75]
+  size: [15.2, 7.5]
+  pins: [
+    ["smd", "1", -5.6, 0, 5.0, 8.5],
+    ["smd", "2", 5.6, 0, 5.0, 8.5]
+  ]

@@ -1,0 +1,45 @@
+type = "interface"
+status = "checked"
+symbol = "x12lib:TC358743XBG"
+footprint = "x12lib:TFBGA-64_6x6mm_Layout8x8_P0.65mm"
+mpn = ["TC358743XBG"]
+lcsc = ["C3008606"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/3e7bc217af37a5f3c8148d9857a35a4a.pdf"
+used_for = "pins (p. 10 to 12), package P-TFBGA64-0606-0.65-001 (p. 13 and 14). It gives no land pattern: 0.32 mm pads are the IPC value for the 0.40 mm ball"
+revision = "2017-10-26"
+accessed = 2026-12-26
+sha256 = "f5d06b9a3630348c82596c42485e69d8ab48482336ee6c4b40f758bf2108b7ed"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C3008606"
+used_for = "second source for ball numbers and names; its pads are 0.30 mm"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "symbol layout; names, types, fields corrected by the datasheet"
+
+[[expected]]
+rule = "S4.3"
+reason = "stacks of supply and ground balls"
+
+[[expected]]
+rule = "S3.1"
+reason = "warning only: pins kept on the 100 mil grid, half a step off the centre"
+
+[[doubt]]
+risk = "choice"
+what = "the datasheet gives no land pattern: 0.32 mm pads are the IPC value for the 0.40 mm ball"
+check = "compare with the vendor's reference board"
+
+[files]
+"x12lib.kicad_symdir/TC358743XBG.kicad_sym" = "97e2a99323242b5fe9f5df5563a1213fa4872da976304a6e8262b0f3f903d3fb"
+"x12lib.pretty/TFBGA-64_6x6mm_Layout8x8_P0.65mm.kicad_mod" = "bb0e68931e6dde7fb7cd71748032d2cc728462f7eb92831ef57fd7986f733980"
+"x12lib.3dshapes/TFBGA-64_6x6mm_Layout8x8_P0.65mm.step" = "e5f08dd8f7c0b510637536e045146fc52415cad3879852c56894a9c9c3dbf8c2"

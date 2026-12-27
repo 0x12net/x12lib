@@ -1,0 +1,22 @@
+type = "driver"
+status = "checked"
+symbol = "x12lib:UCC27425"
+footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+mpn = ["UCC27425D", "UCC27425DR", "UCC27425P"]
+lcsc = ["C1848352", "C2863782"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.ti.com/lit/ds/symlink/ucc27425.pdf"
+used_for = "pins (p. 4), inverting channel (p. 14)"
+revision = "SLUS545F, 2023-11"
+accessed = 2026-12-26
+sha256 = "4d8593ee9d2ec48ef0eb6c46e9b39fc0577f6c1d1a8ef3b4c2c31c4c9cce9d77"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+[files]
+"x12lib.kicad_symdir/UCC27425.kicad_sym" = "e254afab3f3b4b37d494aff133f85680209419ed27cea1a8b345bbf2d8817edc"

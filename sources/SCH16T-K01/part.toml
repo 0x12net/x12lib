@@ -1,0 +1,27 @@
+type = "sensor"
+status = "checked"
+symbol = "x12lib:SCH16T"
+footprint = "x12lib:SOIC-24_9.8x11.8mm_P0.8mm"
+mpn = ["SCH16T-K01"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.murata.com/-/media/webrenewal/products/sensor/pdf/datasheet/datasheet-sch16t-k01-short.ashx?la=en-us"
+used_for = "pins (table 10, p. 14 and 15), package (p. 19), land pattern (p. 20)"
+revision = "Doc. 11624 Rev. 6"
+accessed = 2026-12-26
+sha256 = "c513b77f7d40a2771cf37a8f5c7c42654f045382fbd3958bd68f38c0efe3f438"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model, raised by 0.2 mm onto the board"
+
+[[expected]]
+rule = "S4.3"
+reason = "stacks of supply, ground, heatsink and reserved pins, hidden pins by choice"
+[files]
+"x12lib.kicad_symdir/SCH16T.kicad_sym" = "6e1f7f92a2eaeebe810112251406cb667be81871c26e0bfb55621e34a0825b50"
+"x12lib.pretty/SOIC-24_9.8x11.8mm_P0.8mm.kicad_mod" = "9fec7d35c45150d25b041d68cc14aeff71c4fad055fd05210911d8c1303a19c2"
+"x12lib.3dshapes/SOIC-24_9.8x11.8mm_P0.8mm.step" = "88bf8232b545576160cbb6f6e689ffeb5b7e571c65786a09d6a5255761c70ae4"

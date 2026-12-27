@@ -1,0 +1,39 @@
+# Pad diameter 1.05 mm is ours: the drawing gives the hole only.
+# The courtyard covers the open latches.
+type = "connector"
+status = "checked"
+symbol = "Connector_Generic:Conn_02x10_Odd_Even"
+footprint = "x12lib:Samtec_EHF-110-01-x-D-RA_2x10_P1.27mm_Horizontal"
+mpn = ["EHF-110-01-L-D-RA", "EHF-110-01-F-D-RA"]
+lcsc = ["C17429220"]
+
+[[source]]
+kind = "datasheet"
+url = "https://suddendocs.samtec.com/prints/ehf-1xx-01-xx-d-xx-xx-xx-x-xx-mkt.pdf"
+used_for = "body, position 1 (sheet 1), right angle tails (sheet 2, fig. 5), open latches (sheet 3)"
+revision = "AP"
+accessed = 2026-12-26
+sha256 = "afdc2db890d22478edfecae35000a6089b5d7f57dc1ca16ca4e3fe184337f6b6"
+
+[[source]]
+kind = "drawing"
+url = "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6223/ehf-1xx-01-x-d-xx-xx-xx-footprint.pdf"
+used_for = "land pattern (sheet 1)"
+revision = "A"
+accessed = 2026-12-26
+sha256 = "3852c44863afab089caec979513369d05547e244d1317e366f71151000345228"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model (Samtec STEP)"
+accessed = 2026-12-26
+
+[[doubt]]
+risk = "choice"
+what = "the drawing gives the hole only: the pad diameter of 1.05 mm is ours"
+check = "check the annular ring against the fab's minimum"
+[files]
+"x12lib.pretty/Samtec_EHF-110-01-x-D-RA_2x10_P1.27mm_Horizontal.kicad_mod" = "68a954c5e555559a30e7c4ff6d917ef7efb5cf30652c3cc2b3fb00458d690246"
+"x12lib.3dshapes/Samtec_EHF-110-01-x-D-RA_2x10_P1.27mm_Horizontal.step" = "86c2249bc918801048c8ef96ae27116bcf797917906d62e5d8ccd18f37cf7955"

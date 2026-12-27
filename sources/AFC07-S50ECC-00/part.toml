@@ -1,0 +1,37 @@
+type = "connector"
+status = "checked"
+symbol = "Connector_Generic_MountingPin:Conn_01x50_MountingPin"
+footprint = "x12lib:Jushuo_AFC07-S50Exx-00_1x50-1MP_P0.50mm_Horizontal"
+mpn = ["AFC07-S50ECC-00", "AFC07-S50ECA-00"]
+lcsc = ["C11098", "C262650"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/e6db9dca17f20fc619a0f13e17b23bd3.pdf"
+used_for = "body, land pattern and contact 1. Only the versions with upper contacts (E). The courtyard covers the open latch"
+revision = "A, 2011-09-16"
+accessed = 2026-12-26
+sha256 = "a7a65a0c612e851f5fab4d8baca795c50d9d4097a89ce8587ebf902b867c8c5e"
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C11098"
+used_for = "second source for the positions of the contact pads"
+accessed = 2026-12-26
+
+[[source]]
+kind = "library"
+url = "https://easyeda.com"
+note = "EasyEDA part C262235"
+used_for = "3D model of the 10-contact version (AFC07-S10ECC-00), made longer by model.py"
+accessed = 2026-12-26
+
+[[doubt]]
+risk = "fit"
+what = "LCSC links another drawing for this part (2004) with other pads; used is the series drawing of 2011, as for AFC07-S10ECC-00"
+check = "compare a sample with a 1:1 print"
+
+[files]
+"x12lib.pretty/Jushuo_AFC07-S50Exx-00_1x50-1MP_P0.50mm_Horizontal.kicad_mod" = "7bfc2aa70895c5e880649f16213037e13916eacc31af91ebcfdea1c1bea2cb2f"
+"x12lib.3dshapes/Jushuo_AFC07-S50Exx-00_1x50-1MP_P0.50mm_Horizontal.step" = "7b293fdd9fba640332d36a2f1e74cb9b35aacfa2692c2725143841608e0ba675"

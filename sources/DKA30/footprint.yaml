@@ -1,0 +1,17 @@
+Converter_DCDC_MeanWell_DKA30_THT:
+  description: "DCDC-Converter, 25-30W, dual output, Mean Well, DKA30, 2x2in, 50.8x50.8x21mm, THT"
+  datasheet: "https://static.chipdip.ru/lib/246/DOC004246978.pdf"
+  tags: "converter DCDC MeanWell DKA30 dual isolated THT"
+  smd_tht: tht
+  courtyard: 0.25
+  at: [-25.4, 25.4]
+  size: [50.8, 50.8]
+  pins: [
+    ["thtr", "1", -22.86, 12.7, 2.4, 0, 1.4],
+    ["tht", "3", -22.86, 2.54, 2.4, 0, 1.4],
+    ["tht", "4", -22.86, -2.54, 2.4, 0, 1.4],
+    ["tht", "5", 22.86, -15.24, 2.4, 0, 1.4],
+    ["tht", "6", 22.86, -5.08, 2.4, 0, 1.4],
+    ["tht", "7", 22.86, 5.08, 2.4, 0, 1.4],
+    ["tht", "8", 22.86, 15.24, 2.4, 0, 1.4]
+  ]

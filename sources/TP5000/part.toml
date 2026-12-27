@@ -1,0 +1,27 @@
+type = "regulator"
+status = "checked"
+symbol = "x12lib:TP5000"
+footprint = "Package_DFN_QFN:QFN-16-1EP_4x4mm_P0.65mm_EP2.1x2.1mm"
+mpn = ["TP5000-QFN16"]
+lcsc = ["C51699"]
+
+[[source]]
+kind = "datasheet"
+url = "https://datasheet.lcsc.com/datasheet/pdf/9ac0dafe3544148c9817a3ee27d20bd7.pdf"
+used_for = "pins (p. 4 and 8), package (p. 12): exposed pad 2.0 to 2.2 mm"
+revision = "REV_3.0"
+accessed = 2026-12-26
+sha256 = "12d418b40ff69a4db6a68f343d485510dd4ebe24833e4a4631a48a2c864ba2c0"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers and names; differences settled by the datasheet"
+accessed = 2026-12-26
+
+[[expected]]
+rule = "S4.3"
+reason = "the hidden pins of a stack are pads of the same net (repeated numbers in the datasheet pin table)"
+[files]
+"x12lib.kicad_symdir/TP5000.kicad_sym" = "1fa16bd465f177a5a84f35a8481891959f03d5b5d721a544b45e890913498058"

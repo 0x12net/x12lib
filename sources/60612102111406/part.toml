@@ -1,0 +1,23 @@
+type = "connector"
+status = "checked"
+symbol = "Connector:Conn_Coaxial_Small"
+footprint = "x12lib:WR-MCX_Wuerth_60612102111406_Vertical"
+mpn = ["60612102111406"]
+# footprint.yaml makes the pads; by hand after it: pad 1 is a circle
+
+[[source]]
+kind = "datasheet"
+url = "https://www.we-online.com/components/products/datasheet/60612102111406.pdf"
+used_for = "body, land pattern (p. 1)"
+revision = "002.000, 2021-09-01"
+accessed = 2026-12-26
+sha256 = "ac73a073d7a0457a1eb166be96cc7612ce860b9721a0b54a06c1d3f6ef366052"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "3D model of the manufacturer, compared with p. 1"
+[files]
+"x12lib.pretty/WR-MCX_Wuerth_60612102111406_Vertical.kicad_mod" = "c9dff31acd5c0398a318e222319bace7c614623d5855544e084065ea0b1b234f"
+"x12lib.3dshapes/WR-MCX_Wuerth_60612102111406_Vertical.step" = "2b1a4877f502d29ba18ff58a14e45393ddaf206d4f729d4f478aec0ff5e3291e"

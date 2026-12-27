@@ -1,0 +1,28 @@
+type = "transistor"
+status = "checked"
+symbol = "x12lib:Q_Dual_NPN_PNP_C1B1C2E2B2E1"
+footprint = "Package_TO_SOT_SMD:SOT-23-6"
+mpn = ["ZXTD4591E6TA"]
+lcsc = ["C155320"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.diodes.com/assets/Datasheets/ZXTD4591E6.pdf"
+used_for = "pins (p. 1), package SOT26"
+revision = "DS33652 Rev. 2, 2015-11"
+accessed = 2026-12-26
+sha256 = "7a7b156ab5fe1cbe4b30733e62ef8217a7296f479edf546b2fe3175d6bba676a"
+
+[[source]]
+kind = "library"
+url = "https://gitlab.com/kicad/libraries/kicad-symbols"
+note = "official symbol Q_Dual_NPN_PNP_E1B1C2E2B2C1"
+used_for = "graphics; pins by the datasheet"
+
+[[source]]
+kind = "library"
+url = "https://github.com/MuratovAS/KiCadLibrary"
+note = "commit d8f3efe"
+used_for = "second source for pin numbers; names and types by the datasheet"
+[files]
+"x12lib.kicad_symdir/Q_Dual_NPN_PNP_C1B1C2E2B2E1.kicad_sym" = "b87d33f6bc86a65852b16ec087d9e3faa7a832f0d03fbb109dee5b85dcc4e623"
