@@ -1,0 +1,39 @@
+type = "power-switch"
+status = "generated"
+symbol = "x12lib:TPS259472x"
+footprint = "x12lib:Texas_RPW0010A_VQFN-HR-10_2x2mm_P0.475mm"
+mpn = ["TPS259472ARPWR", "TPS259472LRPWR"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.ti.com/lit/ds/symlink/tps25947.pdf"
+used_for = "pins (p. 5-6), body (p. 72), land pattern (p. 73), paste of pads 5 and 6 (p. 74)"
+revision = "SLVSFC9C, 2026-05; drawing 4225183/A"
+accessed = 2026-12-27
+sha256 = "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4"
+
+[[source]]
+kind = "library"
+note = "EasyEDA record C3662789"
+used_for = "second source for pin names and pad positions"
+accessed = 2026-12-27
+
+[[source]]
+kind = "model"
+note = "EasyEDA STEP of C3662789"
+used_for = "3D model"
+accessed = 2026-12-27
+
+[[doubt]]
+risk = "fit"
+what = "paste of the L-shaped pads 1, 4, 7, 10 covers the whole pad, TI recommends 93 percent"
+check = "solder joints of the first assembled board"
+
+[[expected]]
+rule = "F6.3"
+reason = "paste openings of pads 5 and 6 are separate pads, as the datasheet asks (p. 74)"
+
+[files]
+"x12lib.kicad_symdir/TPS259472x.kicad_sym" = "5541b189e40e1c03df123addce18ea122077112bd004c977fb4a40ccd59236a9"
+"x12lib.pretty/Texas_RPW0010A_VQFN-HR-10_2x2mm_P0.475mm.kicad_mod" = "2d8cfd77c768477ca9fd1d8f025f4d303b55c5cbf81115b84567b52c55feb138"
+"x12lib.3dshapes/Texas_RPW0010A_VQFN-HR-10_2x2mm_P0.475mm.step" = "0025f1dedc381f5f41c45293bb158eed1acdcfda3c3bba5184aa83503f3e1576"

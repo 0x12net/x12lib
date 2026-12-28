@@ -1,0 +1,19 @@
+name,TPS259472x
+reference,U
+footprint,x12lib:Texas_RPW0010A_VQFN-HR-10_2x2mm_P0.475mm
+footprint_filter,Texas*RPW0010A*VQFN*HR*10*2x2mm*
+datasheet,https://www.ti.com/lit/ds/symlink/tps25947.pdf
+description,"eFuse 2.7-23V, 5.5A, 28mOhm, reverse current blocking, output voltage clamp, soft start, active current limit, power good, VQFN-HR-10"
+keywords,power-switch efuse soft-start inrush current limit ideal diode
+,,,,
+Pin,Name,Type,Side
+5,IN,power_in,left
+1,EN/UVLO,input,left
+4,PGTH,input,left
+2,OVCSEL,passive,left
+8,GND,power_in,left
+6,OUT,power_out,right
+3,PG,open_collector,right
+7,DVDT,passive,right
+9,ILM,passive,right
+10,ITIMER,passive,right

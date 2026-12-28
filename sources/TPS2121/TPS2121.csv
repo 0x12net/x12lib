@@ -1,0 +1,22 @@
+name,TPS2121
+reference,U
+footprint,x12lib:Texas_VQFN-HR-12_2x2.5mm_P0.5mm
+footprint_filter,Texas*VQFN*HR*12*2x2.5mm*P0.5mm*
+datasheet,https://www.ti.com/lit/ds/symlink/tps2121.pdf
+description,"Dual-input single-output power multiplexer, 2.8-22V, 4.5A, 56mOhm, priority and fast switchover, VQFN-HR-12"
+keywords,power-switch mux multiplexer ideal diode ORing
+,,,,
+Pin,Name,Type,Side
+7,IN1,power_in,left
+2,IN2,power_in,left
+6,PR1,input,left
+3,CP2,input,left
+5,OV1,input,left
+4,OV2,input,left
+1,OUT,power_out,right
+8,OUT,power_out,right
+,,space,right
+9,ST,open_collector,right
+10,ILM,passive,right
+11,SS,passive,right
+12,GND,power_in,right

@@ -1,0 +1,40 @@
+type = "power-switch"
+status = "generated"
+symbol = "x12lib:TPS2121"
+footprint = "x12lib:Texas_VQFN-HR-12_2x2.5mm_P0.5mm"
+copied_from = "Package_DFN_QFN:Texas_VQFN-HR-12_2x2.5mm_P0.5mm"
+mpn = ["TPS2121RUXR", "TPS2121RUXT"]
+
+[[source]]
+kind = "datasheet"
+url = "https://www.ti.com/lit/ds/symlink/tps2121.pdf"
+used_for = "pins (p. 4-5), ratings"
+revision = "SLVSEA3F, 2020-08"
+accessed = 2026-12-27
+sha256 = "b2f5950f596dc2c4ca33e4ebac27fd35e4dcc68ea63e173466123e1118e91a06"
+
+[[source]]
+kind = "library"
+note = "KiCad official footprint Package_DFN_QFN:Texas_VQFN-HR-12_2x2.5mm_P0.5mm"
+used_for = "footprint, unchanged; its 3D model file is missing in the official library"
+
+[[source]]
+kind = "library"
+note = "EasyEDA record C485916"
+used_for = "second source for pin names and pads (match within 0.05 mm, turned by 90 degrees)"
+accessed = 2026-12-27
+
+[[source]]
+kind = "model"
+note = "EasyEDA STEP of C485916 (VQFN-HR-12_L2.5-W2.0-H1.0-P0.50-BL)"
+used_for = "3D model"
+accessed = 2026-12-27
+
+[[expected]]
+rule = "S4.3"
+reason = "stack of the two OUT pins: 1 is visible, 8 is hidden, both on one net"
+
+[files]
+"x12lib.kicad_symdir/TPS2121.kicad_sym" = "27cc0df7cb86809e13b5fadd3fb9246445a406650f1f3b524f78cb662d3d0892"
+"x12lib.pretty/Texas_VQFN-HR-12_2x2.5mm_P0.5mm.kicad_mod" = "26e9a8b9f4596479d7395181ac5463bcc287d9b67312511018e49c21be952002"
+"x12lib.3dshapes/Texas_VQFN-HR-12_2x2.5mm_P0.5mm.step" = "c2985a023046adb80a3eacd6dfb66cf01d4e8bead5272c4d14d27c922072b1c1"
